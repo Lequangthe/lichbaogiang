@@ -11,6 +11,53 @@ import vn.lequangthe.lichbaogiang.data.PpctTiet
 import vn.lequangthe.lichbaogiang.data.TkbSlot
 import java.io.InputStream
 
+object SubjectNormalizer {
+    private val MAP = mapOf(
+        "tiếngviệt" to "Tiếng Việt",
+        "tiếng việt" to "Tiếng Việt",
+        "tv" to "Tiếng Việt",
+        "tc - tv" to "TC Tiếng Việt",
+        "tc-tv" to "TC Tiếng Việt",
+        "tc tiếng việt" to "TC Tiếng Việt",
+        "tăng cường tiếng việt" to "TC Tiếng Việt",
+        "toán" to "Toán",
+        "tc - toán" to "TC Toán",
+        "tc-toán" to "TC Toán",
+        "tc toán" to "TC Toán",
+        "tăng cường toán" to "TC Toán",
+        "đạo đức" to "Đạo đức",
+        "tnxh" to "TNXH",
+        "tự nhiên và xã hội" to "TNXH",
+        "hđtn" to "HĐ Trải nghiệm",
+        "hoạt động trải nghiệm" to "HĐ Trải nghiệm",
+        "mỹ thuật" to "Mĩ thuật",
+        "mĩ thuật" to "Mĩ thuật",
+        "âm nhạc" to "Âm nhạc",
+        "gdtc" to "GD Thể chất",
+        "giáo dục thể chất" to "GD Thể chất",
+        "tiếng anh" to "Tiếng Anh",
+        "tin học" to "Tin học",
+        "công nghệ" to "Công nghệ",
+        "khoa học" to "Khoa học",
+        "lịch sử và địa lí" to "Lịch sử và Địa lí",
+        "ls-đl" to "Lịch sử và Địa lí",
+    )
+
+    fun normalize(raw: String): String {
+        val s = raw.trim()
+        if (s.isEmpty()) return ""
+        val key = s.lowercase().replace(Regex("\\s+"), " ")
+        return MAP[key] ?: s
+    }
+
+    fun laBoMon(name: String): Boolean {
+        val n = name.lowercase()
+        return n.contains("tiếng anh") || n.contains("gdtc") || n.contains("thể chất") ||
+            n.contains("âm nhạc") || n.contains("mĩ thuật") || n.contains("mỹ thuật") ||
+            n.contains("tin học")
+    }
+}
+
 object XlsxImporter {
 
     val THU_MAP = mapOf(
@@ -45,11 +92,11 @@ object XlsxImporter {
             sheetTkb = wb.getSheetAt(1)
         }
 
-        // Tên lớp lấy từ tên file (VD: LBG_3A8.xlsx -> 3A8, Mau_3A5 -> 3A5)
+        // Tên lớp lấy từ tên file (VD: 2a1.xlsx -> 2A1, LBG_3A8.xlsx -> 3A8)
         val tenLopCore = Regex("([1-5][A-Z]\\d*)", RegexOption.IGNORE_CASE).find(tenFile)?.value?.uppercase()
             ?: "Lớp ${tenFile.replace(".xlsx", "").take(10)}"
 
-        val khoiNum = tenLopCore.firstOrNull { it.isDigit() }?.digitToInt() ?: 3
+        val khoiNum = tenLopCore.firstOrNull { it.isDigit() }?.digitToInt() ?: 2
         val tenKhoi = "Khối $khoiNum"
 
         val dsKhoi = dao.khoi()
@@ -62,14 +109,15 @@ object XlsxImporter {
         val lopMoi = Lop(khoiId = khoi.id, ten = tenLopCore, gvcn = "")
         val lopId = dao.themLop(lopMoi)
 
-        // Read PPCT
+        // 1. Read Sheet PPCT
         val ppctMap = LinkedHashMap<String, ArrayList<PpctTiet>>()
         val listMonOrder = ArrayList<String>()
 
         if (sheetPpct != null) {
             for (rIdx in 1..sheetPpct.lastRowNum) {
                 val row = sheetPpct.getRow(rIdx) ?: continue
-                val monName = docCellStr(row.getCell(0)).trim()
+                val rawMon = docCellStr(row.getCell(0))
+                val monName = SubjectNormalizer.normalize(rawMon)
                 if (monName.isBlank() || monName.equals("Môn học", ignoreCase = true)) continue
 
                 val tietNum = docCellInt(row.getCell(1))
@@ -78,7 +126,7 @@ object XlsxImporter {
 
                 if (!ppctMap.containsKey(monName)) {
                     ppctMap[monName] = ArrayList()
-                    listMonOrder += monName
+                    if (monName !in listMonOrder) listMonOrder += monName
                 }
                 val ds = ppctMap.getValue(monName)
                 val tVal = if (tietNum > 0) tietNum else ds.size + 1
@@ -86,25 +134,11 @@ object XlsxImporter {
             }
         }
 
-        // Insert Mon & PPCT
-        val dsMon = listMonOrder.mapIndexed { i, name ->
-            Mon(lopId = lopId, ten = name, laBoMon = false, thuTu = i)
-        }
-        val idsMon = if (dsMon.isNotEmpty()) dao.themMon(dsMon) else emptyList()
-        val monIdMap = listMonOrder.mapIndexed { i, name -> name to idsMon[i] }.toMap()
+        // 2. Read Sheet TKB
+        data class RawTkb(val thu: Int, val buoi: Int, val tiet: Int, val monName: String)
+        val rawTkbList = ArrayList<RawTkb>()
 
-        val allPpct = ArrayList<PpctTiet>()
-        for ((monName, rows) in ppctMap) {
-            val mId = monIdMap[monName] ?: continue
-            for (p in rows) {
-                allPpct += p.copy(monId = mId)
-            }
-        }
-        allPpct.chunked(300).forEach { dao.themPpct(it) }
-
-        // Read TKB
         if (sheetTkb != null) {
-            val slots = ArrayList<TkbSlot>()
             for (rIdx in 1..sheetTkb.lastRowNum) {
                 val row = sheetTkb.getRow(rIdx) ?: continue
                 val thuStr = docCellStr(row.getCell(0)).trim().lowercase()
@@ -112,13 +146,51 @@ object XlsxImporter {
                 val buoiStr = docCellStr(row.getCell(1)).trim()
                 val buoi = if (buoiStr.contains("chiều", ignoreCase = true) || buoiStr == "1") 1 else 0
                 val tiet = docCellInt(row.getCell(2)).coerceIn(1, 4)
-                val monName = docCellStr(row.getCell(3)).trim()
-                val mId = monIdMap[monName] ?: continue
+                val rawMon = docCellStr(row.getCell(3))
+                val monName = SubjectNormalizer.normalize(rawMon)
+                if (monName.isBlank()) continue
 
-                slots += TkbSlot(lopId = lopId, thu = thu, buoi = buoi, tiet = tiet, monId = mId)
+                if (monName !in listMonOrder) {
+                    listMonOrder += monName
+                }
+                rawTkbList += RawTkb(thu, buoi, tiet, monName)
             }
-            slots.chunked(300).forEach { dao.themTkb(it) }
         }
+
+        // 3. Create Mon entities in DB
+        val dsMon = listMonOrder.mapIndexed { i, name ->
+            Mon(lopId = lopId, ten = name, laBoMon = SubjectNormalizer.laBoMon(name), thuTu = i)
+        }
+        val idsMon = if (dsMon.isNotEmpty()) dao.themMon(dsMon) else emptyList()
+        val monIdMap = listMonOrder.mapIndexed { i, name -> name to idsMon[i] }.toMap()
+
+        // 4. Save PPCT to DB + Auto-fill missing PPCT for TKB subjects
+        val allPpct = ArrayList<PpctTiet>()
+        for (monName in listMonOrder) {
+            val mId = monIdMap[monName] ?: continue
+            val existingRows = ppctMap[monName]
+            if (!existingRows.isNullOrEmpty()) {
+                for (p in existingRows) {
+                    allPpct += p.copy(monId = mId)
+                }
+            } else {
+                // Auto-generate 105 lessons for subjects in TKB that lacked PPCT in Excel
+                val boMon = SubjectNormalizer.laBoMon(monName)
+                for (t in 1..105) {
+                    val baiText = if (boMon) "GV bộ môn dạy" else "$monName - Ôn tập, rèn luyện"
+                    allPpct += PpctTiet(monId = mId, tiet = t, tenBai = baiText, ghiChu = "")
+                }
+            }
+        }
+        allPpct.chunked(300).forEach { dao.themPpct(it) }
+
+        // 5. Save TKB slots to DB (0 slots dropped!)
+        val slots = ArrayList<TkbSlot>()
+        for (t in rawTkbList) {
+            val mId = monIdMap[t.monName] ?: continue
+            slots += TkbSlot(lopId = lopId, thu = t.thu, buoi = t.buoi, tiet = t.tiet, monId = mId)
+        }
+        slots.chunked(300).forEach { dao.themTkb(it) }
 
         wb.close()
         return lopId
