@@ -37,6 +37,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.CalendarMonth
+import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.ChevronLeft
 import androidx.compose.material.icons.filled.ChevronRight
 import androidx.compose.material.icons.filled.Class
@@ -52,12 +53,14 @@ import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.filled.TableChart
 import androidx.compose.material.icons.filled.Today
+import androidx.compose.material.icons.filled.ViewColumn
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.AssistChip
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.Checkbox
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.HorizontalDivider
@@ -77,6 +80,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -89,6 +93,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.core.content.FileProvider
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
@@ -417,7 +422,9 @@ private fun HomeScreen(
     var gvcnMoi by remember { mutableStateOf("") }
 
     val today = LocalDate.now()
-    val tuanHienTai = state.tuanHienTai
+    // Finding today's lessons across ALL 35 weeks for the selected class (Instant update when switching class!)
+    val todayMatchWeek = state.tuan.firstOrNull { !today.isBefore(it.batDau) && !today.isAfter(it.ketThuc) }
+    val todayRows = state.tuan.flatMap { it.dong }.filter { it.ngay == today }
 
     Column(Modifier.fillMaxSize()) {
         ThanhTieuDe(state.caiDat.tenTruong, "Năm học ${state.caiDat.namHoc}")
@@ -444,14 +451,13 @@ private fun HomeScreen(
                                 style = MaterialTheme.typography.titleSmall,
                             )
                         }
-                        if (tuanHienTai != null && state.lop != null) {
+                        if (state.lop != null) {
                             Text(
-                                "Tuần ${tuanHienTai.soTuan} • Lớp ${state.lop.ten}",
+                                "Tuần ${todayMatchWeek?.soTuan ?: 1} • Lớp ${state.lop.ten}",
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSecondaryContainer,
                             )
                             Spacer(Modifier.height(6.dp))
-                            val todayRows = tuanHienTai.dong.filter { it.ngay == today }
                             if (todayRows.isNotEmpty()) {
                                 todayRows.forEach { d ->
                                     Row(Modifier.padding(vertical = 2.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -860,7 +866,7 @@ private fun TheChucNang(
     }
 }
 
-// ------------------------------------------------------------------ xem tuần
+// ------------------------------------------------------------------ xem tuần (3 Chế Độ Xem + Tăng/Giảm Font + Cấu hình Cột)
 
 @Composable
 private fun WeekScreen(
@@ -873,8 +879,16 @@ private fun WeekScreen(
     onXuatRange: (List<TuanLbg>, String, String) -> Unit,
 ) {
     val tuan = state.tuanHienTai
+    var cheDoXem by remember { mutableIntStateOf(0) } // 0 = Danh sách, 1 = Bảng A4, 2 = Lịch Theo Ngày
+    var fontSizePt by remember { mutableIntStateOf(14) }
+    var selectedThu by remember { mutableIntStateOf(2) } // 2 = Thứ Hai .. 6 = Thứ Sáu
+    var hoiCauHinhCot by remember { mutableStateOf(false) }
+
+    var hienBuoi by remember { mutableStateOf(true) }
+    var hienPpct by remember { mutableStateOf(true) }
+    var hienGhiChu by remember { mutableStateOf(true) }
+
     var dangSuaDong by remember { mutableStateOf<DongLbg?>(null) }
-    var dangXemBang by remember { mutableStateOf(false) }
     var hoiXuat by remember { mutableStateOf(false) }
 
     Column(Modifier.fillMaxSize()) {
@@ -911,8 +925,51 @@ private fun WeekScreen(
                     }
                 }
 
+                // 3 Chế Độ Xem (0: Danh sách, 1: Bảng A4, 2: Lịch Ngày) & Control Bar
                 Row(
-                    Modifier.fillMaxWidth().padding(horizontal = 12.dp),
+                    Modifier.fillMaxWidth().padding(horizontal = 8.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Row(
+                        Modifier.horizontalScroll(rememberScrollState()),
+                        horizontalArrangement = Arrangement.spacedBy(4.dp),
+                    ) {
+                        FilterChip(
+                            selected = cheDoXem == 0,
+                            onClick = { cheDoXem = 0 },
+                            label = { Text("Danh sách", style = MaterialTheme.typography.labelSmall) },
+                        )
+                        FilterChip(
+                            selected = cheDoXem == 1,
+                            onClick = { cheDoXem = 1 },
+                            label = { Text("Bảng A4", style = MaterialTheme.typography.labelSmall) },
+                        )
+                        FilterChip(
+                            selected = cheDoXem == 2,
+                            onClick = { cheDoXem = 2 },
+                            label = { Text("Theo Ngày", style = MaterialTheme.typography.labelSmall) },
+                        )
+                    }
+
+                    Spacer(Modifier.weight(1f))
+
+                    // Font Size Controls (A- / A+)
+                    TextButton(onClick = { fontSizePt = (fontSizePt - 1).coerceAtLeast(11) }) {
+                        Text("A-", fontWeight = FontWeight.Bold)
+                    }
+                    Text("${fontSizePt}pt", style = MaterialTheme.typography.labelSmall)
+                    TextButton(onClick = { fontSizePt = (fontSizePt + 1).coerceAtMost(22) }) {
+                        Text("A+", fontWeight = FontWeight.Bold)
+                    }
+
+                    // Column Configuration Button
+                    IconButton(onClick = { hoiCauHinhCot = true }) {
+                        Icon(Icons.Default.ViewColumn, "Cấu hình cột", Modifier.size(20.dp))
+                    }
+                }
+
+                Row(
+                    Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 2.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
                     AssistChip(
@@ -926,10 +983,6 @@ private fun WeekScreen(
                         leadingIcon = { Icon(Icons.Default.Today, null, Modifier.size(16.dp)) },
                         label = { Text("Hôm nay") },
                     )
-                    Spacer(Modifier.width(8.dp))
-                    IconButton(onClick = { dangXemBang = !dangXemBang }) {
-                        Icon(if (dangXemBang) Icons.Default.List else Icons.Default.GridView, "Đổi dạng xem")
-                    }
                     Spacer(Modifier.weight(1f))
                     Text("Nghỉ lễ", style = MaterialTheme.typography.bodyMedium)
                     Spacer(Modifier.width(4.dp))
@@ -953,63 +1006,94 @@ private fun WeekScreen(
 
         if (tuan == null) {
             Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) { Text("Chưa có dữ liệu tuần") }
-        } else if (dangXemBang) {
-            // Preview dạng bảng chuẩn LBG A4
-            BangPreviewLbg(tuan = tuan, modifier = Modifier.weight(1f))
-        } else {
-            LazyColumn(
-                Modifier.weight(1f),
-                contentPadding = PaddingValues(vertical = 8.dp),
-            ) {
-                if (tuan.nghi) {
-                    item {
-                        Card(
-                            Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 6.dp),
-                            colors = CardDefaults.cardColors(
-                                containerColor = MaterialTheme.colorScheme.secondaryContainer,
-                            ),
-                        ) {
-                            Column(Modifier.padding(16.dp)) {
-                                Text("Tuần nghỉ", fontWeight = FontWeight.Bold)
-                                Text(
-                                    "Không sinh tiết cho tuần này. Tiết PPCT được dồn sang tuần kế tiếp nên " +
-                                        "vẫn đủ ${state.tuan.size} tuần trong năm học.",
-                                    style = MaterialTheme.typography.bodySmall,
-                                )
+        } else when (cheDoXem) {
+            1 -> {
+                // Chế độ 1: Preview dạng Bảng chuẩn LBG A4
+                BangPreviewLbg(
+                    tuan = tuan,
+                    fontSizePt = fontSizePt,
+                    hienBuoi = hienBuoi,
+                    hienPpct = hienPpct,
+                    hienGhiChu = hienGhiChu,
+                    modifier = Modifier.weight(1f),
+                )
+            }
+            2 -> {
+                // Chế độ 2: Lịch Theo Ngày (Day Focus Mode)
+                LichTheoNgayScreen(
+                    tuan = tuan,
+                    selectedThu = selectedThu,
+                    fontSizePt = fontSizePt,
+                    onChonThu = { selectedThu = it },
+                    onSuaDong = { dangSuaDong = it },
+                    modifier = Modifier.weight(1f),
+                )
+            }
+            else -> {
+                // Chế độ 0: Dạng Danh sách Thẻ Card xuôi
+                LazyColumn(
+                    Modifier.weight(1f),
+                    contentPadding = PaddingValues(vertical = 8.dp),
+                ) {
+                    if (tuan.nghi) {
+                        item {
+                            Card(
+                                Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 6.dp),
+                                colors = CardDefaults.cardColors(
+                                    containerColor = MaterialTheme.colorScheme.secondaryContainer,
+                                ),
+                            ) {
+                                Column(Modifier.padding(16.dp)) {
+                                    Text("Tuần nghỉ", fontWeight = FontWeight.Bold)
+                                    Text(
+                                        "Không sinh tiết cho tuần này. Tiết PPCT được dồn sang tuần kế tiếp nên " +
+                                            "vẫn đủ ${state.tuan.size} tuần trong năm học.",
+                                        style = MaterialTheme.typography.bodySmall,
+                                    )
+                                }
                             }
                         }
                     }
-                }
-                val theoThu = tuan.dong.groupBy { it.thu }
-                items(theoThu.keys.sorted()) { thu ->
-                    val ds = theoThu.getValue(thu)
-                    Card(
-                        Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 4.dp),
-                    ) {
-                        Column(Modifier.padding(12.dp)) {
-                            Row(verticalAlignment = Alignment.CenterVertically) {
-                                Text(
-                                    LbgGenerator.TEN_THU.getOrElse(thu) { "" },
-                                    fontWeight = FontWeight.Bold,
-                                    color = MaterialTheme.colorScheme.primary,
-                                )
-                                Spacer(Modifier.width(8.dp))
-                                Text(
-                                    LbgGenerator.dinhDangNgay(ds.first().ngay),
-                                    style = MaterialTheme.typography.bodySmall,
-                                )
-                                Spacer(Modifier.weight(1f))
-                                Text("${ds.size} tiết", style = MaterialTheme.typography.labelSmall)
-                            }
-                            ds.groupBy { it.buoi }.forEach { (buoi, rows) ->
-                                Text(
-                                    LbgGenerator.TEN_BUOI.getOrElse(buoi) { "" },
-                                    style = MaterialTheme.typography.labelMedium,
-                                    color = MaterialTheme.colorScheme.tertiary,
-                                    modifier = Modifier.padding(top = 6.dp, bottom = 2.dp),
-                                )
-                                rows.forEach { d ->
-                                    DongTiet(d = d, onClick = { dangSuaDong = d })
+                    val theoThu = tuan.dong.groupBy { it.thu }
+                    items(theoThu.keys.sorted()) { thu ->
+                        val ds = theoThu.getValue(thu)
+                        Card(
+                            Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 4.dp),
+                        ) {
+                            Column(Modifier.padding(12.dp)) {
+                                Row(verticalAlignment = Alignment.CenterVertically) {
+                                    Text(
+                                        LbgGenerator.TEN_THU.getOrElse(thu) { "" },
+                                        fontWeight = FontWeight.Bold,
+                                        fontSize = (fontSizePt + 2).sp,
+                                        color = MaterialTheme.colorScheme.primary,
+                                    )
+                                    Spacer(Modifier.width(8.dp))
+                                    Text(
+                                        LbgGenerator.dinhDangNgay(ds.first().ngay),
+                                        style = MaterialTheme.typography.bodySmall,
+                                    )
+                                    Spacer(Modifier.weight(1f))
+                                    Text("${ds.size} tiết", style = MaterialTheme.typography.labelSmall)
+                                }
+                                ds.groupBy { it.buoi }.forEach { (buoi, rows) ->
+                                    if (hienBuoi) {
+                                        Text(
+                                            LbgGenerator.TEN_BUOI.getOrElse(buoi) { "" },
+                                            style = MaterialTheme.typography.labelMedium,
+                                            color = MaterialTheme.colorScheme.tertiary,
+                                            modifier = Modifier.padding(top = 6.dp, bottom = 2.dp),
+                                        )
+                                    }
+                                    rows.forEach { d ->
+                                        DongTiet(
+                                            d = d,
+                                            fontSizePt = fontSizePt,
+                                            hienPpct = hienPpct,
+                                            hienGhiChu = hienGhiChu,
+                                            onClick = { dangSuaDong = d },
+                                        )
+                                    }
                                 }
                             }
                         }
@@ -1027,6 +1111,35 @@ private fun WeekScreen(
                 }
             }
         }
+    }
+
+    if (hoiCauHinhCot) {
+        AlertDialog(
+            onDismissRequest = { hoiCauHinhCot = false },
+            title = { Text("Cấu hình Cột Bảng LBG") },
+            text = {
+                Column(
+                    Modifier.fillMaxWidth().heightIn(max = 300.dp).verticalScroll(rememberScrollState()),
+                    verticalArrangement = Arrangement.spacedBy(6.dp),
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Checkbox(checked = hienBuoi, onCheckedChange = { hienBuoi = it })
+                        Text("Hiển thị cột Buổi (Sáng/Chiều)")
+                    }
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Checkbox(checked = hienPpct, onCheckedChange = { hienPpct = it })
+                        Text("Hiển thị cột Tiết PPCT")
+                    }
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Checkbox(checked = hienGhiChu, onCheckedChange = { hienGhiChu = it })
+                        Text("Hiển thị cột Ghi chú / Tích hợp")
+                    }
+                }
+            },
+            confirmButton = {
+                Button(onClick = { hoiCauHinhCot = false }) { Text("Xong") }
+            },
+        )
     }
 
     // Dialog sửa bài dạy/ghi chú trực tiếp từ dòng tuần với Tag Tích hợp Nhanh
@@ -1104,14 +1217,119 @@ private fun WeekScreen(
     }
 }
 
+// ------------------------------------------------------------------ Chế độ 2: Lịch Theo Ngày (Day Focus Mode)
+
 @Composable
-private fun DongTiet(d: DongLbg, onClick: () -> Unit) {
+private fun LichTheoNgayScreen(
+    tuan: TuanLbg,
+    selectedThu: Int,
+    onChonThu: (Int) -> Unit,
+    onSuaDong: (DongLbg) -> Unit,
+    modifier: Modifier = Modifier,
+    fontSizePt: Int = 14,
+) {
+    val dayRows = tuan.dong.filter { it.thu == selectedThu }
+
+    Column(modifier.fillMaxSize().padding(horizontal = 12.dp, vertical = 4.dp)) {
+        Row(
+            Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
+            horizontalArrangement = Arrangement.spacedBy(6.dp),
+        ) {
+            (2..6).forEach { thuNum ->
+                val thuName = LbgGenerator.TEN_THU.getOrElse(thuNum) { "" }
+                FilterChip(
+                    selected = selectedThu == thuNum,
+                    onClick = { onChonThu(thuNum) },
+                    label = { Text(thuName, fontWeight = FontWeight.Bold) },
+                )
+            }
+        }
+
+        if (dayRows.isEmpty()) {
+            Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+                Text("Không có lịch dạy trong ngày này.", style = MaterialTheme.typography.bodyMedium)
+            }
+        } else {
+            LazyColumn(
+                Modifier.weight(1f),
+                contentPadding = PaddingValues(vertical = 8.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                items(dayRows) { d ->
+                    val color = MonColors.colorFor(d.tenMon)
+                    var daDay by remember(d) { mutableStateOf(false) }
+
+                    Card(
+                        Modifier.fillMaxWidth().clickable { onSuaDong(d) },
+                        colors = CardDefaults.cardColors(
+                            containerColor = if (daDay) MaterialTheme.colorScheme.surfaceVariant
+                            else MaterialTheme.colorScheme.surface,
+                        ),
+                    ) {
+                        Row(Modifier.padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
+                            Box(Modifier.width(6.dp).height(50.dp).clip(RoundedCornerShape(3.dp)).background(color))
+                            Spacer(Modifier.width(12.dp))
+                            Column(Modifier.weight(1f)) {
+                                Row(verticalAlignment = Alignment.CenterVertically) {
+                                    Text(
+                                        "${LbgGenerator.TEN_BUOI[d.buoi]} - Tiết ${d.tiet}: ${d.tenMon}",
+                                        fontWeight = FontWeight.Bold,
+                                        color = color,
+                                        fontSize = (fontSizePt + 2).sp,
+                                    )
+                                    if (d.ppct > 0) {
+                                        Text(
+                                            " (PPCT ${d.ppct})",
+                                            style = MaterialTheme.typography.labelSmall,
+                                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                        )
+                                    }
+                                }
+                                if (d.tenBai.isNotBlank()) {
+                                    Text(
+                                        d.tenBai,
+                                        fontSize = fontSizePt.sp,
+                                        fontWeight = FontWeight.SemiBold,
+                                        modifier = Modifier.padding(top = 4.dp),
+                                    )
+                                }
+                                if (d.ghiChu.isNotBlank()) {
+                                    Text(
+                                        d.ghiChu,
+                                        fontSize = (fontSizePt - 2).sp,
+                                        color = MaterialTheme.colorScheme.primary,
+                                        modifier = Modifier.padding(top = 2.dp),
+                                    )
+                                }
+                            }
+                            IconButton(onClick = { daDay = !daDay }) {
+                                Icon(
+                                    Icons.Default.Check,
+                                    "Đã dạy",
+                                    tint = if (daDay) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.outlineVariant,
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun DongTiet(
+    d: DongLbg,
+    fontSizePt: Int = 14,
+    hienPpct: Boolean = true,
+    hienGhiChu: Boolean = true,
+    onClick: () -> Unit,
+) {
     val color = MonColors.colorFor(d.tenMon)
     Row(
         Modifier.fillMaxWidth().clickable(onClick = onClick).padding(vertical = 4.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        // Vertical Color Indicator Bar for Subject
         Box(
             Modifier.width(4.dp).height(38.dp).clip(RoundedCornerShape(2.dp)).background(color),
         )
@@ -1121,12 +1339,17 @@ private fun DongTiet(d: DongLbg, onClick: () -> Unit) {
             Modifier.width(22.dp),
             textAlign = TextAlign.Center,
             fontWeight = FontWeight.Bold,
-            style = MaterialTheme.typography.bodySmall,
+            fontSize = fontSizePt.sp,
         )
         Column(Modifier.weight(1f)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Text(d.tenMon, fontWeight = FontWeight.SemiBold, color = color, style = MaterialTheme.typography.bodyMedium)
-                if (d.ppct > 0) {
+                Text(
+                    d.tenMon,
+                    fontWeight = FontWeight.SemiBold,
+                    color = color,
+                    fontSize = fontSizePt.sp,
+                )
+                if (hienPpct && d.ppct > 0) {
                     Text(
                         "  •  PPCT ${d.ppct}",
                         style = MaterialTheme.typography.labelSmall,
@@ -1139,15 +1362,15 @@ private fun DongTiet(d: DongLbg, onClick: () -> Unit) {
             if (d.tenBai.isNotBlank()) {
                 Text(
                     d.tenBai,
-                    style = MaterialTheme.typography.bodySmall,
+                    fontSize = (fontSizePt - 1).sp,
                     maxLines = 3,
                     overflow = TextOverflow.Ellipsis,
                 )
             }
-            if (d.ghiChu.isNotBlank()) {
+            if (hienGhiChu && d.ghiChu.isNotBlank()) {
                 Text(
                     d.ghiChu,
-                    style = MaterialTheme.typography.labelSmall,
+                    fontSize = (fontSizePt - 3).sp,
                     color = MaterialTheme.colorScheme.primary,
                 )
             }
@@ -1156,7 +1379,14 @@ private fun DongTiet(d: DongLbg, onClick: () -> Unit) {
 }
 
 @Composable
-private fun BangPreviewLbg(tuan: TuanLbg, modifier: Modifier = Modifier) {
+private fun BangPreviewLbg(
+    tuan: TuanLbg,
+    fontSizePt: Int = 14,
+    hienBuoi: Boolean = true,
+    hienPpct: Boolean = true,
+    hienGhiChu: Boolean = true,
+    modifier: Modifier = Modifier,
+) {
     val stateNgang = rememberScrollState()
     val stateDoc = rememberScrollState()
 
@@ -1170,13 +1400,13 @@ private fun BangPreviewLbg(tuan: TuanLbg, modifier: Modifier = Modifier) {
     ) {
         // Table Header
         Row(Modifier.background(MaterialTheme.colorScheme.primaryContainer).padding(6.dp)) {
-            Text("Thứ / Ngày", Modifier.width(90.dp), fontWeight = FontWeight.Bold)
-            Text("Buổi", Modifier.width(50.dp), fontWeight = FontWeight.Bold)
-            Text("Tiết", Modifier.width(40.dp), fontWeight = FontWeight.Bold)
-            Text("Môn học", Modifier.width(110.dp), fontWeight = FontWeight.Bold)
-            Text("PPCT", Modifier.width(50.dp), fontWeight = FontWeight.Bold)
-            Text("Tên bài dạy", Modifier.width(220.dp), fontWeight = FontWeight.Bold)
-            Text("Ghi chú", Modifier.width(140.dp), fontWeight = FontWeight.Bold)
+            Text("Thứ / Ngày", Modifier.width(90.dp), fontWeight = FontWeight.Bold, fontSize = fontSizePt.sp)
+            if (hienBuoi) Text("Buổi", Modifier.width(50.dp), fontWeight = FontWeight.Bold, fontSize = fontSizePt.sp)
+            Text("Tiết", Modifier.width(40.dp), fontWeight = FontWeight.Bold, fontSize = fontSizePt.sp)
+            Text("Môn học", Modifier.width(110.dp), fontWeight = FontWeight.Bold, fontSize = fontSizePt.sp)
+            if (hienPpct) Text("PPCT", Modifier.width(50.dp), fontWeight = FontWeight.Bold, fontSize = fontSizePt.sp)
+            Text("Tên bài dạy", Modifier.width(220.dp), fontWeight = FontWeight.Bold, fontSize = fontSizePt.sp)
+            if (hienGhiChu) Text("Ghi chú", Modifier.width(140.dp), fontWeight = FontWeight.Bold, fontSize = fontSizePt.sp)
         }
         HorizontalDivider()
 
@@ -1185,19 +1415,19 @@ private fun BangPreviewLbg(tuan: TuanLbg, modifier: Modifier = Modifier) {
         } else {
             tuan.dong.forEach { d ->
                 Row(Modifier.padding(6.dp), verticalAlignment = Alignment.CenterVertically) {
-                    Text(LbgGenerator.TEN_THU.getOrElse(d.thu) { "" }, Modifier.width(90.dp), style = MaterialTheme.typography.bodySmall)
-                    Text(LbgGenerator.TEN_BUOI.getOrElse(d.buoi) { "" }, Modifier.width(50.dp), style = MaterialTheme.typography.bodySmall)
-                    Text("${d.tiet}", Modifier.width(40.dp), style = MaterialTheme.typography.bodySmall)
+                    Text(LbgGenerator.TEN_THU.getOrElse(d.thu) { "" }, Modifier.width(90.dp), fontSize = (fontSizePt - 2).sp)
+                    if (hienBuoi) Text(LbgGenerator.TEN_BUOI.getOrElse(d.buoi) { "" }, Modifier.width(50.dp), fontSize = (fontSizePt - 2).sp)
+                    Text("${d.tiet}", Modifier.width(40.dp), fontSize = (fontSizePt - 2).sp)
                     Text(
                         d.tenMon,
                         Modifier.width(110.dp),
                         fontWeight = FontWeight.SemiBold,
                         color = MonColors.colorFor(d.tenMon),
-                        style = MaterialTheme.typography.bodySmall,
+                        fontSize = (fontSizePt - 2).sp,
                     )
-                    Text("${d.ppct}", Modifier.width(50.dp), style = MaterialTheme.typography.bodySmall)
-                    Text(d.tenBai, Modifier.width(220.dp), style = MaterialTheme.typography.bodySmall, maxLines = 2)
-                    Text(d.ghiChu, Modifier.width(140.dp), style = MaterialTheme.typography.labelSmall)
+                    if (hienPpct) Text("${d.ppct}", Modifier.width(50.dp), fontSize = (fontSizePt - 2).sp)
+                    Text(d.tenBai, Modifier.width(220.dp), fontSize = (fontSizePt - 2).sp, maxLines = 2)
+                    if (hienGhiChu) Text(d.ghiChu, Modifier.width(140.dp), fontSize = (fontSizePt - 4).sp)
                 }
                 HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
             }
