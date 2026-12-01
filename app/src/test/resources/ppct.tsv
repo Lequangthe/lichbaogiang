@@ -1,0 +1,1121 @@
+mon	tiet	tenBai	ghiChu
+Tiếng Việt	1	Đọc: Ngày gặp lại	
+Tiếng Việt	2	Nói và nghe: Mùa hè của em	Tích hợp AI,KNS
+Tiếng Việt	3	Viết: Nghe – viết: Em yêu mùa hè	Tích hợp KNS
+Tiếng Việt	4	Đọc: Về thăm quê	
+Tiếng Việt	5	Viết: Ôn chữ hoa: A, Ă, Â	Tích hợp QCN,AI
+Tiếng Việt	6	Luyện tập: Từ chỉ sự vật, hoạt động	Tích hợp KNS
+Tiếng Việt	7	Luyện tập: Viết tin nhắn	Tích hợp NLS
+Tiếng Việt	8	Đọc: Cánh rừng trong nắng	Tích hợp AI,GDBVMT
+Tiếng Việt	9	Nói và nghe: Sự tích loài hoa của mùa hạ	Tích hợp AI,GDBVMT
+Tiếng Việt	10	Viết: Nghe – viết: Cánh rừng trong nắng	Tích hợp GDBVMT
+Tiếng Việt	11	Đọc: Lần đầu ra biển	Tích hợp QPAN,ATGT,KNS
+Tiếng Việt	12	Đọc mở rộng	Tích hợp QPAN,ATGT,KNS
+Tiếng Việt	13	Luyện tập: Từ ngữ chỉ đặc điểm	Tích hợp NLS,KNS
+Tiếng Việt	14	Luyện tập: Viết đoạn văn kể lại một hoạt động em đã cùng làm với người thân trong gia đình	Tích hợp ATGT,AI,GDBVMT
+Tiếng Việt	15	Đọc: Nhật kí tập bơi	Tích hợp QCN,NLS,KNS
+Tiếng Việt	16	Nói và nghe: Một buổi tập luyện	Tích hợp QCN,NLS,KNS
+Tiếng Việt	17	Viết: Nghe – viết: Mặt trời nhỏ	Tích hợp ĐĐLS,AI
+Tiếng Việt	18	Đọc: Tập nấu ăn	Tích hợp AI,KNS
+Tiếng Việt	19	Viết: Ôn chữ hoa B, C	Tích hợp AI,KNS
+Tiếng Việt	20	Luyện tập: Mở rộng vốn từ về từ chỉ hoạt động	Tích hợp NLS,KNS
+Tiếng Việt	21	Luyện tập: Viết đoạn văn về cách làm một món ăn	Tích hợp AI
+Tiếng Việt	22	Đọc: Mùa hè lấp lánh	Tích hợp QCN,AI,GDBVMT
+Tiếng Việt	23	Nói và nghe: Kể chuyện Chó đốm con và mặt trời	Tích hợp QCN,AI,GDBVMT
+Tiếng Việt	24	Viết: Nghe – viết: Mùa hè lấp lánh	Tích hợp NLS,GDBVMT
+Tiếng Việt	25	Đọc: Tạm biệt mùa hè	Tích hợp AI,NLS,KNS
+Tiếng Việt	26	Đọc mở rộng	Tích hợp AI,NLS,KNS
+Tiếng Việt	27	Luyện tập: Mở rộng vốn từ về mùa hè. Dấu chấm, dấu hai chấm	Tích hợp KNS
+Tiếng Việt	28	Luyện tập: Viết đoạn văn nêu tình cảm, cảm xúc đối với một người bạn	Tích hợp AI
+Tiếng Việt	29	Đọc: Đi học vui sao	Tích hợp QCN,AI,KNS
+Tiếng Việt	30	Nói và nghe: Tới lớp, tới trường	Tích hợp QCN,AI,KNS
+Tiếng Việt	31	Viết: Nhớ - viết: Đi học vui sao	Tích hợp ĐĐLS
+Tiếng Việt	32	Đọc: Con đường đến trường	Tích hợp ATGT,AI,NLS,KNS
+Tiếng Việt	33	Viết: Ôn chữ hoa D, Đ	Tích hợp ATGT,AI,NLS,KNS
+Tiếng Việt	34	Luyện tập: Từ chỉ đặc điểm. Câu nêu đặc điểm	Tích hợp KNS
+Tiếng Việt	35	Luyện tập: Viết đoạn văn nêu tình cảm, cảm xúc với người mà em yêu quý	Tích hợp AI
+Tiếng Việt	36	Đọc: Lời giải toán đặc biệt	Tích hợp QCN
+Tiếng Việt	37	Nói và nghe: Kể chuyện Đội viên tương lai	Tích hợp QCN
+Tiếng Việt	38	Viết: Nghe - viết: Lời giải toán đặc biệt	Tích hợp ĐĐLS
+Tiếng Việt	39	Đọc: Bài tập làm văn	Tích hợp AI
+Tiếng Việt	40	Đọc mở rộng	Tích hợp AI
+Tiếng Việt	41	Luyện tập: Mở rộng vốn từ về nhà trường. Câu hỏi	Tích hợp KNS
+Tiếng Việt	42	Luyện tập: Điền thông tin vào mẫu đơn xin vào Đội	Tích hợp NLS
+Tiếng Việt	43	Đọc: Bàn tay cô giáo	Tích hợp GDBVMT
+Tiếng Việt	44	Nói và nghe: Một giờ học thú vị	Tích hợp GDBVMT
+Tiếng Việt	45	Viết: Nghe - viết: Nghe thầy đọc thơ	Tích hợp ĐĐLS
+Tiếng Việt	46	Đọc: Cuộc họp của chữ viết	Tích hợp ĐĐLS
+Tiếng Việt	47	Viết: Ôn chữ hoa E, Ê	Tích hợp ĐĐLS
+Tiếng Việt	48	Luyện tập: Câu kể. Các dấu câu kết thúc	Tích hợp AI,KNS
+Tiếng Việt	49	Luyện tập: Viết đoạn văn giới thiệu về bản thân	Tích hợp NLS
+Tiếng Việt	50	Đọc: Thư viện	Tích hợp AI
+Tiếng Việt	51	Nói và nghe: Kể chuyện Mặt trời mọc ở đằng... tây!	Tích hợp AI
+Tiếng Việt	52	Viết: Nghe - viết: Thư viện	Tích hợp ĐĐLS
+Tiếng Việt	53	Đọc: Ngày em vào Đội	Tích hợp LTCM,ĐĐLS
+Tiếng Việt	54	Đọc mở rộng	Tích hợp LTCM,ĐĐLS
+Tiếng Việt	55	Luyện tập: Mở rộng vốn từ về thư viện. Câu cảm	Tích hợp KNS
+Tiếng Việt	56	Luyện tập: Viết thông báo	Tích hợp NLS
+Tiếng Việt	57	Ôn Tập Giữa Học Kì I	
+Tiếng Việt	58	Ôn tập giữa học kì I (tiết 1)	Tích hợp NLS
+Tiếng Việt	59	Ôn tập giữa học kì I (tiết 2)	
+Tiếng Việt	60	Ôn tập giữa học kì I (tiết 3)	Tích hợp AI
+Tiếng Việt	61	Ôn tập giữa học kì I (tiết 4)	
+Tiếng Việt	62	Ôn tập giữa học kì I (tiết 5)	
+Tiếng Việt	63	Ôn tập giữa học kì I (tiết 6)	
+Tiếng Việt	64	Đọc: Ngưỡng cửa	Tích hợp QCN,LTCM,ĐĐLS
+Tiếng Việt	65	Nói và nghe: Kể chuyện Sự tích nhà sàn	Tích hợp QCN,LTCM,ĐĐLS
+Tiếng Việt	66	Viết: Nghe – viết: Đồ đạc trong nhà	Tích hợp LTCM,ĐĐLS,NLS
+Tiếng Việt	67	Đọc: Món quà đặc biệt	Tích hợp QCN,LTCM,ĐĐLS,AI
+Tiếng Việt	68	Viết: Ôn chữ hoa G, H	Tích hợp QCN,LTCM,ĐĐLS,AI
+Tiếng Việt	69	Luyện tập: Từ chỉ đặc điểm. Câu khiến.	Tích hợp LTCM,ĐĐLS,NLS,KNS
+Tiếng Việt	70	Luyện tập: Viết đoạn văn tả một đồ vật.	Tích hợp AI
+Tiếng Việt	71	Đọc: Khi cả nhà bé tí	Tích hợp QCN,LTCM,ĐĐLS,AI
+Tiếng Việt	72	Nói và nghe: Những người yêu thương	Tích hợp QCN,LTCM,ĐĐLS,AI
+Tiếng Việt	73	Viết: Nghe – viết: Khi cả nhà bé tí	Tích hợp QCN,LTCM,ĐĐLS
+Tiếng Việt	74	Đọc: Trò chuyện cùng mẹ	Tích hợp LTCM,ĐĐLS,NLS
+Tiếng Việt	75	Đọc mở rộng	Tích hợp LTCM,ĐĐLS,NLS
+Tiếng Việt	76	Luyện tập: Mở rộng vốn từ về người thân. Dấu hai chấm	Tích hợp LTCM,ĐĐLS
+Tiếng Việt	77	Luyện tập: Viết đoạn văn tả ngôi nhà của mình	Tích hợp QCN,AI
+Tiếng Việt	78	Đọc: Tia nắng bé nhỏ	Tích hợp AI,KNS
+Tiếng Việt	79	Nói và nghe: Kể chuyện Tia nắng bé nhỏ	Tích hợp AI,KNS
+Tiếng Việt	80	Viết: Nghe – viết: Kho sách của ông bà.	Tích hợp QCN
+Tiếng Việt	81	Đọc: Để cháu nắm tay ông	Tích hợp GDĐP,GDBVMT
+Tiếng Việt	82	Viết: Ôn chữ hoa I, K	Tích hợp GDĐP,GDBVMT
+Tiếng Việt	83	Luyện tập: Từ ngữ chỉ hoạt động, đặc điểm. Câu kể	Tích hợp NLS,KNS
+Tiếng Việt	84	Luyện tập: Viết đoạn văn nêu tình cảm, cảm xúc đối với người thân	
+Tiếng Việt	85	Đọc: Tôi yêu em tôi	Tích hợp QCN
+Tiếng Việt	86	Nói và nghe: Tình cảm anh chị em	Tích hợp QCN
+Tiếng Việt	87	Viết: Nghe – viết: Tôi yêu em tôi	Tích hợp QCN
+Tiếng Việt	88	Đọc: Bạn nhỏ trong nhà.	Tích hợp QCN,AI,KNS
+Tiếng Việt	89	Đọc mở rộng	Tích hợp QCN,AI,KNS
+Tiếng Việt	90	Luyện tập: Mở rộng vốn từ về bạn trong nhà. So sánh	Tích hợp NLS
+Tiếng Việt	91	Luyện tập: Viết đoạn văn tả đồ vật.	
+Tiếng Việt	92	Đọc: Những bậc đá chạm mây.	Tích hợp AI,KNS
+Tiếng Việt	93	Nói và nghe: Kể chuyện những bậc đá chạm mây.	Tích hợp AI,KNS
+Tiếng Việt	94	Viết: Nghe – viết: Những bậc đá chạm mây	Tích hợp LTCM,ĐĐLS
+Tiếng Việt	95	Đọc: Đi tìm mặt trời.	Tích hợp LTCM,ĐĐLS
+Tiếng Việt	96	Viết: Ôn chữ hoa L	Tích hợp LTCM,ĐĐLS
+Tiếng Việt	97	Luyện tập: Từ trái nghĩa. Câu khiến	Tích hợp NLS,KNS
+Tiếng Việt	98	Luyện tập: Viết đoạn văn nêu lí do thích hoặc không thích một nhân vật trong câu chuyện em đã đọc hoặc đã nghe.	Tích hợp QCN
+Tiếng Việt	99	Đọc: Những chiếc áo ấm	Tích hợp AI,KNS
+Tiếng Việt	100	Nói và nghe: Thêm sức thêm tài	Tích hợp AI,KNS
+Tiếng Việt	101	Viết: Nghe – viết: Trong vườn	Tích hợp LTCM,ĐĐLS
+Tiếng Việt	102	Đọc: Con đường của bé.	Tích hợp NLS
+Tiếng Việt	103	Đọc mở rộng	Tích hợp NLS
+Tiếng Việt	104	Luyện tập: Mở rộng vốn từ về nghề nghiệp. Câu hỏi	Tích hợp LTCM,ĐĐLS,KNS
+Tiếng Việt	105	Luyện tập: Viết đoạn văn nêu lí do thích hoặc không thích một nhân vật trong câu chuyện em đã đọc.	Tích hợp QCN
+Tiếng Việt	106	Đọc: Ngôi nhà trong cỏ	Tích hợp AI,GDBVMT
+Tiếng Việt	107	Nói và nghe: Kể chuyện Hàng xóm của tắc kè	Tích hợp AI,GDBVMT
+Tiếng Việt	108	Viết: Nghe – viết: Gió	Tích hợp LTCM,ĐĐLS
+Tiếng Việt	109	Đọc: Những ngọn hải đăng	Tích hợp GDBVMT
+Tiếng Việt	110	Viết: Ôn chữ hoa M, N	Tích hợp GDBVMT
+Tiếng Việt	111	Luyện tập: Từ chỉ sự vật, hoạt động. Hỏi – đáp về sự vật, hoạt động	Tích hợp KNS
+Tiếng Việt	112	Luyện tập: Viết thư	Tích hợp NLS
+Tiếng Việt	113	Đọc: Người làm đồ chơi	Tích hợp KNS
+Tiếng Việt	114	Nói và nghe: Kể chuyện Người làm đồ chơi	Tích hợp KNS
+Tiếng Việt	115	Viết: Nghe – viết: Người làm đồ chơi	Tích hợp LTCM,ĐĐLS
+Tiếng Việt	116	Đọc: Cây bút thần	Tích hợp AI
+Tiếng Việt	117	Đọc mở rộng	Tích hợp AI
+Tiếng Việt	118	Luyện tập: Mở rộng vốn từ về thành thị và nông thôn. So sánh.	Tích hợp GDBVMT
+Tiếng Việt	119	Luyện tập: Viết thư và phong bì thư.	Tích hợp NLS
+Tiếng Việt	120	Ôn Tập Và Đánh Giá Cuối Học Kì I	Tích hợp AI
+Tiếng Việt	121	Ôn tập và đánh giá cuối học kì I (tiết 1)	Tích hợp NLS
+Tiếng Việt	122	Ôn tập và đánh giá cuối học kì I (tiết 2)	
+Tiếng Việt	123	Ôn tập và đánh giá cuối học kì I (tiết 3)	
+Tiếng Việt	124	Ôn tập và đánh giá cuối học kì I (tiết 4)	
+Tiếng Việt	125	Ôn tập và đánh giá cuối học kì I (tiết 5)	
+Tiếng Việt	126	Ôn tập và đánh giá cuối học kì I (tiết 6)	
+Tiếng Việt	127	Đọc: Bầu trời	Tích hợp AI,NLS
+Tiếng Việt	128	Nói và nghe: Bầu trời trong mắt em	Tích hợp AI,NLS
+Tiếng Việt	129	Viết: Nghe – viết: Buổi sáng	Tích hợp ĐĐLS
+Tiếng Việt	130	Đọc: Mưa	Tích hợp GDBVMT
+Tiếng Việt	131	Viết: Ôn chữ hoa O, Ô, Ơ	Tích hợp GDBVMT
+Tiếng Việt	132	Luyện tập: Mở rộng vốn từ hiện tượng thiên nhiên. Câu cảm, câu khiến.	Tích hợp NLS
+Tiếng Việt	133	Luyện tập: Viết đoạn văn kể lại diễn biến một hoạt động ngoài trời	
+Tiếng Việt	134	Đọc: Cóc kiện trời	Tích hợp AI,GDBVMT
+Tiếng Việt	135	Nói và nghe: Kể chuyện Cóc kiện trời	Tích hợp AI,GDBVMT
+Tiếng Việt	136	Viết: Nghe – viết: Trăng trên biển	Tích hợp ĐĐLS
+Tiếng Việt	137	Đọc: Những cái tên đáng yêu	Tích hợp NLS
+Tiếng Việt	138	Đọc mở rộng	Tích hợp NLS
+Tiếng Việt	139	Luyện tập: Từ ngữ có nghĩa giống nhau. Đặt và trả lời câu hỏi: Khi nào?	Tích hợp KNS
+Tiếng Việt	140	Luyện tập: Viết đoạn văn kể lại hoạt động quan sát được trong tranh	
+Tiếng Việt	141	Đọc: Ngày hội rừng xanh	Tích hợp AI,GDBVMT
+Tiếng Việt	142	Nói và nghe: Rừng	Tích hợp AI,GDBVMT
+Tiếng Việt	143	Viết: Nghe – viết: Chim chích bông	Tích hợp GDBVMT
+Tiếng Việt	144	Đọc: Cây gạo	Tích hợp GDBVMT
+Tiếng Việt	145	Viết: Ôn chữ hoa P, Q	Tích hợp GDBVMT
+Tiếng Việt	146	Luyện tập: So sánh. Đặt và TLCH: Ở đâu?	Tích hợp NLS,KNS
+Tiếng Việt	147	Luyện tập: Viết đoạn văn nêu tình cảm, cảm xúc về cảnh vật trong tranh.	
+Tiếng Việt	148	Đọc: Mặt trời xanh của tôi	Tích hợp ĐĐLS,AI
+Tiếng Việt	149	Nói và nghe: Kể chuyện Sự tích hoa mào gà	Tích hợp ĐĐLS,AI
+Tiếng Việt	150	Viết: Nhớ - viết: Mặt trời xanh của tôi	Tích hợp GDBVMT
+Tiếng Việt	151	Đọc: Bầy voi rừng Trường Sơn	Tích hợp NLS
+Tiếng Việt	152	Đọc mở rộng	Tích hợp NLS
+Tiếng Việt	153	Luyện tập: Mở rộng vốn từ về núi rừng. Đặt và TLCH: Khi nào?, Ở đâu?	Tích hợp GDBVMT
+Tiếng Việt	154	Luyện tập: Viết đoạn văn nêu tình cảm, cảm xúc về cảnh vật em yêu thích	
+Tiếng Việt	155	Đọc: Lời kêu gọi toàn dân tập thể dục	Tích hợp AI
+Tiếng Việt	156	Nói và nghe: Học từ bạn	Tích hợp AI
+Tiếng Việt	157	Viết: Nghe- viết: Lời kêu gọi toàn dân tập thể dục.	Tích hợp KNS
+Tiếng Việt	158	Đọc: Quả hồng của thỏ con	Tích hợp ĐĐLS,AI
+Tiếng Việt	159	Viết: Ôn chữ hoa R, S	Tích hợp ĐĐLS,AI
+Tiếng Việt	160	Luyện tập: Từ ngữ có nghĩa giống nhau. Dấu gạch ngang	Tích hợp NLS,KNS
+Tiếng Việt	161	Luyện tập: Viết đoạn văn nêu lí do thích hoặc không thích một nhân vật trong chuyện đã học.	Tích hợp QCN
+Tiếng Việt	162	Đọc: Chuyện bên cửa sổ	Tích hợp KNS
+Tiếng Việt	163	Nói và nghe: Kể chuyện Cậu bé đánh giày.	Tích hợp KNS
+Tiếng Việt	164	Viết: Nghe – viết: Chuyện bên cửa sổ.	Tích hợp ĐĐLS
+Tiếng Việt	165	Đọc: Tay trái và tay phải	Tích hợp NLS
+Tiếng Việt	166	Đọc mở rộng	Tích hợp NLS
+Tiếng Việt	167	Luyện tập: Dấu ngoặc kép. Đặt và trả lời câu hỏi: Bằng gì?	Tích hợp KNS
+Tiếng Việt	168	Luyện tập: Viết đoạn văn nêu lí do thích hoặc không thích một nhân vật trong chuyện đã đọc, đã nghe.	Tích hợp QCN
+Tiếng Việt	169	Đọc: Mèo đi câu cá	Tích hợp AI,KNS
+Tiếng Việt	170	Nói và nghe: Cùng vui làm việc	Tích hợp AI,KNS
+Tiếng Việt	171	Viết: Nghe – viết: Bài học của gấu	Tích hợp ĐĐLS
+Tiếng Việt	172	Đọc: Học nghề	Tích hợp GDBVMT
+Tiếng Việt	173	Viết: Ôn chữ hoa T, U, Ư	Tích hợp GDBVMT
+Tiếng Việt	174	Luyện tập: Dấu gạch ngang. Dấu ngoặc kép	Tích hợp NLS,KNS
+Tiếng Việt	175	Luyện tập: Viết đoạn văn về ước mơ của em	
+Tiếng Việt	176	Đọc: Ngày như thế nào là đẹp?	Tích hợp GDBVMT
+Tiếng Việt	177	Nói và nghe: Kể chuyện Ngày như thế nào là đẹp?	Tích hợp GDBVMT
+Tiếng Việt	178	Viết: Nghe – viết: Ngày như thế nào là đẹp?	Tích hợp ĐĐLS
+Tiếng Việt	179	Đọc: A lô, tớ đây.	Tích hợp AI
+Tiếng Việt	180	Đọc mở rộng	Tích hợp AI
+Tiếng Việt	181	Luyện tập: Mở rộng vốn từ về giao tiếp. Câu kể, câu hỏi	Tích hợp KNS
+Tiếng Việt	182	Luyện tập: Viết thư điện tử	Tích hợp NLS
+Tiếng Việt	183	Ôn Tập Giữa Học Kì II	Tích hợp AI
+Tiếng Việt	184	Ôn tập giữa học kì II (tiết 1)	Tích hợp NLS
+Tiếng Việt	185	Ôn tập giữa học kì II (tiết 2)	
+Tiếng Việt	186	Ôn tập giữa học kì II (tiết 3)	
+Tiếng Việt	187	Ôn tập giữa học kì II (tiết 4)	
+Tiếng Việt	188	Ôn tập giữa học kì II (tiết 5)	
+Tiếng Việt	189	Ôn tập giữa học kì II (tiết 6)	
+Tiếng Việt	190	Đọc: Đất nước là gì?	Tích hợp QPAN,AI,NLS
+Tiếng Việt	191	Nói và nghe: Cảnh đẹp đất nước.	Tích hợp QPAN,AI,NLS
+Tiếng Việt	192	Viết: Nghe – viết: Bản em	Tích hợp ĐĐLS
+Tiếng Việt	193	Đọc: Núi quê tôi	Tích hợp QPAN,GDBVMT
+Tiếng Việt	194	Viết: Ôn viết chữ hoa V, X	Tích hợp QPAN,GDBVMT
+Tiếng Việt	195	Luyện tập: Từ ngữ có nghĩa giống nhau. So sánh.	Tích hợp KNS
+Tiếng Việt	196	Luyện tập: Viết đoạn văn nêu tình cảm, cảm xúc về một cảnh đẹp của đất nước.	
+Tiếng Việt	197	Đọc: Sông Hương	Tích hợp AI,NLS
+Tiếng Việt	198	Nói và nghe: Kể chuyện Sơn Tinh, Thủy Tinh.	Tích hợp AI,NLS
+Tiếng Việt	199	Viết: Nghe – viết: Chợ Hòn Gai.	Tích hợp ĐĐLS
+Tiếng Việt	200	Đọc: Tiếng nước mình.	Tích hợp QPAN,NLS
+Tiếng Việt	201	Đọc mở rộng	Tích hợp QPAN,NLS
+Tiếng Việt	202	Luyện tập: Mở rộng vốn từ về đất nước. Câu cảm, câu khiến	Tích hợp ĐĐLS
+Tiếng Việt	203	Luyện tập: Viết đoạn văn nêu tình cảm, cảm xúc về một cảnh đẹp của đất nước.	
+Tiếng Việt	204	Đọc: Nhà rông	Tích hợp ĐĐLS,QPAN,AI
+Tiếng Việt	205	Nói và nghe: Quê hương em.	Tích hợp ĐĐLS,QPAN,AI
+Tiếng Việt	206	Viết: Nghe – viết: Nhà rông	Tích hợp QCN
+Tiếng Việt	207	Đọc: Sự tích ông Đùng, bà Đùng.	Tích hợp ĐĐLS
+Tiếng Việt	208	Viết: Ôn chữ hoa Y	Tích hợp ĐĐLS
+Tiếng Việt	209	Luyện tập: Dấu ngoặc kép, dấu gạch ngang	Tích hợp ĐĐLS,NLS
+Tiếng Việt	210	Luyện tập: Viết đoạn nêu lí do yêu thích một nhân vật trong câu chuyện đã đọc, đã nghe.	
+Tiếng Việt	211	Đọc: Hai Bà Trưng.	Tích hợp AI
+Tiếng Việt	212	Nói và nghe: Kể chuyện Hai Bà Trưng.	Tích hợp AI
+Tiếng Việt	213	Viết: Nghe – viết: Hai Bà Trưng	Tích hợp ĐĐLS
+Tiếng Việt	214	Đọc: Cùng Bác qua suối.	Tích hợp QPAN,NLS
+Tiếng Việt	215	Đọc mở rộng	Tích hợp QPAN,NLS
+Tiếng Việt	216	Luyện tập: Mở rộng vốn từ về lễ hội. Dấu ngoặc kép, dấu gạch ngang.	Tích hợp ĐĐLS
+Tiếng Việt	217	Luyện tập: Viết đoạn văn về nhân vật yêu thích trong câu chuyện em đã đọc, đã nghe.	
+Tiếng Việt	218	Đọc: Ngọn lửa Ô – lim – pích	Tích hợp ĐĐLS,QPAN
+Tiếng Việt	219	Nói và nghe: Kể chuyện: Đất quý, đất yêu.	Tích hợp ĐĐLS,QPAN
+Tiếng Việt	220	Viết: Nghe – viết: Ngọn lửa Ô – lim - pích	Tích hợp QPAN
+Tiếng Việt	221	Đọc: Rô – bốt ở quanh ta.	Tích hợp AI
+Tiếng Việt	222	Viết: Ôn chữ hoa A, Ă, Â, Q ( kiểu 2)	Tích hợp AI
+Tiếng Việt	223	Luyện tập: Dấu hai chấm, dấu phẩy. Đặt và trả lời câu hỏi: Để làm gì?	Tích hợp KNS
+Tiếng Việt	224	Luyện tập: Viết bản tin.	Tích hợp NLS
+Tiếng Việt	225	Đọc: Thư của ông Trái Đất gửi các bạn nhỏ.	Tích hợp AI
+Tiếng Việt	226	Nói và nghe: Môi trường của chúng ta.	Tích hợp AI
+Tiếng Việt	227	Viết: Nghe – viết: Em nghĩ về Trái Đất.	Tích hợp GDBVMT
+Tiếng Việt	228	Đọc: Những điều nhỏ tớ làm cho Trái Đất.	Tích hợp GDBVMT
+Tiếng Việt	229	Đọc mở rộng.	Tích hợp GDBVMT
+Tiếng Việt	230	Luyện tập: Ôn tập các dấu câu, các kiểu câu đã học.	
+Tiếng Việt	231	Luyện tập: Viết đoạn văn kể lại một việc làm góp phần bảo vệ môi trường.	Tích hợp NLS,GDBVMT
+Tiếng Việt	232	Đọc: Bác sĩ Y – éc – xanh.	Tích hợp QCN
+Tiếng Việt	233	Nói và nghe: Người nổi tiếng.	Tích hợp QCN
+Tiếng Việt	234	Viết: Nghe – viết: Bác sĩ Y – éc – xanh.	Tích hợp ĐĐLS
+Tiếng Việt	235	Đọc: Một mái nhà chung	Tích hợp QCN,AI,GDBVMT
+Tiếng Việt	236	Viết: Ôn chữ hoa M, N, V ( kiểu 2)	Tích hợp QCN,AI,GDBVMT
+Tiếng Việt	237	Luyện tập: Mở rộng vốn từ Trái Đất. Ôn tập các kiểu câu đã học.	Tích hợp NLS
+Tiếng Việt	238	Luyện tập: Viết đoạn văn tả bức tranh về Trái Đất.	Tích hợp GDBVMT
+Tiếng Việt	239	Ôn Tập Và Đánh Giá Cuối Học Kì II	
+Tiếng Việt	240	Ôn tập và đánh giá cuối học kì II (tiết 1)	Tích hợp NLS
+Tiếng Việt	241	Ôn tập và đánh giá cuối học kì II (tiết 2)	
+Tiếng Việt	242	Ôn tập và đánh giá cuối học kì II (tiết 3)	
+Tiếng Việt	243	Ôn tập và đánh giá cuối học kì II (tiết 4)	
+Tiếng Việt	244	Ôn tập và đánh giá cuối học kì II (tiết 5)	
+Tiếng Việt	245	Ôn tập và đánh giá cuối học kì II (tiết 6)	
+Toán	1	Bài 1: Ôn tập các số đến 1 000 (tiết 1)	
+Toán	2	Bài 1: Ôn tập các số đến 1 000 (tiết 2)	Tích hợp NLS
+Toán	3	Bài 2: Ôn tập phép cộng, phép trừ trong phạm vi 1000 (tiết 1)	Tích hợp AI
+Toán	4	Bài 2: Ôn tập phép cộng, phép trừ trong phạm vi 1000 (tiết 2)	Tích hợp NLS
+Toán	5	Bài 3. Tìm thành phần trong phép cộng, phép trừ (tiết 1)	Tích hợp AI
+Toán	6	Bài 3. Tìm thành phần trong phép cộng, phép trừ (tiết 2)	Tích hợp NLS
+Toán	7	Bài 4. Ôn tập bảng nhân 2,5; bảng chia 2,5 (tiết 1)	
+Toán	8	Bài 4. Ôn tập bảng nhân 2,5; bảng chia 2,5 (tiết 2)	
+Toán	9	Bài 5. Bảng nhân 3, bảng chia 3 (tiết 1)	Tích hợp AI
+Toán	10	Bài 5. Bảng nhân 3, bảng chia 3 (tiết 2)	
+Toán	11	Bài 6. Bảng nhân 4, bảng chia 4 (tiết 1)	
+Toán	12	Bài 6. Bảng nhân 4, bảng chia 4 (tiết 2)	
+Toán	13	Bài 7. Ôn tập hình học và đo lường (tiết 1)	Tích hợp AI,NLS
+Toán	14	Bài 7. Ôn tập hình học và đo lường (tiết 2)	Tích hợp NLS,GDBVMT
+Toán	15	Bài 8. Luyện tập chung (tiết 1)	Tích hợp GDBVMT
+Toán	16	Bài 8. Luyện tập chung (tiết 2)	Tích hợp LTCM,ĐĐLS
+Toán	17	Bài 8. Luyện tập chung (tiết 3)	Tích hợp LTCM,ĐĐLS
+Toán	18	Bài 9. Bảng nhân 6, bảng chia 6 (tiết 1)	Tích hợp AI
+Toán	19	Bài 9. Bảng nhân 6, bảng chia 6 (tiết 2)	
+Toán	20	Bài 10. Bảng nhân 7, bảng chia 7 (tiết 1)	
+Toán	21	Bài 10. Bảng nhân 7, bảng chia 7 (tiết 2)	
+Toán	22	Bài 11. Bảng nhân 8, bảng chia 8 (tiết 1)	Tích hợp GDBVMT
+Toán	23	Bài 11. Bảng nhân 8, bảng chia 8 (tiết 2)	Tích hợp AI
+Toán	24	Bài 12. Bảng nhân 9, bảng chia 9 (tiết 1)	Tích hợp KNS
+Toán	25	Bài 12. Bảng nhân 9, bảng chia 9 (tiết 2)	
+Toán	26	Bài 12. Bảng nhân 9, bảng chia 9 (tiết 3)	Tích hợp STEM
+Toán	27	Bài 13. Tìm thành phần trong phép nhân, phép chia (tiết 1)	Tích hợp AI
+Toán	28	Bài 13. Tìm thành phần trong phép nhân, phép chia (tiết 2)	Tích hợp ATGT
+Toán	29	Bài 14. Một phần mấy (tiết 1)	
+Toán	30	Bài 14. Một phần mấy (tiết 2)	
+Toán	31	Bài 15. Luyện tập chung (tiết 1)	
+Toán	32	Bài 15. Luyện tập chung(tiết 2)	
+Toán	33	Bài 16. Điểm ở giữa, trung điểm của đoạn thẳng (tiết 1)	Tích hợp AI
+Toán	34	Bài 16. Điểm ở giữa, trung điểm của đoạn thẳng (tiết 2)	Tích hợp AI
+Toán	35	Bài 17. Hình tròn. Tâm, bán kính, đường kính của hình tròn	Tích hợp NLS
+Toán	36	Bài 18. Góc, góc vuông, góc không vuông	Tích hợp NLS
+Toán	37	Bài 19. Hình tam giác, hình tứ giác. Hình vuông, hình chữ nhật (tiết 1)	Tích hợp AI
+Toán	38	Bài 19. Hình tam giác, hình tứ giác. Hình vuông, hình chữ nhật (tiết 2)	Tích hợp NLS
+Toán	39	Bài 19. Hình tam giác, hình tứ giác. Hình vuông, hình chữ nhật (tiết 3)	Tích hợp NLS
+Toán	40	Bài 20. Thực hành vẽ góc vuông, vẽ đường tròn, hình vuông, hình chữ nhật và vẽ trang trí (tiết 1)	Tích hợp NLS
+Toán	41	Bài 20. Thực hành vẽ góc vuông, vẽ đường tròn, hình vuông, hình chữ nhật và vẽ trang trí (tiết 2)	Tích hợp NLS
+Toán	42	Bài 21. Khối lập phương, khối hộp chữ nhật	Tích hợp NLS
+Toán	43	Bài 22. Luyện tập chung (tiết 1)	Tích hợp AI
+Toán	44	Bài 22. Luyện tập chung (tiết 2)	Tích hợp NLS
+Toán	45	Bài 23. Nhân số có 2 chữ số với số có một chữ số (tiết 1)	
+Toán	46	Bài 23. Nhân số có 2 chữ số với số có một chữ số (tiết 2)	Tích hợp AI,NLS
+Toán	47	Bài 24. Gấp một số lên một số lần (tiết 1)	Tích hợp AI
+Toán	48	Bài 24. Gấp một số lên một số lần (tiết 2)	
+Toán	49	Bài 25. Phép chia hết, phép chia có dư (tiết 1)	Tích hợp AI
+Toán	50	Bài 25. Phép chia hết, phép chia có dư (tiết 2)	
+Toán	51	Bài 26. Chia số có hai chữ số cho số có một chữ số (tiết 1)	Tích hợp AI,NLS
+Toán	52	Bài 26. Chia số có hai chữ số cho số có một chữ số (tiết 2)	Tích hợp AI
+Toán	53	Bài 26. Chia số có hai chữ số cho số có một chữ số (tiết 3)	
+Toán	54	Bài 27. Giảm một số đi một số lần (tiết 1)	
+Toán	55	Bài 27. Giảm một số đi một số lần (tiết 2)	
+Toán	56	Bài 28. Bài toán giải bằng hai phép tính (tiết 1)	Tích hợp AI,NLS
+Toán	57	Bài 28. Bài toán giải bằng hai phép tính (tiết 2)	Tích hợp AI,NLS
+Toán	58	Bài 29. Luyện tập chung (tiết 1)	
+Toán	59	Bài 29. Luyện tập chung (tiết 2)	
+Toán	60	Bài 30. Mi-li-mét (tiết 1)	Tích hợp NLS
+Toán	61	Bài 30. Mi-li-mét (tiết 2)	Tích hợp NLS
+Toán	62	Bài 31. Gam	Tích hợp NLS
+Toán	63	Bài 32. Mi-li-lít	Tích hợp AI,NLS
+Toán	64	Bài 33. Nhiệt độ. Đơn vị đo nhiệt độ	Tích hợp AI
+Toán	65	Bài 34. Thực hành và trải nghiệm với các đơn vị mi-li-mét, gam, mi-li-lít, độ C (tiết 1)	Tích hợp AI,NLS
+Toán	66	Bài 34. Thực hành và trải nghiệm với các đơn vị mi-li-mét, gam, mi-li-lít, độ C (tiết 2)	Tích hợp NLS
+Toán	67	Bài 35. Luyện tập chung (tiết 1)	Tích hợp NLS
+Toán	68	Bài 35. Luyện tập chung (tiết 2)	Tích hợp KNS
+Toán	69	Bài 36. Nhân số có ba chữ số với số có một chữ số.(tiết 1)	Tích hợp AI
+Toán	70	Bài 36. Nhân số có ba chữ số với số có một chữ số.(tiết 2)	
+Toán	71	Bài 37. Chia số có ba chữ số cho số có một chữ số. (tiết 1)	Tích hợp AI,NLS
+Toán	72	Bài 37. Chia số có ba chữ số cho số có một chữ số (tiết 2)	
+Toán	73	Bài 37. Chia số có ba chữ số cho số có một chữ số (tiết 3)	
+Toán	74	Bài 38. Biểu thức số. Tính giá trị của biểu thức số (tiết 1)	Tích hợp NLS
+Toán	75	Bài 38. Biểu thức số. Tính giá trị của biểu thức số (tiết 2)	Tích hợp AI
+Toán	76	Bài 38. Biểu thức số. Tính giá trị của biểu thức số (tiết 3)	Tích hợp NLS
+Toán	77	Bài 38. Biểu thức số. Tính giá trị của biểu thức số (tiết 4)	Tích hợp AI
+Toán	78	Bài 39. So sánh số lớn gấp mấy lần số bé (tiết 1)	
+Toán	79	Bài 39. So sánh số lớn gấp mấy lần số bé (tiết 2)	
+Toán	80	Bài 40. Luyện tập chung (tiết 1)	
+Toán	81	Bài 40. Luyện tập chung (tiết 2)	
+Toán	82	Bài 41. Ôn tập phép nhân, phép chia trong phạm vi 100, 1 000 (tiết 1)	Tích hợp AI
+Toán	83	Bài 41. Ôn tập phép nhân, phép chia trong phạm vi 100, 1 000 (tiết 2)	
+Toán	84	Bài 41. Ôn tập phép nhân, phép chia trong phạm vi 100, 1 000 (tiết 3)	
+Toán	85	Bài 42. Ôn tập biểu thức số (tiết 1)	Tích hợp AI,NLS
+Toán	86	Bài 42. Ôn tập biểu thức số (tiết 2)	
+Toán	87	Bài 43. Ôn tập hình học và đo lường (tiết 1)	Tích hợp NLS
+Toán	88	Bài 43. Ôn tập hình học và đo lường (tiết 2)	Tích hợp AI,NLS,STEM
+Toán	89	Bài 44. Ôn tập chung (tiết 1)	Tích hợp AI,NLS
+Toán	90	Ôn tập và kiểm tra cuối HKI	Tích hợp AI,NLS
+Toán	91	Bài 45. Các số có bốn chữ số. Số 10 000 (tiết 1)	Tích hợp AI,NLS
+Toán	92	Bài 45. Các số có bốn chữ số. Số 10 000 (tiết 2)	Tích hợp NLS
+Toán	93	Bài 45. Các số có bốn chữ số. Số 10 000 (tiết 3)	Tích hợp NLS
+Toán	94	Bài 46. So sánh các số trong phạm vi 10 000 (tiết 1)	Tích hợp NLS
+Toán	95	Bài 46. So sánh các số trong phạm vi 10 000 (tiết 2)	Tích hợp GDĐP,NLS
+Toán	96	Bài 47. Làm quen với chữ số La Mã (tiết 1)	Tích hợp AI,NLS,STEM
+Toán	97	Bài 47. Làm quen với chữ số La Mã (tiết 2)	Tích hợp AI,NLS,STEM
+Toán	98	Bài 48. Làm tròn số đến hàng chục, hàng trăm	Tích hợp AI,NLS
+Toán	99	Bài 49. Luyện tập chung (tiết 1)	Tích hợp NLS
+Toán	100	Bài 49. Luyện tập chung (tiết 2)	Tích hợp GDBVMT
+Toán	101	Bài 49. Luyện tập chung (tiết 3)	Tích hợp ĐĐLS
+Toán	102	Bài 50. Chu vi hình tam giác, hình tứ giác, hình chữ nhật, hình vuông (tiết 1)	Tích hợp AI,NLS
+Toán	103	Bài 50. Chu vi hình tam giác, hình tứ giác, hình chữ nhật, hình vuông (tiết 2)	Tích hợp NLS
+Toán	104	Bài 50. Chu vi hình tam giác, hình tứ giác, hình chữ nhật, hình vuông (tiết 3)	Tích hợp NLS
+Toán	105	Bài 51. Diện tích của một hình. Xăng-ti-mét vuông (tiết 1)	Tích hợp AI,NLS
+Toán	106	Bài 51. Diện tích của một hình. Xăng-ti-mét vuông (tiết 2)	Tích hợp NLS
+Toán	107	Bài 52. Diện tích hình chữ nhật, diện tích hình vuông (tiết 1)	Tích hợp NLS
+Toán	108	Bài 52. Diện tích hình chữ nhật, diện tích hình vuông (tiết 2)	Tích hợp NLS
+Toán	109	Bài 52. Diện tích hình chữ nhật, diện tích hình vuông (tiết 3)	Tích hợp AI
+Toán	110	Bài 53. Luyện tập chung (tiết 1)	Tích hợp STEM
+Toán	111	Bài 53. Luyện tập chung (tiết 2)	Tích hợp STEM,GDBVMT
+Toán	112	Bài 53. Luyện tập chung (tiết 3)	Tích hợp STEM
+Toán	113	Bài 54. Phép cộng trong phạm vi 10 000 (tiết 1)	Tích hợp AI
+Toán	114	Bài 54. Phép cộng trong phạm vi 10 000 (tiết 2)	Tích hợp NLS
+Toán	115	Bài 55. Phép trừ trong phạm vi 10 000 (tiết 1)	Tích hợp NLS
+Toán	116	Bài 55. Phép trừ trong phạm vi 10 000 (tiết 2)	Tích hợp NLS
+Toán	117	Bài 56. Nhân số có bốn chữ số với số có một chữ số (tiết 1)	Tích hợp ATGT
+Toán	118	Bài 56. Nhân số có bốn chữ số với số có một chữ số (tiết 2)	Tích hợp AI
+Toán	119	Bài 56. Nhân số có bốn chữ số với số có một chữ số (tiết 3)	Tích hợp QPAN
+Toán	120	Bài 57. Chia số có bốn chữ số cho số có một chữ số (tiết 1)	Tích hợp QPAN
+Toán	121	Bài 57. Chia số có bốn chữ số cho số có một chữ số (tiết 2)	
+Toán	122	Bài 57. Chia số có bốn chữ số cho số có một chữ số (tiết 3)	Tích hợp QPAN
+Toán	123	Bài 58. Luyện tập chung (tiết 1)	Tích hợp AI
+Toán	124	Bài 58. Luyện tập chung (tiết 2)	Tích hợp QPAN
+Toán	125	Bài 58. Luyện tập chung (tiết 3)	
+Toán	126	Bài 59. Các số có năm chữ số. Số 100 000 (tiết 1)	Tích hợp AI,NLS
+Toán	127	Bài 59. Các số có năm chữ số. Số 100 000 (tiết 2)	Tích hợp NLS
+Toán	128	Bài 59. Các số có năm chữ số. Số 100 000 (tiết 3)	Tích hợp NLS
+Toán	129	Bài 59. Các số có năm chữ số. Số 100 000 (tiết 4)	Tích hợp NLS
+Toán	130	Bài 60. So sánh các số trong phạm vi 100 000 (tiết 1)	Tích hợp AI,NLS
+Toán	131	Bài 60. So sánh các số trong phạm vi 100 000 (tiết 2)	Tích hợp NLS
+Toán	132	Bài 61. Làm tròn các số đến hàng nghìn, hàng chục nghìn	Tích hợp NLS
+Toán	133	Bài 62. Luyện tập chung (tiết 1)	Tích hợp GDĐP
+Toán	134	Bài 62. Luyện tập chung (tiết 2)	Tích hợp AI
+Toán	135	Bài 62. Luyện tập chung (tiết 3)	
+Toán	136	Bài 63. Phép cộng trong phạm vi 100 000 (tiết 1)	Tích hợp AI
+Toán	137	Bài 63. Phép cộng trong phạm vi 100 000 (tiết 2)	
+Toán	138	Bài 64. Phép trừ trong phạm vi 100 000 (tiết 1)	Tích hợp AI,NLS
+Toán	139	Bài 64. Phép trừ trong phạm vi 100 000 (tiết 2)	
+Toán	140	Bài 65. Luyện tập chung	Tích hợp AI
+Toán	141	Bài 66. Xem đồng hồ. Tháng – năm (tiết 1)	Tích hợp AI,NLS
+Toán	142	Bài 66. Xem đồng hồ. Tháng – năm (tiết 2)	Tích hợp NLS
+Toán	143	Bài 67. Thực hành xem đồng hồ, xem lịch (tiết 1)	Tích hợp NLS
+Toán	144	Bài 67. Thực hành xem đồng hồ, xem lịch (tiết 2)	Tích hợp NLS
+Toán	145	Bài 68. Tiền Việt Nam (tiết 1)	Tích hợp ĐĐLS,AI
+Toán	146	Bài 68. Tiền Việt Nam (tiết 2)	Tích hợp NLS
+Toán	147	Bài 69. Luyện tập chung (tiết 1)	Tích hợp KNS
+Toán	148	Bài 69. Luyện tập chung (tiết 2)	Tích hợp ATGT,NLS
+Toán	149	Bài 69. Luyện tập chung (tiết 3)	
+Toán	150	Bài 70. Nhân số có năm chữ số với số có một chữ số (tiết 1)	Tích hợp AI
+Toán	151	Bài 70. Nhân số có năm chữ số với số có một chữ số (tiết 2)	Tích hợp NLS
+Toán	152	Bài 70. Nhân số có năm chữ số với số có một chữ số (tiết 3)	Tích hợp GDBVMT
+Toán	153	Bài 71. Chia số có năm chữ số cho số có một chữ số (tiết 1)	Tích hợp AI
+Toán	154	Bài 71. Chia số có năm chữ số cho số có một chữ số (tiết 2)	
+Toán	155	Bài 71. Chia số có năm chữ số cho số có một chữ số (tiết 3)	
+Toán	156	Bài 72. Luyện tập chung (tiết 1)	Tích hợp AI
+Toán	157	Bài 72. Luyện tập chung (tiết 2)	
+Toán	158	Bài 73. Thu thập, phân loại, ghi chép số liệu. Bảng số liệu (tiết 1)	Tích hợp AI,NLS
+Toán	159	Bài 73. Thu thập, phân loại, ghi chép số liệu. Bảng số liệu (tiết 2)	Tích hợp NLS
+Toán	160	Bài 73. Thu thập, phân loại, ghi chép số liệu. Bảng số liệu (tiết 3)	Tích hợp NLS
+Toán	161	Bài 74. Khả năng xảy ra của một sự kiện	Tích hợp AI
+Toán	162	Bài 75. Thực hành và trải nghiệm thu thập, phân loại, ghi chép số liệu, đọc bảng số liệu. (tiết 1)	Tích hợp AI,NLS
+Toán	163	Bài 75. Thực hành và trải nghiệm thu thập, phân loại, ghi chép số liệu, đọc bảng số liệu. (tiết 2)	Tích hợp NLS,KNS
+Toán	164	Bài 76. Ôn tập các số trong phạm vi 10 000, 100 000 (tiết 1)	Tích hợp NLS
+Toán	165	Bài 76. Ôn tập các số trong phạm vi 10 000, 100 000 (tiết 2)	Tích hợp NLS
+Toán	166	Bài 77. Ôn tập phép cộng, phép trừ trong phạm vi 100 000 (tiết 1)	
+Toán	167	Bài 77. Ôn tập phép cộng, phép trừ trong phạm vi 100 000 (tiết 2)	Tích hợp ĐĐLS,NLS
+Toán	168	Bài 78. Ôn tập phép nhân, phép chia trong phạm vi 100 000 (tiết 1)	Tích hợp GDBVMT
+Toán	169	Bài 78. Ôn tập phép nhân, phép chia trong phạm vi 100 000 (tiết 2)	Tích hợp NLS
+Toán	170	Bài 78. Ôn tập phép nhân, phép chia trong phạm vi 100 000 (tiết 3)	Tích hợp AI
+Toán	171	Bài 79. Ôn tập hình học và đo lường (tiết 1)	Tích hợp AI,NLS
+Toán	172	Bài 79. Ôn tập hình học và đo lường (tiết 2)	Tích hợp NLS
+Toán	173	Bài 80. Ôn tập bảng số liệu, khả năng xảy ra của một sự kiện	Tích hợp NLS
+Toán	174	Bài 81. Ôn tập chung	Tích hợp NLS
+Toán	175	Kiểm tra cuối năm học	Tích hợp NLS
+Đạo đức	1	Chào cờ và hát Quốc ca (Tiết 1)	
+Đạo đức	2	Chào cờ và hát Quốc ca (Tiết 2)	Tích hợp AI,NLS
+Đạo đức	3	Tự hào Tổ quốc Việt Nam (Tiết 1)	Tích hợp AI,NLS
+Đạo đức	4	Tự hào Tổ quốc Việt Nam (Tiết 2)	Tích hợp AI,NLS
+Đạo đức	5	Tự hào Tổ quốc Việt Nam (Tiết 3)	Tích hợp QPAN,AI
+Đạo đức	6	Quan tâm hàng xóm láng giềng (Tiết 1)	Tích hợp AI,NLS
+Đạo đức	7	Quan tâm hàng xóm láng giềng (Tiết 2)	Tích hợp AI,NLS
+Đạo đức	8	Quan tâm hàng xóm láng giềng (Tiết 3)	Tích hợp QCN,AI
+Đạo đức	9	Quan tâm hàng xóm láng giềng (Tiết 4)	Tích hợp LTCM,ĐĐLS,AI
+Đạo đức	10	GV bộ môn dạy	Tích hợp AI,NLS
+Đạo đức	11	GV bộ môn dạy	Tích hợp AI,NLS
+Đạo đức	12	GV bộ môn dạy	Tích hợp AI,NLS
+Đạo đức	13	GV bộ môn dạy	Tích hợp AI,NLS
+Đạo đức	14	GV bộ môn dạy	Tích hợp AI,NLS
+Đạo đức	15	GV bộ môn dạy	Tích hợp AI,NLS
+Đạo đức	16	GV bộ môn dạy	Tích hợp QCN,AI
+Đạo đức	17	GV bộ môn dạy	Tích hợp QCN,AI
+Đạo đức	18	GV bộ môn dạy	Tích hợp AI,NLS
+Đạo đức	19	Tích cực hoàn thành nhiệm vụ (Tiết 2)	Tích hợp AI,NLS
+Đạo đức	20	Tích cực hoàn thành nhiệm vụ (Tiết 3)	Tích hợp AI,NLS
+Đạo đức	21	Khám phá bản thân (Tiết 1)	Tích hợp AI,NLS
+Đạo đức	22	Khám phá bản thân (Tiết 2)	Tích hợp AI,NLS
+Đạo đức	23	Khám phá bản thân (Tiết 3)	Tích hợp AI,NLS
+Đạo đức	24	Khám phá bản thân (Tiết 4)	Tích hợp QCN,AI
+Đạo đức	25	Khám phá bản thân (Tiết 5)	Tích hợp ĐĐLS,AI
+Đạo đức	26	Thực hành rèn kĩ năng	Tích hợp QCN,AI
+Đạo đức	27	Xử lí bất hòa với bạn bè (Tiết 1)	Tích hợp AI,NLS
+Đạo đức	28	Xử lí bất hòa với bạn bè (Tiết 2)	Tích hợp AI,NLS
+Đạo đức	29	Xử lí bất hòa với bạn bè (Tiết 3)	Tích hợp ĐĐLS,AI,NLS
+Đạo đức	30	Xử lí bất hòa với bạn bè (Tiết 4)	Tích hợp QCN,AI,NLS
+Đạo đức	31	Đi bộ an toàn (Tiết 1)	Tích hợp QPAN,AI
+Đạo đức	32	Đi bộ an toàn (Tiết 2)	Tích hợp QCN,AI
+Đạo đức	33	An toàn khi tham gia các phương tiện giao thông (Tiết 1)	Tích hợp QPAN,AI
+Đạo đức	34	An toàn khi tham gia các phương tiện giao thông (Tiết 2)	Tích hợp QPAN,AI
+Đạo đức	35	Thực hành rèn kĩ năng	Tích hợp QCN,QPAN
+TNXH	1	Họ hàng và những ngày kỉ niệm của gia đình (Tiết 1)	Tích hợp LTCM,ĐĐLS
+TNXH	2	Họ hàng và những ngày kỉ niệm của gia đình (Tiết 2)	Tích hợp NLS
+TNXH	3	Họ hàng và những ngày kỉ niệm của gia đình (Tiết 3)	Tích hợp STEM
+TNXH	4	Phòng tránh hỏa hoạn khi ở nhà. (Tiết 1)	Tích hợp KNS
+TNXH	5	Phòng tránh hỏa hoạn khi ở nhà. (Tiết 2)	Tích hợp NLS
+TNXH	6	Vệ sinh xung quanh nhà. (Tiết 1)	Tích hợp GDBVMT
+TNXH	7	Vệ sinh xung quanh nhà (Tiết 2)	Tích hợp NLS,GDBVMT
+TNXH	8	Ôn tập chủ đề gia đình (Tiết 1)	Tích hợp AI,NLS
+TNXH	9	Ôn tập chủ đề gia đình (Tiết 2)	Tích hợp QCN,KNS
+TNXH	10	Hoạt động kết nối với cộng đồng (Tiết 1)	Tích hợp QCN,NLS
+TNXH	11	Hoạt động kết nối với cộng đồng (Tiết 2)	Tích hợp LTCM,ĐĐLS,NLS
+TNXH	12	Truyền thống trường em (Tiết 1)	Tích hợp AI,NLS
+TNXH	13	Truyền thống trường em (Tiết 2)	Tích hợp LTCM,ĐĐLS,NLS
+TNXH	14	Giữ an toàn và vệ sinh ở trường (Tiết 1)	Tích hợp QCN,QPAN,AI
+TNXH	15	Giữ an toàn và vệ sinh ở trường (Tiết 2)	Tích hợp NLS,KNS,GDBVMT
+TNXH	16	Giữ an toàn và vệ sinh ở trường (Tiết 3)	Tích hợp QCN,KNS
+TNXH	17	Ôn tập chủ đề trường học (Tiết 1)	Tích hợp AI,NLS
+TNXH	18	Ôn tập chủ đề trường học (Tiết 2)	
+TNXH	19	Hoạt động sản xuất nông nghiệp (Tiết 1)	Tích hợp LTCM,ĐĐLS,AI,NLS
+TNXH	20	Hoạt động sản xuất nông nghiệp (Tiết 2)	Tích hợp NLS,GDBVMT
+TNXH	21	Hoạt động sản xuất nông nghiệp (Tiết 3)	Tích hợp LTCM,ĐĐLS,NLS,KNS
+TNXH	22	Hoạt động sản xuất thủ công và công nghiệp (Tiết 1)	Tích hợp LTCM,ĐĐLS,NLS
+TNXH	23	Hoạt động sản xuất thủ công và công nghiệp (Tiết 2)	Tích hợp QPAN,NLS,KNS
+TNXH	24	Hoạt động sản xuất thủ công và công nghiệp (Tiết 3)	Tích hợp LTCM,ĐĐLS,GDBVMT
+TNXH	25	Di tích lịch sử - văn hóa và cảnh quan thiên nhiên (Tiết 1)	Tích hợp QPAN,AI,GDBVMT
+TNXH	26	Di tích lịch sử - văn hóa và cảnh quan thiên nhiên (Tiết 2)	Tích hợp LTCM,ĐĐLS,STEM
+TNXH	27	Ôn tập chủ đề Cộng đồng địa phương (Tiết 1)	Tích hợp AI,NLS
+TNXH	28	Ôn tập chủ đề Cộng đồng địa phương (Tiết 2)	Tích hợp LTCM,ĐĐLS
+TNXH	29	Một số bộ phận của thực vật (Tiết 1)	Tích hợp AI,STEM
+TNXH	30	Một số bộ phận của thực vật (Tiết 2)	Tích hợp NLS,STEM,GDBVMT
+TNXH	31	Một số bộ phận của thực vật (Tiết 3)	Tích hợp LTCM,ĐĐLS,STEM,GDBVMT
+TNXH	32	Chức năng một số bộ phận của thực vật (Tiết 1)	Tích hợp NLS,GDBVMT
+TNXH	33	Chức năng một số bộ phận của thực vật (Tiết 2)	Tích hợp NLS,GDBVMT
+TNXH	34	Ôn tập CKI	Tích hợp AI
+TNXH	35	Kiểm tra cuối học kì 1	
+TNXH	36	Một số bộ phận của động vật và chức năng của chúng (Tiết 1)	Tích hợp AI,GDBVMT
+TNXH	37	Một số bộ phận của động vật và chức năng của chúng (Tiết 2)	Tích hợp QCN,GDBVMT
+TNXH	38	Một số bộ phận của động vật và chức năng của chúng (Tiết 3)	Tích hợp NLS,GDBVMT
+TNXH	39	Sử dụng hợp lí thực vật và động vật (Tiết 1)	Tích hợp AI,GDBVMT
+TNXH	40	Sử dụng hợp lí thực vật và động vật (Tiết 2)	Tích hợp ĐĐLS,NLS
+TNXH	41	Ôn tập chủ đề Thực vật và động vật (Tiết 1)	Tích hợp AI
+TNXH	42	Ôn tập chủ đề Thực vật và động vật (Tiết 2)	Tích hợp ĐĐLS,GDBVMT
+TNXH	43	Cơ quan tiêu hóa (Tiết 1)	Tích hợp QCN
+TNXH	44	Cơ quan tiêu hóa (Tiết 2)	Tích hợp KNS,STEM
+TNXH	45	Chăm sóc và bảo vệ cơ quan tiêu hóa (Tiết 1)	Tích hợp AI,NLS
+TNXH	46	Chăm sóc và bảo vệ cơ quan tiêu hóa (Tiết 2)	Tích hợp QCN
+TNXH	47	Cơ quan tuần hoàn (Tiết 1)	Tích hợp AI,NLS
+TNXH	48	Cơ quan tuần hoàn (Tiết 2)	Tích hợp NLS,KNS
+TNXH	49	Chăm sóc và bảo vệ cơ quan tuần hoàn (Tiết 1)	Tích hợp ĐĐLS,NLS
+TNXH	50	Chăm sóc và bảo vệ cơ quan tuần hoàn (Tiết 2)	Tích hợp QCN,NLS
+TNXH	51	Cơ quan thần kinh (Tiết 1)	Tích hợp AI,NLS
+TNXH	52	Cơ quan thần kinh (Tiết 2)	Tích hợp QPAN,AI,KNS
+TNXH	53	Chăm sóc và bảo vệ cơ quan thần kinh (Tiết 1)	Tích hợp QCN
+TNXH	54	Chăm sóc và bảo vệ cơ quan thần kinh (Tiết 2)	Tích hợp ĐĐLS,NLS
+TNXH	55	Thu thập thông tin về các chất và hoạt động có hại cho sức khỏe	Tích hợp AI,NLS
+TNXH	56	Ôn tập chủ đề: Con người và sức khỏe	Tích hợp NLS,KNS
+TNXH	57	Xác định các phương trong không gian (Tiết 1)	Tích hợp AI,NLS
+TNXH	58	Xác định các phương trong không gian (Tiết 2)	Tích hợp ATGT,NLS,KNS
+TNXH	59	Trái Đất và các đới khí hậu. (Tiết 1)	Tích hợp NLS,GDBVMT
+TNXH	60	Trái Đất và các đới khí hậu. (Tiết 2)	Tích hợp ĐĐLS,AI,GDBVMT
+TNXH	61	Bề mặt Trái Đất (Tiết 1)	Tích hợp GDBVMT
+TNXH	62	Bề mặt Trái Đất (Tiết 2)	Tích hợp STEM,GDBVMT
+TNXH	63	Bề mặt Trái Đất (Tiết 3)	Tích hợp AI,STEM
+TNXH	64	Mặt Trời, Trái Đất, Mặt Trăng (Tiết 1)	Tích hợp NLS,KNS
+TNXH	65	Mặt Trời, Trái Đất, Mặt Trăng (Tiết 2)	Tích hợp KNS,STEM
+TNXH	66	Ôn tập chủ đề Trái Đất và bầu trời (Tiết 1)	Tích hợp AI,NLS
+TNXH	67	Ôn tập chủ đề Trái Đất và bầu trời (Tiết 2)	Tích hợp AI,GDBVMT
+TNXH	68	Ôn tập cuối HKII	
+TNXH	69	Ôn tập cuối HKII	
+TNXH	70	Kiểm tra cuối HKII	
+HĐ Trải nghiệm	1	SHDC: Chào năm học mới	
+HĐ Trải nghiệm	2	HĐTCĐ: Chân dung em	Tích hợp QCN,AI
+HĐ Trải nghiệm	3	SHL: Nét riêng của mỗi người.	Tích hợp QCN,AI
+HĐ Trải nghiệm	4	SHDC: Câu lạc bộ theo sở thích	
+HĐ Trải nghiệm	5	HĐTCĐ: Sở thích của em	Tích hợp QCN,NLS
+HĐ Trải nghiệm	6	SHL: Tài năng học trò	Tích hợp QCN,AI
+HĐ Trải nghiệm	7	SHDC: Giao lưu tài năng của học trò	
+HĐ Trải nghiệm	8	HĐTCĐ: Ngôi sao của tôi, ngôi sao của bạn	Tích hợp QCN,AI
+HĐ Trải nghiệm	9	SHL: Sản phẩm theo sở thích	Tích hợp QCN
+HĐ Trải nghiệm	10	SHDC: Giới thiệu sản phẩm của các câu lạc bộ	
+HĐ Trải nghiệm	11	HĐTCĐ: Đọc sách theo sở thích	Tích hợp AI,NLS
+HĐ Trải nghiệm	12	SHL: Danh mục sách theo sở thích	Tích hợp NLS
+HĐ Trải nghiệm	13	SHDC: Đêm hội trăng rằm	
+HĐ Trải nghiệm	14	HĐTCĐ: Thời gian biểu của em	Tích hợp AI,NLS
+HĐ Trải nghiệm	15	SHL: Quý trọng thời gian	Tích hợp KNS
+HĐ Trải nghiệm	16	SHDC: Sách bút thân yêu	
+HĐ Trải nghiệm	17	HĐTCĐ: Cuốn sổ nhắc việc	Tích hợp AI,NLS
+HĐ Trải nghiệm	18	SHL: Làm việc theo kế hoạch	Tích hợp NLS
+HĐ Trải nghiệm	19	SHDC: Hội chợ trao đổi đồ dùng đồ chơi	
+HĐ Trải nghiệm	20	HĐTCĐ: Ứng xử với đồ cũ	Tích hợp AI,GDBVMT
+HĐ Trải nghiệm	21	SHL: Phân loại đồ cũ	Tích hợp GDBVMT
+HĐ Trải nghiệm	22	SHDC: Ngày hội tiêu dùng thông minh	
+HĐ Trải nghiệm	23	HĐTCĐ: Người tiêu dùng thông minh	Tích hợp AI,NLS
+HĐ Trải nghiệm	24	SHL: Cũ mà vẫn tốt	Tích hợp Tài chính
+HĐ Trải nghiệm	25	SHDC: Phong trào xây dựng tủ sách lớp học	
+HĐ Trải nghiệm	26	HĐTCĐ: Lớp học của em	Tích hợp QCN,AI
+HĐ Trải nghiệm	27	SHL: Lớp học thân thương	Tích hợp QCN
+HĐ Trải nghiệm	28	SHDC: Triển lãm tranh về chủ đề “ Tình bạn”	
+HĐ Trải nghiệm	29	HĐTCĐ: Bảo vệ tình bạn	Tích hợp QCN,AI
+HĐ Trải nghiệm	30	SHL: Chúng mình hiểu nhau	Tích hợp QCN
+HĐ Trải nghiệm	31	SHDC: Gương sáng đội ta	
+HĐ Trải nghiệm	32	HĐTCĐ: Phấn đấu trở thành đội viên	Tích hợp LTCM,ĐĐLS,AI
+HĐ Trải nghiệm	33	SHL: Tự hào về Đội ta	Tích hợp QCN,LTCM,ĐĐLS
+HĐ Trải nghiệm	34	SHDC: Chào mừng ngày nhà giáo Việt Nam 20 - 11	
+HĐ Trải nghiệm	35	HĐTCĐ: Thầy cô trong mắt em	Tích hợp AI
+HĐ Trải nghiệm	36	SHL: Món quà tặng thầy cô	Tích hợp LTCM,ĐĐLS
+HĐ Trải nghiệm	37	SHDC: Tự phục vụ bản thân	
+HĐ Trải nghiệm	38	HĐTCĐ: Tự sắp xếp đồ dùng ngăn nắp	Tích hợp LTCM,ĐĐLS,AI
+HĐ Trải nghiệm	39	SHL: Đôi tay khéo léo	Tích hợp LTCM,ĐĐLS,AI
+HĐ Trải nghiệm	40	SHDC: Thư viện em yêu	
+HĐ Trải nghiệm	41	HĐTCĐ: Góc học tập đáng yêu	Tích hợp AI,NLS
+HĐ Trải nghiệm	42	SHL: Góc nhà thân thương	Tích hợp LTCM,ĐĐLS
+HĐ Trải nghiệm	43	SHDC: Chào mừng ngày thành lập quân đội nhân dân Việt Nam 22-12	
+HĐ Trải nghiệm	44	HĐTCĐ: Nhà là tổ ấm	Tích hợp QCN,AI
+HĐ Trải nghiệm	45	SHL: Em chăm sóc nhà cửa	Tích hợp QCN,LTCM,ĐĐLS
+HĐ Trải nghiệm	46	SHDC: Nét đẹp học trò	
+HĐ Trải nghiệm	47	HĐTCĐ: Nhà sạch thì mát	Tích hợp AI
+HĐ Trải nghiệm	48	SHL: Chăm làm việc nhà	Tích hợp LTCM,ĐĐLS
+HĐ Trải nghiệm	49	SHDC: Kỉ niệm theo ta	
+HĐ Trải nghiệm	50	HĐTCĐ: Đồ dùng của người thân	Tích hợp QCN,AI
+HĐ Trải nghiệm	51	SHL: Câu chuyện yêu thương	Tích hợp LTCM,ĐĐLS
+HĐ Trải nghiệm	52	SHDC: Biết ơn người thân trong gia đình	
+HĐ Trải nghiệm	53	HĐTCĐ: Lá thư tri ân	Tích hợp AI,NLS
+HĐ Trải nghiệm	54	SHL: Tình cảm gia đình	Tích hợp QCN
+HĐ Trải nghiệm	55	SHDC: Cùng người thân sắm Tết	
+HĐ Trải nghiệm	56	HĐTCĐ: Lao động và thu nhập gia đình	Tích hợp AI,Tài chính
+HĐ Trải nghiệm	57	SHL: Mua sắm tiết kiệm	Tích hợp NLS,Tài chính
+HĐ Trải nghiệm	58	SHDC: Ngày hội gia đình	
+HĐ Trải nghiệm	59	HĐTCĐ: Tiết kiệm điện nước trong gia đình	Tích hợp NLS
+HĐ Trải nghiệm	60	SHL: Sử dụng thiết bị điện, nước	Tích hợp GDBVMT
+HĐ Trải nghiệm	61	SHDC: Vì tầm vóc Việt	
+HĐ Trải nghiệm	62	HĐTCĐ: Bếp nhà em	Tích hợp ATTP
+HĐ Trải nghiệm	63	SHL: Tiêu chí đánh giá của ông Táo	Tích hợp ĐĐLS
+HĐ Trải nghiệm	64	SHDC: Ăn uống lành mạnh	
+HĐ Trải nghiệm	65	HĐTCĐ: Ăn sạch	Tích hợp NLS
+HĐ Trải nghiệm	66	SHL: Thực phẩm sạch	Tích hợp ATTP
+HĐ Trải nghiệm	67	SHDC: Chào mừng ngày Quốc tế Phụ nữ 8 – 3	
+HĐ Trải nghiệm	68	HĐTCĐ: Bên mâm cơm	Tích hợp AI,NLS
+HĐ Trải nghiệm	69	SHL: Quy tắc ứng xử khi ăn uống	Tích hợp ĐĐLS,KNS
+HĐ Trải nghiệm	70	SHDC: Tự bảo vệ bản thân	
+HĐ Trải nghiệm	71	HĐTCĐ: Ăn uống ngoài hàng quán	Tích hợp AI,NLS,KNS
+HĐ Trải nghiệm	72	SHL: Cẩm nang ăn uống an toàn	Tích hợp AI,NLS,KNS
+HĐ Trải nghiệm	73	SHDC: Làng nghề truyền thống	
+HĐ Trải nghiệm	74	HĐTCĐ: Truyền thống quê hương em	Tích hợp GDĐP
+HĐ Trải nghiệm	75	SHL: Tự hào về truyền thống quê hương	Tích hợp ĐĐLS
+HĐ Trải nghiệm	76	SHDC: Phong trào “Mùa đông ấm, mùa hè vui”	
+HĐ Trải nghiệm	77	HĐTCĐ: Mùa đông ấm, mùa hè vui	Tích hợp QCN,AI
+HĐ Trải nghiệm	78	SHL: Món quà tặng bạn	Tích hợp QCN
+HĐ Trải nghiệm	79	SHDC: Câu chuyện về lòng nhân ái	
+HĐ Trải nghiệm	80	HĐTCĐ: Giúp đỡ người khuyết tật	Tích hợp QCN,AI
+HĐ Trải nghiệm	81	SHL: Đồng cảm với người khuyết tật	Tích hợp QCN,AI
+HĐ Trải nghiệm	82	SHDC: Cảnh quan thiên nhiên địa phương em	
+HĐ Trải nghiệm	83	HĐTCĐ: Quê hương em tươi đẹp	Tích hợp AI,NLS
+HĐ Trải nghiệm	84	SHL: Tự hào về cảnh đẹp quê hương	Tích hợp AI,NLS
+HĐ Trải nghiệm	85	SHDC: Bảo vệ thiên nhiên	
+HĐ Trải nghiệm	86	HĐTCĐ: Truyền thống bảo vệ thiên nhiên	Tích hợp AI,NLS
+HĐ Trải nghiệm	87	SHL: Tuyên truyền viên nhí	Tích hợp AI,NLS
+HĐ Trải nghiệm	88	SHDC: Phóng viên môi trường nhí	
+HĐ Trải nghiệm	89	HĐTCĐ: Môi trường kêu cứu	Tích hợp AI,NLS,GDBVMT
+HĐ Trải nghiệm	90	SHL: Bảng thông tin môi trường	Tích hợp NLS,GDBVMT
+HĐ Trải nghiệm	91	SHDC: Phòng, chống ô nhiễm môi trường	
+HĐ Trải nghiệm	92	HĐTCĐ: Môi trường xanh	Tích hợp AI,NLS,GDBVMT
+HĐ Trải nghiệm	93	SHL: Hành động vì môi trường	Tích hợp AI,NLS,GDBVMT
+HĐ Trải nghiệm	94	SHDC: Thế giới nghề nghiệp quanh em	
+HĐ Trải nghiệm	95	HĐTCĐ: Nghề em yêu thích	Tích hợp AI,NLS
+HĐ Trải nghiệm	96	SHL: Đức tính nghề nghiệp	Tích hợp NLS
+HĐ Trải nghiệm	97	SHDC: Ngày hội những người lao động tương lai	
+HĐ Trải nghiệm	98	HĐTCĐ: Người lao động tương lai	Tích hợp AI,NLS
+HĐ Trải nghiệm	99	SHL: Tấm gương nghề nghiệp	Tích hợp NLS
+HĐ Trải nghiệm	100	SHDC: Kỉ niệm ngày sinh Bác Hồ	
+HĐ Trải nghiệm	101	HĐTCĐ: An toàn là bạn	Tích hợp QCN,AI
+HĐ Trải nghiệm	102	SHL: Nguyên tắc đảm bảo an toàn trong lao động	Tích hợp NLS
+HĐ Trải nghiệm	103	SHDC: Lễ tổng kết năm học	
+HĐ Trải nghiệm	104	HĐTCĐ: Hồ sơ trải nghiệm	Tích hợp QCN,NLS
+HĐ Trải nghiệm	105	SHL: Buổi liên hoan cuối năm	Tích hợp QCN,NLS
+TC Toán	1	Ôn tập Toán-Tiết 1	
+TC Toán	2	Ôn tập Toán-Tiết 2	
+TC Toán	3	Ôn tập Toán-Tiết 3	
+TC Toán	4	Ôn tập Toán-Tiết 4	
+TC Toán	5	Ôn tập Toán-Tiết 5	
+TC Toán	6	Ôn tập Toán-Tiết 6	
+TC Toán	7	Ôn tập Toán	
+TC Toán	8	Ôn tập Toán	
+TC Toán	9	Ôn tập Toán	
+TC Toán	10	Ôn tập Toán	
+TC Toán	11	Ôn tập Toán	
+TC Toán	12	Ôn tập Toán	
+TC Toán	13	Ôn tập Toán	
+TC Toán	14	Ôn tập Toán	
+TC Toán	15	Ôn tập Toán	
+TC Toán	16	Ôn tập Toán	
+TC Toán	17	Ôn tập Toán	
+TC Toán	18	Ôn tập Toán	
+TC Toán	19	Ôn tập Toán	
+TC Toán	20	Ôn tập Toán	
+TC Toán	21	Ôn tập Toán	
+TC Toán	22	Ôn tập Toán	
+TC Toán	23	Ôn tập Toán	
+TC Toán	24	Ôn tập Toán	
+TC Toán	25	Ôn tập Toán	
+TC Toán	26	Ôn tập Toán	
+TC Toán	27	Ôn tập Toán	
+TC Toán	28	Ôn tập Toán	
+TC Toán	29	Ôn tập Toán	
+TC Toán	30	Ôn tập Toán	
+TC Toán	31	Ôn tập Toán	
+TC Toán	32	Ôn tập Toán	
+TC Toán	33	Ôn tập Toán	
+TC Toán	34	Ôn tập Toán	
+TC Toán	35	Ôn tập Toán	
+TC Toán	36	Ôn tập Toán	
+TC Toán	37	Ôn tập Toán	
+TC Toán	38	Ôn tập Toán	
+TC Toán	39	Ôn tập Toán	
+TC Toán	40	Ôn tập Toán	
+TC Toán	41	Ôn tập Toán	
+TC Toán	42	Ôn tập Toán	
+TC Toán	43	Ôn tập Toán	
+TC Toán	44	Ôn tập Toán	
+TC Toán	45	Ôn tập Toán	
+TC Toán	46	Ôn tập Toán	
+TC Toán	47	Ôn tập Toán	
+TC Toán	48	Ôn tập Toán	
+TC Toán	49	Ôn tập Toán	
+TC Toán	50	Ôn tập Toán	
+TC Toán	51	Ôn tập Toán	
+TC Toán	52	Ôn tập Toán	
+TC Toán	53	Ôn tập Toán	
+TC Toán	54	Ôn tập Toán	
+TC Toán	55	Ôn tập Toán	
+TC Toán	56	Ôn tập Toán	
+TC Toán	57	Ôn tập Toán	
+TC Toán	58	Ôn tập Toán	
+TC Toán	59	Ôn tập Toán	
+TC Toán	60	Ôn tập Toán	
+TC Toán	61	Ôn tập Toán	
+TC Toán	62	Ôn tập Toán	
+TC Toán	63	Ôn tập Toán	
+TC Toán	64	Ôn tập Toán	
+TC Toán	65	Ôn tập Toán	
+TC Toán	66	Ôn tập Toán	
+TC Toán	67	Ôn tập Toán	
+TC Toán	68	Ôn tập Toán	
+TC Toán	69	Ôn tập Toán	
+TC Toán	70	Ôn tập Toán	
+TC Tiếng Việt	1	Ôn tập Tiếng Việt-Tiết 1	
+TC Tiếng Việt	2	Ôn tập Tiếng Việt (tiết 2)	
+TC Tiếng Việt	3	Ôn tập Tiếng Việt-Tiết 2	
+TC Tiếng Việt	4	Ôn tập Tiếng Việt (tiết 4)	
+TC Tiếng Việt	5	Ôn tập Tiếng Việt-Tiết 5	
+TC Tiếng Việt	6	Ôn tập Tiếng Việt (tiết 6)	
+TC Tiếng Việt	7	Ôn tập Tiếng Việt	
+TC Tiếng Việt	8	Ôn tập Tiếng Việt	
+TC Tiếng Việt	9	Ôn tập Tiếng Việt	
+TC Tiếng Việt	10	Ôn tập Tiếng Việt	
+TC Tiếng Việt	11	Ôn tập Tiếng Việt	
+TC Tiếng Việt	12	Ôn tập Tiếng Việt	
+TC Tiếng Việt	13	Ôn tập Tiếng Việt	
+TC Tiếng Việt	14	Ôn tập Tiếng Việt	
+TC Tiếng Việt	15	Ôn tập Tiếng Việt	
+TC Tiếng Việt	16	Ôn tập Tiếng Việt	
+TC Tiếng Việt	17	Ôn tập Tiếng Việt	
+TC Tiếng Việt	18	Ôn tập Tiếng Việt	
+TC Tiếng Việt	19	Ôn tập Tiếng Việt	
+TC Tiếng Việt	20	Ôn tập Tiếng Việt	
+TC Tiếng Việt	21	Ôn tập Tiếng Việt	
+TC Tiếng Việt	22	Ôn tập Tiếng Việt	
+TC Tiếng Việt	23	Ôn tập Tiếng Việt	
+TC Tiếng Việt	24	Ôn tập Tiếng Việt	
+TC Tiếng Việt	25	Ôn tập Tiếng Việt	
+TC Tiếng Việt	26	Ôn tập Tiếng Việt	
+TC Tiếng Việt	27	Ôn tập Tiếng Việt	
+TC Tiếng Việt	28	Ôn tập Tiếng Việt	
+TC Tiếng Việt	29	Ôn tập Tiếng Việt	
+TC Tiếng Việt	30	Ôn tập Tiếng Việt	
+TC Tiếng Việt	31	Ôn tập Tiếng Việt	
+TC Tiếng Việt	32	Ôn tập Tiếng Việt	
+TC Tiếng Việt	33	Ôn tập Tiếng Việt	
+TC Tiếng Việt	34	Ôn tập Tiếng Việt	
+TC Tiếng Việt	35	Ôn tập Tiếng Việt	
+TC Tiếng Việt	36	Ôn tập Tiếng Việt	
+TC Tiếng Việt	37	Ôn tập Tiếng Việt	
+TC Tiếng Việt	38	Ôn tập Tiếng Việt	
+TC Tiếng Việt	39	Ôn tập Tiếng Việt	
+TC Tiếng Việt	40	Ôn tập Tiếng Việt	
+TC Tiếng Việt	41	Ôn tập Tiếng Việt	
+TC Tiếng Việt	42	Ôn tập Tiếng Việt	
+TC Tiếng Việt	43	Ôn tập Tiếng Việt	
+TC Tiếng Việt	44	Ôn tập Tiếng Việt	
+TC Tiếng Việt	45	Ôn tập Tiếng Việt	
+TC Tiếng Việt	46	Ôn tập Tiếng Việt	
+TC Tiếng Việt	47	Ôn tập Tiếng Việt	
+TC Tiếng Việt	48	Ôn tập Tiếng Việt	
+TC Tiếng Việt	49	Ôn tập Tiếng Việt	
+TC Tiếng Việt	50	Ôn tập Tiếng Việt	
+TC Tiếng Việt	51	Ôn tập Tiếng Việt	
+TC Tiếng Việt	52	Ôn tập Tiếng Việt	
+TC Tiếng Việt	53	Ôn tập Tiếng Việt	
+TC Tiếng Việt	54	Ôn tập Tiếng Việt	
+TC Tiếng Việt	55	Ôn tập Tiếng Việt	
+TC Tiếng Việt	56	Ôn tập Tiếng Việt	
+TC Tiếng Việt	57	Ôn tập Tiếng Việt	
+TC Tiếng Việt	58	Ôn tập Tiếng Việt	
+TC Tiếng Việt	59	Ôn tập Tiếng Việt	
+TC Tiếng Việt	60	Ôn tập Tiếng Việt	
+TC Tiếng Việt	61	Ôn tập Tiếng Việt	
+TC Tiếng Việt	62	Ôn tập Tiếng Việt	
+TC Tiếng Việt	63	Ôn tập Tiếng Việt	
+TC Tiếng Việt	64	Ôn tập Tiếng Việt	
+TC Tiếng Việt	65	Ôn tập Tiếng Việt	
+TC Tiếng Việt	66	Ôn tập Tiếng Việt	
+TC Tiếng Việt	67	Ôn tập Tiếng Việt	
+TC Tiếng Việt	68	Ôn tập Tiếng Việt	
+TC Tiếng Việt	69	Ôn tập Tiếng Việt	
+TC Tiếng Việt	70	Ôn tập Tiếng Việt	
+Tiếng Anh	1	GV Tiếng Anh dạy	
+Tiếng Anh	2	GV Tiếng Anh dạy	
+Tiếng Anh	3	GV Tiếng Anh dạy	
+Tiếng Anh	4	GV Tiếng Anh dạy	
+Tiếng Anh	5	GV Tiếng Anh dạy	
+Tiếng Anh	6	GV Tiếng Anh dạy	
+Tiếng Anh	7	GV Tiếng Anh dạy	
+Tiếng Anh	8	GV Tiếng Anh dạy	
+Tiếng Anh	9	GV Tiếng Anh dạy	
+Tiếng Anh	10	GV Tiếng Anh dạy	
+Tiếng Anh	11	GV Tiếng Anh dạy	
+Tiếng Anh	12	GV Tiếng Anh dạy	
+Tiếng Anh	13	GV Tiếng Anh dạy	
+Tiếng Anh	14	GV Tiếng Anh dạy	
+Tiếng Anh	15	GV Tiếng Anh dạy	
+Tiếng Anh	16	GV Tiếng Anh dạy	
+Tiếng Anh	17	GV Tiếng Anh dạy	
+Tiếng Anh	18	GV Tiếng Anh dạy	
+Tiếng Anh	19	GV Tiếng Anh dạy	
+Tiếng Anh	20	GV Tiếng Anh dạy	
+Tiếng Anh	21	GV Tiếng Anh dạy	
+Tiếng Anh	22	GV Tiếng Anh dạy	
+Tiếng Anh	23	GV Tiếng Anh dạy	
+Tiếng Anh	24	GV Tiếng Anh dạy	
+Tiếng Anh	25	GV Tiếng Anh dạy	
+Tiếng Anh	26	GV Tiếng Anh dạy	
+Tiếng Anh	27	GV Tiếng Anh dạy	
+Tiếng Anh	28	GV Tiếng Anh dạy	
+Tiếng Anh	29	GV Tiếng Anh dạy	
+Tiếng Anh	30	GV Tiếng Anh dạy	
+Tiếng Anh	31	GV Tiếng Anh dạy	
+Tiếng Anh	32	GV Tiếng Anh dạy	
+Tiếng Anh	33	GV Tiếng Anh dạy	
+Tiếng Anh	34	GV Tiếng Anh dạy	
+Tiếng Anh	35	GV Tiếng Anh dạy	
+Tiếng Anh	36	GV Tiếng Anh dạy	
+Tiếng Anh	37	GV Tiếng Anh dạy	
+Tiếng Anh	38	GV Tiếng Anh dạy	
+Tiếng Anh	39	GV Tiếng Anh dạy	
+Tiếng Anh	40	GV Tiếng Anh dạy	
+Tiếng Anh	41	GV Tiếng Anh dạy	
+Tiếng Anh	42	GV Tiếng Anh dạy	
+Tiếng Anh	43	GV Tiếng Anh dạy	
+Tiếng Anh	44	GV Tiếng Anh dạy	
+Tiếng Anh	45	GV Tiếng Anh dạy	
+Tiếng Anh	46	GV Tiếng Anh dạy	
+Tiếng Anh	47	GV Tiếng Anh dạy	
+Tiếng Anh	48	GV Tiếng Anh dạy	
+Tiếng Anh	49	GV Tiếng Anh dạy	
+Tiếng Anh	50	GV Tiếng Anh dạy	
+Tiếng Anh	51	GV Tiếng Anh dạy	
+Tiếng Anh	52	GV Tiếng Anh dạy	
+Tiếng Anh	53	GV Tiếng Anh dạy	
+Tiếng Anh	54	GV Tiếng Anh dạy	
+Tiếng Anh	55	GV Tiếng Anh dạy	
+Tiếng Anh	56	GV Tiếng Anh dạy	
+Tiếng Anh	57	GV Tiếng Anh dạy	
+Tiếng Anh	58	GV Tiếng Anh dạy	
+Tiếng Anh	59	GV Tiếng Anh dạy	
+Tiếng Anh	60	GV Tiếng Anh dạy	
+Tiếng Anh	61	GV Tiếng Anh dạy	
+Tiếng Anh	62	GV Tiếng Anh dạy	
+Tiếng Anh	63	GV Tiếng Anh dạy	
+Tiếng Anh	64	GV Tiếng Anh dạy	
+Tiếng Anh	65	GV Tiếng Anh dạy	
+Tiếng Anh	66	GV Tiếng Anh dạy	
+Tiếng Anh	67	GV Tiếng Anh dạy	
+Tiếng Anh	68	GV Tiếng Anh dạy	
+Tiếng Anh	69	GV Tiếng Anh dạy	
+Tiếng Anh	70	GV Tiếng Anh dạy	
+Tiếng Anh	71	GV Tiếng Anh dạy	
+Tiếng Anh	72	GV Tiếng Anh dạy	
+Tiếng Anh	73	GV Tiếng Anh dạy	
+Tiếng Anh	74	GV Tiếng Anh dạy	
+Tiếng Anh	75	GV Tiếng Anh dạy	
+Tiếng Anh	76	GV Tiếng Anh dạy	
+Tiếng Anh	77	GV Tiếng Anh dạy	
+Tiếng Anh	78	GV Tiếng Anh dạy	
+Tiếng Anh	79	GV Tiếng Anh dạy	
+Tiếng Anh	80	GV Tiếng Anh dạy	
+Tiếng Anh	81	GV Tiếng Anh dạy	
+Tiếng Anh	82	GV Tiếng Anh dạy	
+Tiếng Anh	83	GV Tiếng Anh dạy	
+Tiếng Anh	84	GV Tiếng Anh dạy	
+Tiếng Anh	85	GV Tiếng Anh dạy	
+Tiếng Anh	86	GV Tiếng Anh dạy	
+Tiếng Anh	87	GV Tiếng Anh dạy	
+Tiếng Anh	88	GV Tiếng Anh dạy	
+Tiếng Anh	89	GV Tiếng Anh dạy	
+Tiếng Anh	90	GV Tiếng Anh dạy	
+Tiếng Anh	91	GV Tiếng Anh dạy	
+Tiếng Anh	92	GV Tiếng Anh dạy	
+Tiếng Anh	93	GV Tiếng Anh dạy	
+Tiếng Anh	94	GV Tiếng Anh dạy	
+Tiếng Anh	95	GV Tiếng Anh dạy	
+Tiếng Anh	96	GV Tiếng Anh dạy	
+Tiếng Anh	97	GV Tiếng Anh dạy	
+Tiếng Anh	98	GV Tiếng Anh dạy	
+Tiếng Anh	99	GV Tiếng Anh dạy	
+Tiếng Anh	100	GV Tiếng Anh dạy	
+Tiếng Anh	101	GV Tiếng Anh dạy	
+Tiếng Anh	102	GV Tiếng Anh dạy	
+Tiếng Anh	103	GV Tiếng Anh dạy	
+Tiếng Anh	104	GV Tiếng Anh dạy	
+Tiếng Anh	105	GV Tiếng Anh dạy	
+Tiếng Anh	106	GV Tiếng Anh dạy	
+Tiếng Anh	107	GV Tiếng Anh dạy	
+Tiếng Anh	108	GV Tiếng Anh dạy	
+Tiếng Anh	109	GV Tiếng Anh dạy	
+Tiếng Anh	110	GV Tiếng Anh dạy	
+Tiếng Anh	111	GV Tiếng Anh dạy	
+Tiếng Anh	112	GV Tiếng Anh dạy	
+Tiếng Anh	113	GV Tiếng Anh dạy	
+Tiếng Anh	114	GV Tiếng Anh dạy	
+Tiếng Anh	115	GV Tiếng Anh dạy	
+Tiếng Anh	116	GV Tiếng Anh dạy	
+Tiếng Anh	117	GV Tiếng Anh dạy	
+Tiếng Anh	118	GV Tiếng Anh dạy	
+Tiếng Anh	119	GV Tiếng Anh dạy	
+Tiếng Anh	120	GV Tiếng Anh dạy	
+Tiếng Anh	121	GV Tiếng Anh dạy	
+Tiếng Anh	122	GV Tiếng Anh dạy	
+Tiếng Anh	123	GV Tiếng Anh dạy	
+Tiếng Anh	124	GV Tiếng Anh dạy	
+Tiếng Anh	125	GV Tiếng Anh dạy	
+Tiếng Anh	126	GV Tiếng Anh dạy	
+Tiếng Anh	127	GV Tiếng Anh dạy	
+Tiếng Anh	128	GV Tiếng Anh dạy	
+Tiếng Anh	129	GV Tiếng Anh dạy	
+Tiếng Anh	130	GV Tiếng Anh dạy	
+Tiếng Anh	131	GV Tiếng Anh dạy	
+Tiếng Anh	132	GV Tiếng Anh dạy	
+Tiếng Anh	133	GV Tiếng Anh dạy	
+Tiếng Anh	134	GV Tiếng Anh dạy	
+Tiếng Anh	135	GV Tiếng Anh dạy	
+Tiếng Anh	136	GV Tiếng Anh dạy	
+Tiếng Anh	137	GV Tiếng Anh dạy	
+Tiếng Anh	138	GV Tiếng Anh dạy	
+Tiếng Anh	139	GV Tiếng Anh dạy	
+Tiếng Anh	140	GV Tiếng Anh dạy	
+GD Thể chất	1	GV bộ môn dạy	
+GD Thể chất	2	GV bộ môn dạy	
+GD Thể chất	3	GV bộ môn dạy	
+GD Thể chất	4	GV bộ môn dạy	
+GD Thể chất	5	GV bộ môn dạy	
+GD Thể chất	6	GV bộ môn dạy	
+GD Thể chất	7	GV bộ môn dạy	
+GD Thể chất	8	GV bộ môn dạy	
+GD Thể chất	9	GV bộ môn dạy	
+GD Thể chất	10	GV bộ môn dạy	
+GD Thể chất	11	GV bộ môn dạy	
+GD Thể chất	12	GV bộ môn dạy	
+GD Thể chất	13	GV bộ môn dạy	
+GD Thể chất	14	GV bộ môn dạy	
+GD Thể chất	15	GV bộ môn dạy	
+GD Thể chất	16	GV bộ môn dạy	
+GD Thể chất	17	GV bộ môn dạy	
+GD Thể chất	18	GV bộ môn dạy	
+GD Thể chất	19	GV bộ môn dạy	
+GD Thể chất	20	GV bộ môn dạy	
+GD Thể chất	21	GV bộ môn dạy	
+GD Thể chất	22	GV bộ môn dạy	
+GD Thể chất	23	GV bộ môn dạy	
+GD Thể chất	24	GV bộ môn dạy	
+GD Thể chất	25	GV bộ môn dạy	
+GD Thể chất	26	GV bộ môn dạy	
+GD Thể chất	27	GV bộ môn dạy	
+GD Thể chất	28	GV bộ môn dạy	
+GD Thể chất	29	GV bộ môn dạy	
+GD Thể chất	30	GV bộ môn dạy	
+GD Thể chất	31	GV bộ môn dạy	
+GD Thể chất	32	GV bộ môn dạy	
+GD Thể chất	33	GV bộ môn dạy	
+GD Thể chất	34	GV bộ môn dạy	
+GD Thể chất	35	GV bộ môn dạy	
+GD Thể chất	36	GV bộ môn dạy	
+GD Thể chất	37	GV bộ môn dạy	
+GD Thể chất	38	GV bộ môn dạy	
+GD Thể chất	39	GV bộ môn dạy	
+GD Thể chất	40	GV bộ môn dạy	
+GD Thể chất	41	GV bộ môn dạy	
+GD Thể chất	42	GV bộ môn dạy	
+GD Thể chất	43	GV bộ môn dạy	
+GD Thể chất	44	GV bộ môn dạy	
+GD Thể chất	45	GV bộ môn dạy	
+GD Thể chất	46	GV bộ môn dạy	
+GD Thể chất	47	GV bộ môn dạy	
+GD Thể chất	48	GV bộ môn dạy	
+GD Thể chất	49	GV bộ môn dạy	
+GD Thể chất	50	GV bộ môn dạy	
+GD Thể chất	51	GV bộ môn dạy	
+GD Thể chất	52	GV bộ môn dạy	
+GD Thể chất	53	GV bộ môn dạy	
+GD Thể chất	54	GV bộ môn dạy	
+GD Thể chất	55	GV bộ môn dạy	
+GD Thể chất	56	GV bộ môn dạy	
+GD Thể chất	57	GV bộ môn dạy	
+GD Thể chất	58	GV bộ môn dạy	
+GD Thể chất	59	GV bộ môn dạy	
+GD Thể chất	60	GV bộ môn dạy	
+GD Thể chất	61	GV bộ môn dạy	
+GD Thể chất	62	GV bộ môn dạy	
+GD Thể chất	63	GV bộ môn dạy	
+GD Thể chất	64	GV bộ môn dạy	
+GD Thể chất	65	GV bộ môn dạy	
+GD Thể chất	66	GV bộ môn dạy	
+GD Thể chất	67	GV bộ môn dạy	
+GD Thể chất	68	GV bộ môn dạy	
+GD Thể chất	69	GV bộ môn dạy	
+GD Thể chất	70	GV bộ môn dạy	
+Tin học	1	GV bộ môn dạy	
+Tin học	2	GV bộ môn dạy	
+Tin học	3	GV bộ môn dạy	
+Tin học	4	GV bộ môn dạy	
+Tin học	5	GV bộ môn dạy	
+Tin học	6	GV bộ môn dạy	
+Tin học	7	GV bộ môn dạy	
+Tin học	8	GV bộ môn dạy	
+Tin học	9	GV bộ môn dạy	
+Tin học	10	GV bộ môn dạy	
+Tin học	11	GV bộ môn dạy	
+Tin học	12	GV bộ môn dạy	
+Tin học	13	GV bộ môn dạy	
+Tin học	14	GV bộ môn dạy	
+Tin học	15	GV bộ môn dạy	
+Tin học	16	GV bộ môn dạy	
+Tin học	17	GV bộ môn dạy	
+Tin học	18	GV bộ môn dạy	
+Tin học	19	GV bộ môn dạy	
+Tin học	20	GV bộ môn dạy	
+Tin học	21	GV bộ môn dạy	
+Tin học	22	GV bộ môn dạy	
+Tin học	23	GV bộ môn dạy	
+Tin học	24	GV bộ môn dạy	
+Tin học	25	GV bộ môn dạy	
+Tin học	26	GV bộ môn dạy	
+Tin học	27	GV bộ môn dạy	
+Tin học	28	GV bộ môn dạy	
+Tin học	29	GV bộ môn dạy	
+Tin học	30	GV bộ môn dạy	
+Tin học	31	GV bộ môn dạy	
+Tin học	32	GV bộ môn dạy	
+Tin học	33	GV bộ môn dạy	
+Tin học	34	GV bộ môn dạy	
+Tin học	35	GV bộ môn dạy	
+Công nghệ	1	Bài 1. Tự nhiên và công nghệ (T1)	
+Công nghệ	2	Bài 1. Tự nhiên và công nghệ (T2)	Tích hợp AI
+Công nghệ	3	Bài 2. Sử dụng đèn học (T1)	Tích hợp NLS
+Công nghệ	4	Bài 2. Sử dụng đèn học (T2)	Tích hợp AI,KNS
+Công nghệ	5	Bài 3. Sử dụng quạt điện (T1)	Tích hợp NLS
+Công nghệ	6	Bài 3. Sử dụng quạt điện (T2)	Tích hợp AI,KNS
+Công nghệ	7	Bài 4. Sử dụng máy thu thanh (T1)	Tích hợp NLS
+Công nghệ	8	Bài 4. Sử dụng máy thu thanh (T2)	Tích hợp QCN,NLS
+Công nghệ	9	Bài 4. Sử dụng máy thu thanh (T3)	Tích hợp AI,KNS
+Công nghệ	10	GV bộ môn dạy	Tích hợp NLS,KNS
+Công nghệ	11	GV bộ môn dạy	Tích hợp NLS
+Công nghệ	12	GV bộ môn dạy	Tích hợp NLS,KNS
+Công nghệ	13	GV bộ môn dạy	Tích hợp NLS,KNS
+Công nghệ	14	GV bộ môn dạy	Tích hợp AI,STEM
+Công nghệ	15	GV bộ môn dạy	Tích hợp NLS,KNS
+Công nghệ	16	GV bộ môn dạy	Tích hợp AI
+Công nghệ	17	GV bộ môn dạy	Tích hợp QCN,AI,NLS
+Công nghệ	18	GV bộ môn dạy	Tích hợp LTCM,ĐĐLS,NLS
+Công nghệ	19	Ôn tập kiểm tra học kì I (T1)	
+Công nghệ	20	Ôn tập kiểm tra học kì I (T2)	
+Công nghệ	21	Bài 7. Dụng cụ và vật liệu làm thủ công (T1)	Tích hợp NLS,KNS
+Công nghệ	22	Bài 7. Dụng cụ và vật liệu làm thủ công (T2)	Tích hợp AI,GDBVMT
+Công nghệ	23	Bài 8. Làm đồ dùng học tập (T1)	Tích hợp AI,NLS
+Công nghệ	24	Bài 8. Làm đồ dùng học tập (T2)	Tích hợp KNS,GDBVMT
+Công nghệ	25	Bài 8. Làm đồ dùng học tập (T3)	Tích hợp NLS,STEM
+Công nghệ	26	Bài 9. Làm biển báo giao thông (T1)	Tích hợp ATGT,AI
+Công nghệ	27	Bài 9. Làm biển báo giao thông (T2)	Tích hợp NLS,GDBVMT
+Công nghệ	28	Bài 9. Làm biển báo giao thông (T3)	Tích hợp ATGT,NLS
+Công nghệ	29	Bài 9. Làm biển báo giao thông (T4)	Tích hợp ATGT,NLS
+Công nghệ	30	Bài 10. Làm đồ chơi (T1)	Tích hợp NLS,GDBVMT
+Công nghệ	31	Bài 10. Làm đồ chơi (T2)	Tích hợp NLS,GDBVMT
+Công nghệ	32	Bài 10. Làm đồ chơi (T3)	Tích hợp KNS,GDBVMT
+Công nghệ	33	Bài 10. Làm đồ chơi (T4)	Tích hợp QCN,AI,NLS
+Công nghệ	34	Ôn tập kiểm tra học kì II (T1)	
+Công nghệ	35	Ôn tập kiểm tra học kì II (T2)	
+Mĩ thuật	1	GV bộ môn dạy	
+Mĩ thuật	2	GV bộ môn dạy	
+Mĩ thuật	3	GV bộ môn dạy	
+Mĩ thuật	4	GV bộ môn dạy	
+Mĩ thuật	5	GV bộ môn dạy	
+Mĩ thuật	6	GV bộ môn dạy	
+Mĩ thuật	7	GV bộ môn dạy	
+Mĩ thuật	8	GV bộ môn dạy	
+Mĩ thuật	9	GV bộ môn dạy	
+Mĩ thuật	10	GV bộ môn dạy	
+Mĩ thuật	11	GV bộ môn dạy	
+Mĩ thuật	12	GV bộ môn dạy	
+Mĩ thuật	13	GV bộ môn dạy	
+Mĩ thuật	14	GV bộ môn dạy	
+Mĩ thuật	15	GV bộ môn dạy	
+Mĩ thuật	16	GV bộ môn dạy	
+Mĩ thuật	17	GV bộ môn dạy	
+Mĩ thuật	18	GV bộ môn dạy	
+Mĩ thuật	19	GV bộ môn dạy	
+Mĩ thuật	20	GV bộ môn dạy	
+Mĩ thuật	21	GV bộ môn dạy	
+Mĩ thuật	22	GV bộ môn dạy	
+Mĩ thuật	23	GV bộ môn dạy	
+Mĩ thuật	24	GV bộ môn dạy	
+Mĩ thuật	25	GV bộ môn dạy	
+Mĩ thuật	26	GV bộ môn dạy	
+Mĩ thuật	27	GV bộ môn dạy	
+Mĩ thuật	28	GV bộ môn dạy	
+Mĩ thuật	29	GV bộ môn dạy	
+Mĩ thuật	30	GV bộ môn dạy	
+Mĩ thuật	31	GV bộ môn dạy	
+Mĩ thuật	32	GV bộ môn dạy	
+Mĩ thuật	33	GV bộ môn dạy	
+Mĩ thuật	34	GV bộ môn dạy	
+Mĩ thuật	35	GV bộ môn dạy	
+Âm nhạc	1	GV bộ môn dạy	
+Âm nhạc	2	GV bộ môn dạy	
+Âm nhạc	3	GV bộ môn dạy	
+Âm nhạc	4	GV bộ môn dạy	
+Âm nhạc	5	GV bộ môn dạy	
+Âm nhạc	6	GV bộ môn dạy	
+Âm nhạc	7	GV bộ môn dạy	
+Âm nhạc	8	GV bộ môn dạy	
+Âm nhạc	9	GV bộ môn dạy	
+Âm nhạc	10	GV bộ môn dạy	
+Âm nhạc	11	GV bộ môn dạy	
+Âm nhạc	12	GV bộ môn dạy	
+Âm nhạc	13	GV bộ môn dạy	
+Âm nhạc	14	GV bộ môn dạy	
+Âm nhạc	15	GV bộ môn dạy	
+Âm nhạc	16	GV bộ môn dạy	
+Âm nhạc	17	GV bộ môn dạy	
+Âm nhạc	18	GV bộ môn dạy	
+Âm nhạc	19	GV bộ môn dạy	
+Âm nhạc	20	GV bộ môn dạy	
+Âm nhạc	21	GV bộ môn dạy	
+Âm nhạc	22	GV bộ môn dạy	
+Âm nhạc	23	GV bộ môn dạy	
+Âm nhạc	24	GV bộ môn dạy	
+Âm nhạc	25	GV bộ môn dạy	
+Âm nhạc	26	GV bộ môn dạy	
+Âm nhạc	27	GV bộ môn dạy	
+Âm nhạc	28	GV bộ môn dạy	
+Âm nhạc	29	GV bộ môn dạy	
+Âm nhạc	30	GV bộ môn dạy	
+Âm nhạc	31	GV bộ môn dạy	
+Âm nhạc	32	GV bộ môn dạy	
+Âm nhạc	33	GV bộ môn dạy	
+Âm nhạc	34	GV bộ môn dạy	
+Âm nhạc	35	GV bộ môn dạy	

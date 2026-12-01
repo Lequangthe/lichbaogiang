@@ -1,0 +1,6969 @@
+{
+  "meta": {
+    "app": "lbg-android-model",
+    "lop": "3A6",
+    "truong": "TH Phú Thuận",
+    "nam_hoc": "2026-2027",
+    "ngay_bat_dau": "07/9/2026",
+    "so_tuan": 35,
+    "ghi_chu_rule": "Tích hợp TAG (siêu tinh gọn)",
+    "tag_order": [
+      "QCN",
+      "LTCM",
+      "ĐĐLS",
+      "GDĐP",
+      "QPAN",
+      "ATGT",
+      "ATTP",
+      "AI",
+      "NLS",
+      "KNS",
+      "STEM",
+      "GDBVMT",
+      "Tài chính"
+    ],
+    "nguon": "LBG_3A6_CAN_NAM.docx"
+  },
+  "tkb": [
+    {
+      "thu": "Thứ Hai",
+      "buoi": "Sáng",
+      "tiet": 1,
+      "mon": "HĐ Trải nghiệm"
+    },
+    {
+      "thu": "Thứ Hai",
+      "buoi": "Sáng",
+      "tiet": 2,
+      "mon": "Tiếng Việt"
+    },
+    {
+      "thu": "Thứ Hai",
+      "buoi": "Sáng",
+      "tiet": 3,
+      "mon": "Tiếng Việt"
+    },
+    {
+      "thu": "Thứ Hai",
+      "buoi": "Sáng",
+      "tiet": 4,
+      "mon": "Toán"
+    },
+    {
+      "thu": "Thứ Hai",
+      "buoi": "Chiều",
+      "tiet": 1,
+      "mon": "TC Toán"
+    },
+    {
+      "thu": "Thứ Hai",
+      "buoi": "Chiều",
+      "tiet": 2,
+      "mon": "TC Tiếng Việt"
+    },
+    {
+      "thu": "Thứ Hai",
+      "buoi": "Chiều",
+      "tiet": 3,
+      "mon": "HĐ Trải nghiệm"
+    },
+    {
+      "thu": "Thứ Ba",
+      "buoi": "Sáng",
+      "tiet": 1,
+      "mon": "Toán"
+    },
+    {
+      "thu": "Thứ Ba",
+      "buoi": "Sáng",
+      "tiet": 2,
+      "mon": "Tiếng Việt"
+    },
+    {
+      "thu": "Thứ Ba",
+      "buoi": "Sáng",
+      "tiet": 3,
+      "mon": "TNXH"
+    },
+    {
+      "thu": "Thứ Ba",
+      "buoi": "Sáng",
+      "tiet": 4,
+      "mon": "Tiếng Anh"
+    },
+    {
+      "thu": "Thứ Ba",
+      "buoi": "Chiều",
+      "tiet": 1,
+      "mon": "GD Thể chất"
+    },
+    {
+      "thu": "Thứ Ba",
+      "buoi": "Chiều",
+      "tiet": 2,
+      "mon": "Tin học"
+    },
+    {
+      "thu": "Thứ Ba",
+      "buoi": "Chiều",
+      "tiet": 3,
+      "mon": "Tiếng Anh"
+    },
+    {
+      "thu": "Thứ Tư",
+      "buoi": "Sáng",
+      "tiet": 1,
+      "mon": "Tiếng Việt"
+    },
+    {
+      "thu": "Thứ Tư",
+      "buoi": "Sáng",
+      "tiet": 2,
+      "mon": "Toán"
+    },
+    {
+      "thu": "Thứ Tư",
+      "buoi": "Sáng",
+      "tiet": 3,
+      "mon": "Mĩ thuật"
+    },
+    {
+      "thu": "Thứ Tư",
+      "buoi": "Sáng",
+      "tiet": 4,
+      "mon": "TNXH"
+    },
+    {
+      "thu": "Thứ Tư",
+      "buoi": "Chiều",
+      "tiet": 1,
+      "mon": "Tiếng Anh"
+    },
+    {
+      "thu": "Thứ Tư",
+      "buoi": "Chiều",
+      "tiet": 2,
+      "mon": "TC Toán"
+    },
+    {
+      "thu": "Thứ Tư",
+      "buoi": "Chiều",
+      "tiet": 3,
+      "mon": "TC Tiếng Việt"
+    },
+    {
+      "thu": "Thứ Năm",
+      "buoi": "Sáng",
+      "tiet": 1,
+      "mon": "Tiếng Việt"
+    },
+    {
+      "thu": "Thứ Năm",
+      "buoi": "Sáng",
+      "tiet": 2,
+      "mon": "Tiếng Anh"
+    },
+    {
+      "thu": "Thứ Năm",
+      "buoi": "Sáng",
+      "tiet": 3,
+      "mon": "Tiếng Việt"
+    },
+    {
+      "thu": "Thứ Năm",
+      "buoi": "Sáng",
+      "tiet": 4,
+      "mon": "Toán"
+    },
+    {
+      "thu": "Thứ Năm",
+      "buoi": "Chiều",
+      "tiet": 1,
+      "mon": "Đạo đức"
+    },
+    {
+      "thu": "Thứ Năm",
+      "buoi": "Chiều",
+      "tiet": 2,
+      "mon": "Công nghệ"
+    },
+    {
+      "thu": "Thứ Năm",
+      "buoi": "Chiều",
+      "tiet": 3,
+      "mon": "Âm nhạc"
+    },
+    {
+      "thu": "Thứ Sáu",
+      "buoi": "Sáng",
+      "tiet": 1,
+      "mon": "Toán"
+    },
+    {
+      "thu": "Thứ Sáu",
+      "buoi": "Sáng",
+      "tiet": 2,
+      "mon": "Tiếng Việt"
+    },
+    {
+      "thu": "Thứ Sáu",
+      "buoi": "Sáng",
+      "tiet": 3,
+      "mon": "GD Thể chất"
+    },
+    {
+      "thu": "Thứ Sáu",
+      "buoi": "Sáng",
+      "tiet": 4,
+      "mon": "HĐ Trải nghiệm"
+    }
+  ],
+  "ppct": {
+    "Công nghệ": [
+      {
+        "tiet": 1,
+        "ten_bai": "Bài 1. Tự nhiên và công nghệ (T1)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 2,
+        "ten_bai": "Bài 1. Tự nhiên và công nghệ (T2)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI (Khung 3439) - 3.A3."
+      },
+      {
+        "tiet": 3,
+        "ten_bai": "Bài 2. Sử dụng đèn học (T1)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS 4.1.CB1b"
+      },
+      {
+        "tiet": 4,
+        "ten_bai": "Bài 2. Sử dụng đèn học (T2)",
+        "ghi_chu": "Tích hợp AI,KNS",
+        "ghi_chu_goc": "Tích hợp KNS Tích hợp AI (Khung 3439) - 3.C5."
+      },
+      {
+        "tiet": 5,
+        "ten_bai": "Bài 3. Sử dụng quạt điện (T1)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS 4.1.CB1b"
+      },
+      {
+        "tiet": 6,
+        "ten_bai": "Bài 3. Sử dụng quạt điện (T2)",
+        "ghi_chu": "Tích hợp AI,KNS",
+        "ghi_chu_goc": "Tích hợp KNS Tích hợp AI (Khung 3439) - 3.C5."
+      },
+      {
+        "tiet": 7,
+        "ten_bai": "Bài 4. Sử dụng máy thu thanh (T1)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS 3.1.CB1a"
+      },
+      {
+        "tiet": 8,
+        "ten_bai": "Bài 4. Sử dụng máy thu thanh (T2)",
+        "ghi_chu": "Tích hợp QCN,NLS",
+        "ghi_chu_goc": "Tích hợp NLS 1.2.CB1a Tích hợp QCN"
+      },
+      {
+        "tiet": 9,
+        "ten_bai": "Bài 4. Sử dụng máy thu thanh (T3)",
+        "ghi_chu": "Tích hợp AI,KNS",
+        "ghi_chu_goc": "Tích hợp KNS Tích hợp AI (Khung 3439) - 3.B2."
+      },
+      {
+        "tiet": 10,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "Tích hợp NLS,KNS",
+        "ghi_chu_goc": "Tích hợp NLS,KNS"
+      },
+      {
+        "tiet": 11,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 12,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "Tích hợp NLS,KNS",
+        "ghi_chu_goc": "Tích hợp NLS,KNS"
+      },
+      {
+        "tiet": 13,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "Tích hợp NLS,KNS",
+        "ghi_chu_goc": "Tích hợp NLS,KNS"
+      },
+      {
+        "tiet": 14,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "Tích hợp AI,STEM",
+        "ghi_chu_goc": "Tích hợp AI,STEM"
+      },
+      {
+        "tiet": 15,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "Tích hợp NLS,KNS",
+        "ghi_chu_goc": "Tích hợp NLS,KNS"
+      },
+      {
+        "tiet": 16,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 17,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "Tích hợp QCN,AI,NLS",
+        "ghi_chu_goc": "Tích hợp QCN,AI,NLS"
+      },
+      {
+        "tiet": 18,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS,NLS",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS,NLS"
+      },
+      {
+        "tiet": 19,
+        "ten_bai": "Ôn tập kiểm tra học kì I (T1)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 20,
+        "ten_bai": "Ôn tập kiểm tra học kì I (T2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 21,
+        "ten_bai": "Bài 7. Dụng cụ và vật liệu làm thủ công (T1)",
+        "ghi_chu": "Tích hợp NLS,KNS",
+        "ghi_chu_goc": "Tích hợp NLS,KNS"
+      },
+      {
+        "tiet": 22,
+        "ten_bai": "Bài 7. Dụng cụ và vật liệu làm thủ công (T2)",
+        "ghi_chu": "Tích hợp AI,GDBVMT",
+        "ghi_chu_goc": "Tích hợp AI,BVMT"
+      },
+      {
+        "tiet": 23,
+        "ten_bai": "Bài 8. Làm đồ dùng học tập (T1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 24,
+        "ten_bai": "Bài 8. Làm đồ dùng học tập (T2)",
+        "ghi_chu": "Tích hợp KNS,GDBVMT",
+        "ghi_chu_goc": "Tích hợp KNS,BVMT"
+      },
+      {
+        "tiet": 25,
+        "ten_bai": "Bài 8. Làm đồ dùng học tập (T3)",
+        "ghi_chu": "Tích hợp NLS,STEM",
+        "ghi_chu_goc": "Tích hợp NLS,STEM"
+      },
+      {
+        "tiet": 26,
+        "ten_bai": "Bài 9. Làm biển báo giao thông (T1)",
+        "ghi_chu": "Tích hợp ATGT,AI",
+        "ghi_chu_goc": "Tích hợp AI,ATGT"
+      },
+      {
+        "tiet": 27,
+        "ten_bai": "Bài 9. Làm biển báo giao thông (T2)",
+        "ghi_chu": "Tích hợp NLS,GDBVMT",
+        "ghi_chu_goc": "Tích hợp NLS,BVMT"
+      },
+      {
+        "tiet": 28,
+        "ten_bai": "Bài 9. Làm biển báo giao thông (T3)",
+        "ghi_chu": "Tích hợp ATGT,NLS",
+        "ghi_chu_goc": "Tích hợp NLS,ATGT"
+      },
+      {
+        "tiet": 29,
+        "ten_bai": "Bài 9. Làm biển báo giao thông (T4)",
+        "ghi_chu": "Tích hợp ATGT,NLS",
+        "ghi_chu_goc": "Tích hợp NLS,ATGT"
+      },
+      {
+        "tiet": 30,
+        "ten_bai": "Bài 10. Làm đồ chơi (T1)",
+        "ghi_chu": "Tích hợp NLS,GDBVMT",
+        "ghi_chu_goc": "Tích hợp NLS,BVMT"
+      },
+      {
+        "tiet": 31,
+        "ten_bai": "Bài 10. Làm đồ chơi (T2)",
+        "ghi_chu": "Tích hợp NLS,GDBVMT",
+        "ghi_chu_goc": "Tích hợp NLS,BVMT"
+      },
+      {
+        "tiet": 32,
+        "ten_bai": "Bài 10. Làm đồ chơi (T3)",
+        "ghi_chu": "Tích hợp KNS,GDBVMT",
+        "ghi_chu_goc": "Tích hợp KNS,BVMT"
+      },
+      {
+        "tiet": 33,
+        "ten_bai": "Bài 10. Làm đồ chơi (T4)",
+        "ghi_chu": "Tích hợp QCN,AI,NLS",
+        "ghi_chu_goc": "Tích hợp QCN,AI,NLS"
+      },
+      {
+        "tiet": 34,
+        "ten_bai": "Ôn tập kiểm tra học kì II (T1)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 35,
+        "ten_bai": "Ôn tập kiểm tra học kì II (T2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      }
+    ],
+    "GD Thể chất": [
+      {
+        "tiet": 1,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 2,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 3,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 4,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 5,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 6,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 7,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 8,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 9,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 10,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 11,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 12,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 13,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 14,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 15,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 16,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 17,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 18,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 19,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 20,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 21,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 22,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 23,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 24,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 25,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 26,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 27,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 28,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 29,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 30,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 31,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 32,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 33,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 34,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 35,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 36,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 37,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 38,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 39,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 40,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 41,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 42,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 43,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 44,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 45,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 46,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 47,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 48,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 49,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 50,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 51,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 52,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 53,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 54,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 55,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 56,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 57,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 58,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 59,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 60,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 61,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 62,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 63,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 64,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 65,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 66,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 67,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 68,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 69,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 70,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      }
+    ],
+    "HĐ Trải nghiệm": [
+      {
+        "tiet": 1,
+        "ten_bai": "SHDC: Chào năm học mới",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 2,
+        "ten_bai": "HĐTCĐ: Chân dung em",
+        "ghi_chu": "Tích hợp QCN,AI",
+        "ghi_chu_goc": "Tích hợp QCN, AI"
+      },
+      {
+        "tiet": 3,
+        "ten_bai": "SHL: Nét riêng của mỗi người.",
+        "ghi_chu": "Tích hợp QCN,AI",
+        "ghi_chu_goc": "Tích hợp QCN, AI"
+      },
+      {
+        "tiet": 4,
+        "ten_bai": "SHDC: Câu lạc bộ theo sở thích",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 5,
+        "ten_bai": "HĐTCĐ: Sở thích của em",
+        "ghi_chu": "Tích hợp QCN,NLS",
+        "ghi_chu_goc": "Tích hợp QCN Tích hợp NLS 2.3.CB1a, 4.2.CB1a"
+      },
+      {
+        "tiet": 6,
+        "ten_bai": "SHL: Tài năng học trò",
+        "ghi_chu": "Tích hợp QCN,AI",
+        "ghi_chu_goc": "Tích hợp QCN Tích hợp AI (Khung 3439) - 3.A1."
+      },
+      {
+        "tiet": 7,
+        "ten_bai": "SHDC: Giao lưu tài năng của học trò",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 8,
+        "ten_bai": "HĐTCĐ: Ngôi sao của tôi, ngôi sao của bạn",
+        "ghi_chu": "Tích hợp QCN,AI",
+        "ghi_chu_goc": "Tích hợp QCN Tích hợp AI (Khung 3439) - 3.C5."
+      },
+      {
+        "tiet": 9,
+        "ten_bai": "SHL: Sản phẩm theo sở thích",
+        "ghi_chu": "Tích hợp QCN",
+        "ghi_chu_goc": "Tích hợp QCN"
+      },
+      {
+        "tiet": 10,
+        "ten_bai": "SHDC: Giới thiệu sản phẩm của các câu lạc bộ",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 11,
+        "ten_bai": "HĐTCĐ: Đọc sách theo sở thích",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp NLS 1.2.CB1a Tích hợp AI (Khung 3439) - 3.A1."
+      },
+      {
+        "tiet": 12,
+        "ten_bai": "SHL: Danh mục sách theo sở thích",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS 1.2.CB1a"
+      },
+      {
+        "tiet": 13,
+        "ten_bai": "SHDC: Đêm hội trăng rằm",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 14,
+        "ten_bai": "HĐTCĐ: Thời gian biểu của em",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp NLS 5.2.CB1a Tích hợp AI (Khung 3439) - 3.A1."
+      },
+      {
+        "tiet": 15,
+        "ten_bai": "SHL: Quý trọng thời gian",
+        "ghi_chu": "Tích hợp KNS",
+        "ghi_chu_goc": "Tích hợp KNS"
+      },
+      {
+        "tiet": 16,
+        "ten_bai": "SHDC: Sách bút thân yêu",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 17,
+        "ten_bai": "HĐTCĐ: Cuốn sổ nhắc việc",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp NLS 1.3.CB1a Tích hợp AI (Khung 3439) - 3.D1."
+      },
+      {
+        "tiet": 18,
+        "ten_bai": "SHL: Làm việc theo kế hoạch",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS 5.2.CB1a"
+      },
+      {
+        "tiet": 19,
+        "ten_bai": "SHDC: Hội chợ trao đổi đồ dùng đồ chơi",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 20,
+        "ten_bai": "HĐTCĐ: Ứng xử với đồ cũ",
+        "ghi_chu": "Tích hợp AI,GDBVMT",
+        "ghi_chu_goc": "Tích hợp BVMT Tích hợp AI (Khung 3439) - 3.C5."
+      },
+      {
+        "tiet": 21,
+        "ten_bai": "SHL: Phân loại đồ cũ",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp BVMT"
+      },
+      {
+        "tiet": 22,
+        "ten_bai": "SHDC: Ngày hội tiêu dùng thông minh",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 23,
+        "ten_bai": "HĐTCĐ: Người tiêu dùng thông minh",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp NLS 1.2.CB1a, 4.1.CB1b Tích hợp AI (Khung 3439) - 3.A2."
+      },
+      {
+        "tiet": 24,
+        "ten_bai": "SHL: Cũ mà vẫn tốt",
+        "ghi_chu": "Tích hợp Tài chính",
+        "ghi_chu_goc": "Tích hợp giáo dục tài chính"
+      },
+      {
+        "tiet": 25,
+        "ten_bai": "SHDC: Phong trào xây dựng tủ sách lớp học",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 26,
+        "ten_bai": "HĐTCĐ: Lớp học của em",
+        "ghi_chu": "Tích hợp QCN,AI",
+        "ghi_chu_goc": "Tích hợp QCN Tích hợp AI (Khung 3439) - 3.A2."
+      },
+      {
+        "tiet": 27,
+        "ten_bai": "SHL: Lớp học thân thương",
+        "ghi_chu": "Tích hợp QCN",
+        "ghi_chu_goc": "Tích hợp QCN"
+      },
+      {
+        "tiet": 28,
+        "ten_bai": "SHDC: Triển lãm tranh về chủ đề “ Tình bạn”",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 29,
+        "ten_bai": "HĐTCĐ: Bảo vệ tình bạn",
+        "ghi_chu": "Tích hợp QCN,AI",
+        "ghi_chu_goc": "Tích hợp QCN,AI"
+      },
+      {
+        "tiet": 30,
+        "ten_bai": "SHL: Chúng mình hiểu nhau",
+        "ghi_chu": "Tích hợp QCN",
+        "ghi_chu_goc": "Tích hợp QCN"
+      },
+      {
+        "tiet": 31,
+        "ten_bai": "SHDC: Gương sáng đội ta",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 32,
+        "ten_bai": "HĐTCĐ: Phấn đấu trở thành đội viên",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS,AI",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS,AI"
+      },
+      {
+        "tiet": 33,
+        "ten_bai": "SHL: Tự hào về Đội ta",
+        "ghi_chu": "Tích hợp QCN,LTCM,ĐĐLS",
+        "ghi_chu_goc": "Tích hợp QCN,LTCM,ĐĐLS"
+      },
+      {
+        "tiet": 34,
+        "ten_bai": "SHDC: Chào mừng ngày nhà giáo Việt Nam 20 - 11",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 35,
+        "ten_bai": "HĐTCĐ: Thầy cô trong mắt em",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 36,
+        "ten_bai": "SHL: Món quà tặng thầy cô",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS"
+      },
+      {
+        "tiet": 37,
+        "ten_bai": "SHDC: Tự phục vụ bản thân",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 38,
+        "ten_bai": "HĐTCĐ: Tự sắp xếp đồ dùng ngăn nắp",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS,AI",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS,AI"
+      },
+      {
+        "tiet": 39,
+        "ten_bai": "SHL: Đôi tay khéo léo",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS,AI",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS,AI"
+      },
+      {
+        "tiet": 40,
+        "ten_bai": "SHDC: Thư viện em yêu",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 41,
+        "ten_bai": "HĐTCĐ: Góc học tập đáng yêu",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 42,
+        "ten_bai": "SHL: Góc nhà thân thương",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS"
+      },
+      {
+        "tiet": 43,
+        "ten_bai": "SHDC: Chào mừng ngày thành lập quân đội nhân dân Việt Nam 22-12",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 44,
+        "ten_bai": "HĐTCĐ: Nhà là tổ ấm",
+        "ghi_chu": "Tích hợp QCN,AI",
+        "ghi_chu_goc": "Tích hợp QCN,AI"
+      },
+      {
+        "tiet": 45,
+        "ten_bai": "SHL: Em chăm sóc nhà cửa",
+        "ghi_chu": "Tích hợp QCN,LTCM,ĐĐLS",
+        "ghi_chu_goc": "Tích hợp QCN,LTCM,ĐĐLS"
+      },
+      {
+        "tiet": 46,
+        "ten_bai": "SHDC: Nét đẹp học trò",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 47,
+        "ten_bai": "HĐTCĐ: Nhà sạch thì mát",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 48,
+        "ten_bai": "SHL: Chăm làm việc nhà",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS"
+      },
+      {
+        "tiet": 49,
+        "ten_bai": "SHDC: Kỉ niệm theo ta",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 50,
+        "ten_bai": "HĐTCĐ: Đồ dùng của người thân",
+        "ghi_chu": "Tích hợp QCN,AI",
+        "ghi_chu_goc": "Tích hợp QCN,AI"
+      },
+      {
+        "tiet": 51,
+        "ten_bai": "SHL: Câu chuyện yêu thương",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS"
+      },
+      {
+        "tiet": 52,
+        "ten_bai": "SHDC: Biết ơn người thân trong gia đình",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 53,
+        "ten_bai": "HĐTCĐ: Lá thư tri ân",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 54,
+        "ten_bai": "SHL: Tình cảm gia đình",
+        "ghi_chu": "Tích hợp QCN",
+        "ghi_chu_goc": "Tích hợp QCN"
+      },
+      {
+        "tiet": 55,
+        "ten_bai": "SHDC: Cùng người thân sắm Tết",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 56,
+        "ten_bai": "HĐTCĐ: Lao động và thu nhập gia đình",
+        "ghi_chu": "Tích hợp AI,Tài chính",
+        "ghi_chu_goc": "Tích hợp AI,giáo dục tài chính"
+      },
+      {
+        "tiet": 57,
+        "ten_bai": "SHL: Mua sắm tiết kiệm",
+        "ghi_chu": "Tích hợp NLS,Tài chính",
+        "ghi_chu_goc": "Tích hợp NLS,giáo dục tài chính"
+      },
+      {
+        "tiet": 58,
+        "ten_bai": "SHDC: Ngày hội gia đình",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 59,
+        "ten_bai": "HĐTCĐ: Tiết kiệm điện nước trong gia đình",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS,Tiết kiệm và bảo vệ nguồn nướ"
+      },
+      {
+        "tiet": 60,
+        "ten_bai": "SHL: Sử dụng thiết bị điện, nước",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp BVMT/tiết kiệm năng lượng"
+      },
+      {
+        "tiet": 61,
+        "ten_bai": "SHDC: Vì tầm vóc Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 62,
+        "ten_bai": "HĐTCĐ: Bếp nhà em",
+        "ghi_chu": "Tích hợp ATTP",
+        "ghi_chu_goc": "Tích hợp an toàn thực phẩm"
+      },
+      {
+        "tiet": 63,
+        "ten_bai": "SHL: Tiêu chí đánh giá của ông Táo",
+        "ghi_chu": "Tích hợp ĐĐLS",
+        "ghi_chu_goc": "Tích hợp ĐĐLS"
+      },
+      {
+        "tiet": 64,
+        "ten_bai": "SHDC: Ăn uống lành mạnh",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 65,
+        "ten_bai": "HĐTCĐ: Ăn sạch",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 66,
+        "ten_bai": "SHL: Thực phẩm sạch",
+        "ghi_chu": "Tích hợp ATTP",
+        "ghi_chu_goc": "Tích hợp an toàn thực phẩm"
+      },
+      {
+        "tiet": 67,
+        "ten_bai": "SHDC: Chào mừng ngày Quốc tế Phụ nữ 8 – 3",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 68,
+        "ten_bai": "HĐTCĐ: Bên mâm cơm",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 69,
+        "ten_bai": "SHL: Quy tắc ứng xử khi ăn uống",
+        "ghi_chu": "Tích hợp ĐĐLS,KNS",
+        "ghi_chu_goc": "Tích hợp ĐĐLS,KNS"
+      },
+      {
+        "tiet": 70,
+        "ten_bai": "SHDC: Tự bảo vệ bản thân",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 71,
+        "ten_bai": "HĐTCĐ: Ăn uống ngoài hàng quán",
+        "ghi_chu": "Tích hợp AI,NLS,KNS",
+        "ghi_chu_goc": "Tích hợp AI,NLS,KNS"
+      },
+      {
+        "tiet": 72,
+        "ten_bai": "SHL: Cẩm nang ăn uống an toàn",
+        "ghi_chu": "Tích hợp AI,NLS,KNS",
+        "ghi_chu_goc": "Tích hợp AI,NLS,KNS"
+      },
+      {
+        "tiet": 73,
+        "ten_bai": "SHDC: Làng nghề truyền thống",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 74,
+        "ten_bai": "HĐTCĐ: Truyền thống quê hương em",
+        "ghi_chu": "Tích hợp GDĐP",
+        "ghi_chu_goc": "Tích hợp giáo dục địa phương"
+      },
+      {
+        "tiet": 75,
+        "ten_bai": "SHL: Tự hào về truyền thống quê hương",
+        "ghi_chu": "Tích hợp ĐĐLS",
+        "ghi_chu_goc": "Tích hợp ĐĐLS"
+      },
+      {
+        "tiet": 76,
+        "ten_bai": "SHDC: Phong trào “Mùa đông ấm, mùa hè vui”",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 77,
+        "ten_bai": "HĐTCĐ: Mùa đông ấm, mùa hè vui",
+        "ghi_chu": "Tích hợp QCN,AI",
+        "ghi_chu_goc": "Tích hợp QCN,AI"
+      },
+      {
+        "tiet": 78,
+        "ten_bai": "SHL: Món quà tặng bạn",
+        "ghi_chu": "Tích hợp QCN",
+        "ghi_chu_goc": "Tích hợp QCN"
+      },
+      {
+        "tiet": 79,
+        "ten_bai": "SHDC: Câu chuyện về lòng nhân ái",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 80,
+        "ten_bai": "HĐTCĐ: Giúp đỡ người khuyết tật",
+        "ghi_chu": "Tích hợp QCN,AI",
+        "ghi_chu_goc": "Tích hợp QCN,AI"
+      },
+      {
+        "tiet": 81,
+        "ten_bai": "SHL: Đồng cảm với người khuyết tật",
+        "ghi_chu": "Tích hợp QCN,AI",
+        "ghi_chu_goc": "Tích hợp QCN,AI"
+      },
+      {
+        "tiet": 82,
+        "ten_bai": "SHDC: Cảnh quan thiên nhiên địa phương em",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 83,
+        "ten_bai": "HĐTCĐ: Quê hương em tươi đẹp",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 84,
+        "ten_bai": "SHL: Tự hào về cảnh đẹp quê hương",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 85,
+        "ten_bai": "SHDC: Bảo vệ thiên nhiên",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 86,
+        "ten_bai": "HĐTCĐ: Truyền thống bảo vệ thiên nhiên",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 87,
+        "ten_bai": "SHL: Tuyên truyền viên nhí",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 88,
+        "ten_bai": "SHDC: Phóng viên môi trường nhí",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 89,
+        "ten_bai": "HĐTCĐ: Môi trường kêu cứu",
+        "ghi_chu": "Tích hợp AI,NLS,GDBVMT",
+        "ghi_chu_goc": "Tích hợp AI,NLS,GDBVMT"
+      },
+      {
+        "tiet": 90,
+        "ten_bai": "SHL: Bảng thông tin môi trường",
+        "ghi_chu": "Tích hợp NLS,GDBVMT",
+        "ghi_chu_goc": "Tích hợp NLS,GDBVMT"
+      },
+      {
+        "tiet": 91,
+        "ten_bai": "SHDC: Phòng, chống ô nhiễm môi trường",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 92,
+        "ten_bai": "HĐTCĐ: Môi trường xanh",
+        "ghi_chu": "Tích hợp AI,NLS,GDBVMT",
+        "ghi_chu_goc": "Tích hợp AI,NLS,GDBVMT"
+      },
+      {
+        "tiet": 93,
+        "ten_bai": "SHL: Hành động vì môi trường",
+        "ghi_chu": "Tích hợp AI,NLS,GDBVMT",
+        "ghi_chu_goc": "Tích hợp AI,NLS,GDBVMT"
+      },
+      {
+        "tiet": 94,
+        "ten_bai": "SHDC: Thế giới nghề nghiệp quanh em",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 95,
+        "ten_bai": "HĐTCĐ: Nghề em yêu thích",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 96,
+        "ten_bai": "SHL: Đức tính nghề nghiệp",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 97,
+        "ten_bai": "SHDC: Ngày hội những người lao động tương lai",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 98,
+        "ten_bai": "HĐTCĐ: Người lao động tương lai",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 99,
+        "ten_bai": "SHL: Tấm gương nghề nghiệp",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 100,
+        "ten_bai": "SHDC: Kỉ niệm ngày sinh Bác Hồ",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 101,
+        "ten_bai": "HĐTCĐ: An toàn là bạn",
+        "ghi_chu": "Tích hợp QCN,AI",
+        "ghi_chu_goc": "Tích hợp QCN,AI"
+      },
+      {
+        "tiet": 102,
+        "ten_bai": "SHL: Nguyên tắc đảm bảo an toàn trong lao động",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 103,
+        "ten_bai": "SHDC: Lễ tổng kết năm học",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 104,
+        "ten_bai": "HĐTCĐ: Hồ sơ trải nghiệm",
+        "ghi_chu": "Tích hợp QCN,NLS",
+        "ghi_chu_goc": "Tích hợp QCN,NLS"
+      },
+      {
+        "tiet": 105,
+        "ten_bai": "SHL: Buổi liên hoan cuối năm",
+        "ghi_chu": "Tích hợp QCN,NLS",
+        "ghi_chu_goc": "Tích hợp QCN,NLS"
+      }
+    ],
+    "Mĩ thuật": [
+      {
+        "tiet": 1,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 2,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 3,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 4,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 5,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 6,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 7,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 8,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 9,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 10,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 11,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 12,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 13,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 14,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 15,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 16,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 17,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 18,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 19,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 20,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 21,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 22,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 23,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 24,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 25,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 26,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 27,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 28,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 29,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 30,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 31,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 32,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 33,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 34,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 35,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      }
+    ],
+    "TC Tiếng Việt": [
+      {
+        "tiet": 1,
+        "ten_bai": "Ôn tập Tiếng Việt-Tiết 1",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 2,
+        "ten_bai": "Ôn tập Tiếng Việt (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 3,
+        "ten_bai": "Ôn tập Tiếng Việt-Tiết 2",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 4,
+        "ten_bai": "Ôn tập Tiếng Việt (tiết 4)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 5,
+        "ten_bai": "Ôn tập Tiếng Việt-Tiết 5",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 6,
+        "ten_bai": "Ôn tập Tiếng Việt (tiết 6)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 7,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 8,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 9,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 10,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 11,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 12,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 13,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 14,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 15,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 16,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 17,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 18,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 19,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 20,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 21,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 22,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 23,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 24,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 25,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 26,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 27,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 28,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 29,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 30,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 31,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 32,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 33,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 34,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 35,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 36,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 37,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 38,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 39,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 40,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 41,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 42,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 43,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 44,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 45,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 46,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 47,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 48,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 49,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 50,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 51,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 52,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 53,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 54,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 55,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 56,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 57,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 58,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 59,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 60,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 61,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 62,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 63,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 64,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 65,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 66,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 67,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 68,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 69,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 70,
+        "ten_bai": "Ôn tập Tiếng Việt",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      }
+    ],
+    "TC Toán": [
+      {
+        "tiet": 1,
+        "ten_bai": "Ôn tập Toán-Tiết 1",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 2,
+        "ten_bai": "Ôn tập Toán-Tiết 2",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 3,
+        "ten_bai": "Ôn tập Toán-Tiết 3",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 4,
+        "ten_bai": "Ôn tập Toán-Tiết 4",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 5,
+        "ten_bai": "Ôn tập Toán-Tiết 5",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 6,
+        "ten_bai": "Ôn tập Toán-Tiết 6",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 7,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 8,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 9,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 10,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 11,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 12,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 13,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 14,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 15,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 16,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 17,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 18,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 19,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 20,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 21,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 22,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 23,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 24,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 25,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 26,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 27,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 28,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 29,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 30,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 31,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 32,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 33,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 34,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 35,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 36,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 37,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 38,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 39,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 40,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 41,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 42,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 43,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 44,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 45,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 46,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 47,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 48,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 49,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 50,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 51,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 52,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 53,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 54,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 55,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 56,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 57,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 58,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 59,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 60,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 61,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 62,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 63,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 64,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 65,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 66,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 67,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 68,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 69,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 70,
+        "ten_bai": "Ôn tập Toán",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      }
+    ],
+    "TNXH": [
+      {
+        "tiet": 1,
+        "ten_bai": "Họ hàng và những ngày kỉ niệm của gia đình (Tiết 1)",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS",
+        "ghi_chu_goc": "TH / Lý tưởng CM, DĐ"
+      },
+      {
+        "tiet": 2,
+        "ten_bai": "Họ hàng và những ngày kỉ niệm của gia đình (Tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "TH / NLS"
+      },
+      {
+        "tiet": 3,
+        "ten_bai": "Họ hàng và những ngày kỉ niệm của gia đình (Tiết 3)",
+        "ghi_chu": "Tích hợp STEM",
+        "ghi_chu_goc": "Bài học STEM"
+      },
+      {
+        "tiet": 4,
+        "ten_bai": "Phòng tránh hỏa hoạn khi ở nhà. (Tiết 1)",
+        "ghi_chu": "Tích hợp KNS",
+        "ghi_chu_goc": "Tích hợp KNS"
+      },
+      {
+        "tiet": 5,
+        "ten_bai": "Phòng tránh hỏa hoạn khi ở nhà. (Tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS 2.3.CB1a, 4.1.CB1b"
+      },
+      {
+        "tiet": 6,
+        "ten_bai": "Vệ sinh xung quanh nhà. (Tiết 1)",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 7,
+        "ten_bai": "Vệ sinh xung quanh nhà (Tiết 2)",
+        "ghi_chu": "Tích hợp NLS,GDBVMT",
+        "ghi_chu_goc": "Tích hợp NLS 3.1.CB1a Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 8,
+        "ten_bai": "Ôn tập chủ đề gia đình (Tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp NLS 5.2.CB1a Tích hợp AI (Khung 3439) - 3.A3."
+      },
+      {
+        "tiet": 9,
+        "ten_bai": "Ôn tập chủ đề gia đình (Tiết 2)",
+        "ghi_chu": "Tích hợp QCN,KNS",
+        "ghi_chu_goc": "Tích hợp QCN/KNS"
+      },
+      {
+        "tiet": 10,
+        "ten_bai": "Hoạt động kết nối với cộng đồng (Tiết 1)",
+        "ghi_chu": "Tích hợp QCN,NLS",
+        "ghi_chu_goc": "Tích hợp QCN Tích hợp NLS 2.3.CB1a"
+      },
+      {
+        "tiet": 11,
+        "ten_bai": "Hoạt động kết nối với cộng đồng (Tiết 2)",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS,NLS",
+        "ghi_chu_goc": "Tích hợp lý tưởng cách mạng, đạo đức, lối sống Tích hợp NLS 3.1.CB1a"
+      },
+      {
+        "tiet": 12,
+        "ten_bai": "Truyền thống trường em (Tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp NLS 1.1.CB1a, 3.1.CB1a Tích hợp AI (Khung 3439) - 3.A2."
+      },
+      {
+        "tiet": 13,
+        "ten_bai": "Truyền thống trường em (Tiết 2)",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS,NLS",
+        "ghi_chu_goc": "Tích hợp lý tưởng cách mạng, đạo đức, lối sống Tích hợp NLS 4.2.CB1a"
+      },
+      {
+        "tiet": 14,
+        "ten_bai": "Giữ an toàn và vệ sinh ở trường (Tiết 1)",
+        "ghi_chu": "Tích hợp QCN,QPAN,AI",
+        "ghi_chu_goc": "Tích hợp QCN/QPAN Tích hợp AI (Khung 3439) - 3.A3."
+      },
+      {
+        "tiet": 15,
+        "ten_bai": "Giữ an toàn và vệ sinh ở trường (Tiết 2)",
+        "ghi_chu": "Tích hợp NLS,KNS,GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT/KNS Tích hợp NLS 3.1.CB1a"
+      },
+      {
+        "tiet": 16,
+        "ten_bai": "Giữ an toàn và vệ sinh ở trường (Tiết 3)",
+        "ghi_chu": "Tích hợp QCN,KNS",
+        "ghi_chu_goc": "Tích hợp QCN/KNS"
+      },
+      {
+        "tiet": 17,
+        "ten_bai": "Ôn tập chủ đề trường học (Tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp NLS 3.2.CB1a Tích hợp AI (Khung 3439) - 3.C5."
+      },
+      {
+        "tiet": 18,
+        "ten_bai": "Ôn tập chủ đề trường học (Tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 19,
+        "ten_bai": "Hoạt động sản xuất nông nghiệp (Tiết 1)",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS,AI,NLS",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS,AI,NLS"
+      },
+      {
+        "tiet": 20,
+        "ten_bai": "Hoạt động sản xuất nông nghiệp (Tiết 2)",
+        "ghi_chu": "Tích hợp NLS,GDBVMT",
+        "ghi_chu_goc": "Tích hợp NLS,GDBVMT"
+      },
+      {
+        "tiet": 21,
+        "ten_bai": "Hoạt động sản xuất nông nghiệp (Tiết 3)",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS,NLS,KNS",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS,NLS,KNS"
+      },
+      {
+        "tiet": 22,
+        "ten_bai": "Hoạt động sản xuất thủ công và công nghiệp (Tiết 1)",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS,NLS",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS,NLS"
+      },
+      {
+        "tiet": 23,
+        "ten_bai": "Hoạt động sản xuất thủ công và công nghiệp (Tiết 2)",
+        "ghi_chu": "Tích hợp QPAN,NLS,KNS",
+        "ghi_chu_goc": "Tích hợp NLS,KNS,QPAN"
+      },
+      {
+        "tiet": 24,
+        "ten_bai": "Hoạt động sản xuất thủ công và công nghiệp (Tiết 3)",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS,GDBVMT",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS,GDBVMT"
+      },
+      {
+        "tiet": 25,
+        "ten_bai": "Di tích lịch sử - văn hóa và cảnh quan thiên nhiên (Tiết 1)",
+        "ghi_chu": "Tích hợp QPAN,AI,GDBVMT",
+        "ghi_chu_goc": "Tích hợp AI,GDBVMT,QPAN"
+      },
+      {
+        "tiet": 26,
+        "ten_bai": "Di tích lịch sử - văn hóa và cảnh quan thiên nhiên (Tiết 2)",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS,STEM",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS,STEM"
+      },
+      {
+        "tiet": 27,
+        "ten_bai": "Ôn tập chủ đề Cộng đồng địa phương (Tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 28,
+        "ten_bai": "Ôn tập chủ đề Cộng đồng địa phương (Tiết 2)",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS"
+      },
+      {
+        "tiet": 29,
+        "ten_bai": "Một số bộ phận của thực vật (Tiết 1)",
+        "ghi_chu": "Tích hợp AI,STEM",
+        "ghi_chu_goc": "Tích hợp AI,STEM"
+      },
+      {
+        "tiet": 30,
+        "ten_bai": "Một số bộ phận của thực vật (Tiết 2)",
+        "ghi_chu": "Tích hợp NLS,STEM,GDBVMT",
+        "ghi_chu_goc": "Tích hợp NLS,GDBVMT,STEM"
+      },
+      {
+        "tiet": 31,
+        "ten_bai": "Một số bộ phận của thực vật (Tiết 3)",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS,STEM,GDBVMT",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS,GDBVMT,STEM"
+      },
+      {
+        "tiet": 32,
+        "ten_bai": "Chức năng một số bộ phận của thực vật (Tiết 1)",
+        "ghi_chu": "Tích hợp NLS,GDBVMT",
+        "ghi_chu_goc": "Tích hợp NLS,GDBVMT"
+      },
+      {
+        "tiet": 33,
+        "ten_bai": "Chức năng một số bộ phận của thực vật (Tiết 2)",
+        "ghi_chu": "Tích hợp NLS,GDBVMT",
+        "ghi_chu_goc": "Tích hợp NLS,GDBVMT"
+      },
+      {
+        "tiet": 34,
+        "ten_bai": "Ôn tập CKI",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 35,
+        "ten_bai": "Kiểm tra cuối học kì 1",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 36,
+        "ten_bai": "Một số bộ phận của động vật và chức năng của chúng (Tiết 1)",
+        "ghi_chu": "Tích hợp AI,GDBVMT",
+        "ghi_chu_goc": "Tích hợp AI,GDBVMT"
+      },
+      {
+        "tiet": 37,
+        "ten_bai": "Một số bộ phận của động vật và chức năng của chúng (Tiết 2)",
+        "ghi_chu": "Tích hợp QCN,GDBVMT",
+        "ghi_chu_goc": "Tích hợp QCN,GDBVMT"
+      },
+      {
+        "tiet": 38,
+        "ten_bai": "Một số bộ phận của động vật và chức năng của chúng (Tiết 3)",
+        "ghi_chu": "Tích hợp NLS,GDBVMT",
+        "ghi_chu_goc": "Tích hợp NLS,GDBVMT"
+      },
+      {
+        "tiet": 39,
+        "ten_bai": "Sử dụng hợp lí thực vật và động vật (Tiết 1)",
+        "ghi_chu": "Tích hợp AI,GDBVMT",
+        "ghi_chu_goc": "Tích hợp AI,GDBVMT"
+      },
+      {
+        "tiet": 40,
+        "ten_bai": "Sử dụng hợp lí thực vật và động vật (Tiết 2)",
+        "ghi_chu": "Tích hợp ĐĐLS,NLS",
+        "ghi_chu_goc": "Tích hợp ĐĐLS,NLS"
+      },
+      {
+        "tiet": 41,
+        "ten_bai": "Ôn tập chủ đề Thực vật và động vật (Tiết 1)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 42,
+        "ten_bai": "Ôn tập chủ đề Thực vật và động vật (Tiết 2)",
+        "ghi_chu": "Tích hợp ĐĐLS,GDBVMT",
+        "ghi_chu_goc": "Tích hợp ĐĐLS,GDBVMT"
+      },
+      {
+        "tiet": 43,
+        "ten_bai": "Cơ quan tiêu hóa (Tiết 1)",
+        "ghi_chu": "Tích hợp QCN",
+        "ghi_chu_goc": "Tích hợp QCN"
+      },
+      {
+        "tiet": 44,
+        "ten_bai": "Cơ quan tiêu hóa (Tiết 2)",
+        "ghi_chu": "Tích hợp KNS,STEM",
+        "ghi_chu_goc": "Tích hợp STEM,KNS"
+      },
+      {
+        "tiet": 45,
+        "ten_bai": "Chăm sóc và bảo vệ cơ quan tiêu hóa (Tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 46,
+        "ten_bai": "Chăm sóc và bảo vệ cơ quan tiêu hóa (Tiết 2)",
+        "ghi_chu": "Tích hợp QCN",
+        "ghi_chu_goc": "Tích hợp QCN"
+      },
+      {
+        "tiet": 47,
+        "ten_bai": "Cơ quan tuần hoàn (Tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 48,
+        "ten_bai": "Cơ quan tuần hoàn (Tiết 2)",
+        "ghi_chu": "Tích hợp NLS,KNS",
+        "ghi_chu_goc": "Tích hợp NLS,KNS"
+      },
+      {
+        "tiet": 49,
+        "ten_bai": "Chăm sóc và bảo vệ cơ quan tuần hoàn (Tiết 1)",
+        "ghi_chu": "Tích hợp ĐĐLS,NLS",
+        "ghi_chu_goc": "Tích hợp ĐĐLS,NLS"
+      },
+      {
+        "tiet": 50,
+        "ten_bai": "Chăm sóc và bảo vệ cơ quan tuần hoàn (Tiết 2)",
+        "ghi_chu": "Tích hợp QCN,NLS",
+        "ghi_chu_goc": "Tích hợp QCN,NLS"
+      },
+      {
+        "tiet": 51,
+        "ten_bai": "Cơ quan thần kinh (Tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 52,
+        "ten_bai": "Cơ quan thần kinh (Tiết 2)",
+        "ghi_chu": "Tích hợp QPAN,AI,KNS",
+        "ghi_chu_goc": "Tích hợp AI,KNS/QPAN"
+      },
+      {
+        "tiet": 53,
+        "ten_bai": "Chăm sóc và bảo vệ cơ quan thần kinh (Tiết 1)",
+        "ghi_chu": "Tích hợp QCN",
+        "ghi_chu_goc": "Tích hợp QCN"
+      },
+      {
+        "tiet": 54,
+        "ten_bai": "Chăm sóc và bảo vệ cơ quan thần kinh (Tiết 2)",
+        "ghi_chu": "Tích hợp ĐĐLS,NLS",
+        "ghi_chu_goc": "Tích hợp ĐĐLS,NLS"
+      },
+      {
+        "tiet": 55,
+        "ten_bai": "Thu thập thông tin về các chất và hoạt động có hại cho sức khỏe",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 56,
+        "ten_bai": "Ôn tập chủ đề: Con người và sức khỏe",
+        "ghi_chu": "Tích hợp NLS,KNS",
+        "ghi_chu_goc": "Tích hợp NLS,KNS"
+      },
+      {
+        "tiet": 57,
+        "ten_bai": "Xác định các phương trong không gian (Tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 58,
+        "ten_bai": "Xác định các phương trong không gian (Tiết 2)",
+        "ghi_chu": "Tích hợp ATGT,NLS,KNS",
+        "ghi_chu_goc": "Tích hợp NLS,KNS/ATGT"
+      },
+      {
+        "tiet": 59,
+        "ten_bai": "Trái Đất và các đới khí hậu. (Tiết 1)",
+        "ghi_chu": "Tích hợp NLS,GDBVMT",
+        "ghi_chu_goc": "Tích hợp NLS,GDBVMT"
+      },
+      {
+        "tiet": 60,
+        "ten_bai": "Trái Đất và các đới khí hậu. (Tiết 2)",
+        "ghi_chu": "Tích hợp ĐĐLS,AI,GDBVMT",
+        "ghi_chu_goc": "Tích hợp ĐĐLS,AI,GDBVMT"
+      },
+      {
+        "tiet": 61,
+        "ten_bai": "Bề mặt Trái Đất (Tiết 1)",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 62,
+        "ten_bai": "Bề mặt Trái Đất (Tiết 2)",
+        "ghi_chu": "Tích hợp STEM,GDBVMT",
+        "ghi_chu_goc": "Tích hợp STEM,GDBVMT"
+      },
+      {
+        "tiet": 63,
+        "ten_bai": "Bề mặt Trái Đất (Tiết 3)",
+        "ghi_chu": "Tích hợp AI,STEM",
+        "ghi_chu_goc": "Tích hợp AI,STEM"
+      },
+      {
+        "tiet": 64,
+        "ten_bai": "Mặt Trời, Trái Đất, Mặt Trăng (Tiết 1)",
+        "ghi_chu": "Tích hợp NLS,KNS",
+        "ghi_chu_goc": "Tích hợp NLS,KNS"
+      },
+      {
+        "tiet": 65,
+        "ten_bai": "Mặt Trời, Trái Đất, Mặt Trăng (Tiết 2)",
+        "ghi_chu": "Tích hợp KNS,STEM",
+        "ghi_chu_goc": "Tích hợp STEM,KNS"
+      },
+      {
+        "tiet": 66,
+        "ten_bai": "Ôn tập chủ đề Trái Đất và bầu trời (Tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 67,
+        "ten_bai": "Ôn tập chủ đề Trái Đất và bầu trời (Tiết 2)",
+        "ghi_chu": "Tích hợp AI,GDBVMT",
+        "ghi_chu_goc": "Tích hợp AI,GDBVMT"
+      },
+      {
+        "tiet": 68,
+        "ten_bai": "Ôn tập cuối HKII",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 69,
+        "ten_bai": "Ôn tập cuối HKII",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 70,
+        "ten_bai": "Kiểm tra cuối HKII",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      }
+    ],
+    "Tin học": [
+      {
+        "tiet": 1,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 2,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 3,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 4,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 5,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 6,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 7,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 8,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 9,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 10,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 11,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 12,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 13,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 14,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 15,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 16,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 17,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 18,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 19,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 20,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 21,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 22,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 23,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 24,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 25,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 26,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 27,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 28,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 29,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 30,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 31,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 32,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 33,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 34,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 35,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      }
+    ],
+    "Tiếng Anh": [
+      {
+        "tiet": 1,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 2,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 3,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 4,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 5,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 6,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 7,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 8,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 9,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 10,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 11,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 12,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 13,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 14,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 15,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 16,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 17,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 18,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 19,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 20,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 21,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 22,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 23,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 24,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 25,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 26,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 27,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 28,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 29,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 30,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 31,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 32,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 33,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 34,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 35,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 36,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 37,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 38,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 39,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 40,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 41,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 42,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 43,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 44,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 45,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 46,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 47,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 48,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 49,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 50,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 51,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 52,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 53,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 54,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 55,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 56,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 57,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 58,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 59,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 60,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 61,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 62,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 63,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 64,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 65,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 66,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 67,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 68,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 69,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 70,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 71,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 72,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 73,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 74,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 75,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 76,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 77,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 78,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 79,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 80,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 81,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 82,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 83,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 84,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 85,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 86,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 87,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 88,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 89,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 90,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 91,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 92,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 93,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 94,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 95,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 96,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 97,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 98,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 99,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 100,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 101,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 102,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 103,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 104,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 105,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 106,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 107,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 108,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 109,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 110,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 111,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 112,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 113,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 114,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 115,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 116,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 117,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 118,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 119,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 120,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 121,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 122,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 123,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 124,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 125,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 126,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 127,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 128,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 129,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 130,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 131,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 132,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 133,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 134,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 135,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 136,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 137,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 138,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 139,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 140,
+        "ten_bai": "GV Tiếng Anh dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      }
+    ],
+    "Tiếng Việt": [
+      {
+        "tiet": 1,
+        "ten_bai": "Đọc: Ngày gặp lại",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 2,
+        "ten_bai": "Nói và nghe: Mùa hè của em",
+        "ghi_chu": "Tích hợp AI,KNS",
+        "ghi_chu_goc": "Tích hợp KNS, AI"
+      },
+      {
+        "tiet": 3,
+        "ten_bai": "Viết: Nghe – viết: Em yêu mùa hè",
+        "ghi_chu": "Tích hợp KNS",
+        "ghi_chu_goc": "Tích hợp KNS"
+      },
+      {
+        "tiet": 4,
+        "ten_bai": "Đọc: Về thăm quê",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 5,
+        "ten_bai": "Viết: Ôn chữ hoa: A, Ă, Â",
+        "ghi_chu": "Tích hợp QCN,AI",
+        "ghi_chu_goc": "Tích hợp QCN, AI"
+      },
+      {
+        "tiet": 6,
+        "ten_bai": "Luyện tập: Từ chỉ sự vật, hoạt động",
+        "ghi_chu": "Tích hợp KNS",
+        "ghi_chu_goc": "Tích hợp KNS"
+      },
+      {
+        "tiet": 7,
+        "ten_bai": "Luyện tập: Viết tin nhắn",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 8,
+        "ten_bai": "Đọc: Cánh rừng trong nắng",
+        "ghi_chu": "Tích hợp AI,GDBVMT",
+        "ghi_chu_goc": "GDBVMT Tích hợp AI (Khung 3439) - 3.C5."
+      },
+      {
+        "tiet": 9,
+        "ten_bai": "Nói và nghe: Sự tích loài hoa của mùa hạ",
+        "ghi_chu": "Tích hợp AI,GDBVMT",
+        "ghi_chu_goc": "GDBVMT Tích hợp AI (Khung 3439) - 3.C5."
+      },
+      {
+        "tiet": 10,
+        "ten_bai": "Viết: Nghe – viết: Cánh rừng trong nắng",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 11,
+        "ten_bai": "Đọc: Lần đầu ra biển",
+        "ghi_chu": "Tích hợp QPAN,ATGT,KNS",
+        "ghi_chu_goc": "GDKNS QPAN ATGT"
+      },
+      {
+        "tiet": 12,
+        "ten_bai": "Đọc mở rộng",
+        "ghi_chu": "Tích hợp QPAN,ATGT,KNS",
+        "ghi_chu_goc": "GDKNS QPAN ATGT"
+      },
+      {
+        "tiet": 13,
+        "ten_bai": "Luyện tập: Từ ngữ chỉ đặc điểm",
+        "ghi_chu": "Tích hợp NLS,KNS",
+        "ghi_chu_goc": "Tích hợp KNS Tích hợp NLS 1.1.CB1a, 3.1.CB1a"
+      },
+      {
+        "tiet": 14,
+        "ten_bai": "Luyện tập: Viết đoạn văn kể lại một hoạt động em đã cùng làm với người thân trong gia đình",
+        "ghi_chu": "Tích hợp ATGT,AI,GDBVMT",
+        "ghi_chu_goc": "GDBVMT ATGT Tích hợp AI (Khung 3439) - 3.A1."
+      },
+      {
+        "tiet": 15,
+        "ten_bai": "Đọc: Nhật kí tập bơi",
+        "ghi_chu": "Tích hợp QCN,NLS,KNS",
+        "ghi_chu_goc": "Tích hợp QCN GDKNS về phòng tránh đuối nước Tích hợp NLS 1.2.CB1a, 4.1.CB1b"
+      },
+      {
+        "tiet": 16,
+        "ten_bai": "Nói và nghe: Một buổi tập luyện",
+        "ghi_chu": "Tích hợp QCN,NLS,KNS",
+        "ghi_chu_goc": "Tích hợp QCN GDKNS về phòng tránh đuối nước Tích hợp NLS 1.2.CB1a, 4.1.CB1b"
+      },
+      {
+        "tiet": 17,
+        "ten_bai": "Viết: Nghe – viết: Mặt trời nhỏ",
+        "ghi_chu": "Tích hợp ĐĐLS,AI",
+        "ghi_chu_goc": "Tích hợp đạo đức, lối sống Tích hợp AI (Khung 3439) - 3.A1."
+      },
+      {
+        "tiet": 18,
+        "ten_bai": "Đọc: Tập nấu ăn",
+        "ghi_chu": "Tích hợp AI,KNS",
+        "ghi_chu_goc": "GDKNS Tích hợp AI (Khung 3439) - 3.C5. Tích hợp AI (Khung 3439) - 3.A2."
+      },
+      {
+        "tiet": 19,
+        "ten_bai": "Viết: Ôn chữ hoa B, C",
+        "ghi_chu": "Tích hợp AI,KNS",
+        "ghi_chu_goc": "GDKNS Tích hợp AI (Khung 3439) - 3.C5. Tích hợp AI (Khung 3439) - 3.A2."
+      },
+      {
+        "tiet": 20,
+        "ten_bai": "Luyện tập: Mở rộng vốn từ về từ chỉ hoạt động",
+        "ghi_chu": "Tích hợp NLS,KNS",
+        "ghi_chu_goc": "Tích hợp KNS Tích hợp NLS 1.1.CB1a, 3.1.CB1a"
+      },
+      {
+        "tiet": 21,
+        "ten_bai": "Luyện tập: Viết đoạn văn về cách làm một món ăn",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI (Khung 3439) - 3.A1."
+      },
+      {
+        "tiet": 22,
+        "ten_bai": "Đọc: Mùa hè lấp lánh",
+        "ghi_chu": "Tích hợp QCN,AI,GDBVMT",
+        "ghi_chu_goc": "Tích hợp QCN GDBVMT Tích hợp AI (Khung 3439) - 3.C5."
+      },
+      {
+        "tiet": 23,
+        "ten_bai": "Nói và nghe: Kể chuyện Chó đốm con và mặt trời",
+        "ghi_chu": "Tích hợp QCN,AI,GDBVMT",
+        "ghi_chu_goc": "Tích hợp QCN GDBVMT Tích hợp AI (Khung 3439) - 3.C5."
+      },
+      {
+        "tiet": 24,
+        "ten_bai": "Viết: Nghe – viết: Mùa hè lấp lánh",
+        "ghi_chu": "Tích hợp NLS,GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT Tích hợp NLS 1.2.CB1a"
+      },
+      {
+        "tiet": 25,
+        "ten_bai": "Đọc: Tạm biệt mùa hè",
+        "ghi_chu": "Tích hợp AI,NLS,KNS",
+        "ghi_chu_goc": "KNS Tích hợp NLS 1.2.CB1a, 4.1.CB1b Tích hợp AI (Khung 3439) - 3.B3."
+      },
+      {
+        "tiet": 26,
+        "ten_bai": "Đọc mở rộng",
+        "ghi_chu": "Tích hợp AI,NLS,KNS",
+        "ghi_chu_goc": "KNS Tích hợp NLS 1.2.CB1a, 4.1.CB1b Tích hợp AI (Khung 3439) - 3.B3."
+      },
+      {
+        "tiet": 27,
+        "ten_bai": "Luyện tập: Mở rộng vốn từ về mùa hè. Dấu chấm, dấu hai chấm",
+        "ghi_chu": "Tích hợp KNS",
+        "ghi_chu_goc": "Tích hợp KNS"
+      },
+      {
+        "tiet": 28,
+        "ten_bai": "Luyện tập: Viết đoạn văn nêu tình cảm, cảm xúc đối với một người bạn",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI (Khung 3439) - 3.A1."
+      },
+      {
+        "tiet": 29,
+        "ten_bai": "Đọc: Đi học vui sao",
+        "ghi_chu": "Tích hợp QCN,AI,KNS",
+        "ghi_chu_goc": "Tích hợp QCN/KNS Tích hợp AI (Khung 3439) - 3.A1."
+      },
+      {
+        "tiet": 30,
+        "ten_bai": "Nói và nghe: Tới lớp, tới trường",
+        "ghi_chu": "Tích hợp QCN,AI,KNS",
+        "ghi_chu_goc": "Tích hợp QCN/KNS Tích hợp AI (Khung 3439) - 3.A1."
+      },
+      {
+        "tiet": 31,
+        "ten_bai": "Viết: Nhớ - viết: Đi học vui sao",
+        "ghi_chu": "Tích hợp ĐĐLS",
+        "ghi_chu_goc": "Tích hợp đạo đức, lối sống"
+      },
+      {
+        "tiet": 32,
+        "ten_bai": "Đọc: Con đường đến trường",
+        "ghi_chu": "Tích hợp ATGT,AI,NLS,KNS",
+        "ghi_chu_goc": "Tích hợp NLS 1.1.CB1a, 4.1.CB1b Tích hợp KNS/ATGT Tích hợp AI (Khung 3439) - 3.C5."
+      },
+      {
+        "tiet": 33,
+        "ten_bai": "Viết: Ôn chữ hoa D, Đ",
+        "ghi_chu": "Tích hợp ATGT,AI,NLS,KNS",
+        "ghi_chu_goc": "Tích hợp NLS 1.1.CB1a, 4.1.CB1b Tích hợp KNS/ATGT Tích hợp AI (Khung 3439) - 3.C5."
+      },
+      {
+        "tiet": 34,
+        "ten_bai": "Luyện tập: Từ chỉ đặc điểm. Câu nêu đặc điểm",
+        "ghi_chu": "Tích hợp KNS",
+        "ghi_chu_goc": "Tích hợp KNS"
+      },
+      {
+        "tiet": 35,
+        "ten_bai": "Luyện tập: Viết đoạn văn nêu tình cảm, cảm xúc với người mà em yêu quý",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI (Khung 3439) - 3.A1."
+      },
+      {
+        "tiet": 36,
+        "ten_bai": "Đọc: Lời giải toán đặc biệt",
+        "ghi_chu": "Tích hợp QCN",
+        "ghi_chu_goc": "Tích hợp QCN"
+      },
+      {
+        "tiet": 37,
+        "ten_bai": "Nói và nghe: Kể chuyện Đội viên tương lai",
+        "ghi_chu": "Tích hợp QCN",
+        "ghi_chu_goc": "Tích hợp QCN"
+      },
+      {
+        "tiet": 38,
+        "ten_bai": "Viết: Nghe - viết: Lời giải toán đặc biệt",
+        "ghi_chu": "Tích hợp ĐĐLS",
+        "ghi_chu_goc": "Tích hợp đạo đức, lối sống"
+      },
+      {
+        "tiet": 39,
+        "ten_bai": "Đọc: Bài tập làm văn",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI (Khung 3439) - 3.A1."
+      },
+      {
+        "tiet": 40,
+        "ten_bai": "Đọc mở rộng",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI (Khung 3439) - 3.A1."
+      },
+      {
+        "tiet": 41,
+        "ten_bai": "Luyện tập: Mở rộng vốn từ về nhà trường. Câu hỏi",
+        "ghi_chu": "Tích hợp KNS",
+        "ghi_chu_goc": "Tích hợp KNS"
+      },
+      {
+        "tiet": 42,
+        "ten_bai": "Luyện tập: Điền thông tin vào mẫu đơn xin vào Đội",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS 2.1.CB1b, 4.2.CB1a"
+      },
+      {
+        "tiet": 43,
+        "ten_bai": "Đọc: Bàn tay cô giáo",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 44,
+        "ten_bai": "Nói và nghe: Một giờ học thú vị",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 45,
+        "ten_bai": "Viết: Nghe - viết: Nghe thầy đọc thơ",
+        "ghi_chu": "Tích hợp ĐĐLS",
+        "ghi_chu_goc": "Tích hợp đạo đức, lối sống"
+      },
+      {
+        "tiet": 46,
+        "ten_bai": "Đọc: Cuộc họp của chữ viết",
+        "ghi_chu": "Tích hợp ĐĐLS",
+        "ghi_chu_goc": "Tích hợp đạo đức, lối sống"
+      },
+      {
+        "tiet": 47,
+        "ten_bai": "Viết: Ôn chữ hoa E, Ê",
+        "ghi_chu": "Tích hợp ĐĐLS",
+        "ghi_chu_goc": "Tích hợp đạo đức, lối sống"
+      },
+      {
+        "tiet": 48,
+        "ten_bai": "Luyện tập: Câu kể. Các dấu câu kết thúc",
+        "ghi_chu": "Tích hợp AI,KNS",
+        "ghi_chu_goc": "Tích hợp KNS Tích hợp AI (Khung 3439) - 3.A2."
+      },
+      {
+        "tiet": 49,
+        "ten_bai": "Luyện tập: Viết đoạn văn giới thiệu về bản thân",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS 4.2.CB1a"
+      },
+      {
+        "tiet": 50,
+        "ten_bai": "Đọc: Thư viện",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI (Khung 3439) - 3.C5."
+      },
+      {
+        "tiet": 51,
+        "ten_bai": "Nói và nghe: Kể chuyện Mặt trời mọc ở đằng... tây!",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI (Khung 3439) - 3.C5."
+      },
+      {
+        "tiet": 52,
+        "ten_bai": "Viết: Nghe - viết: Thư viện",
+        "ghi_chu": "Tích hợp ĐĐLS",
+        "ghi_chu_goc": "Tích hợp đạo đức, lối sống"
+      },
+      {
+        "tiet": 53,
+        "ten_bai": "Đọc: Ngày em vào Đội",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS",
+        "ghi_chu_goc": "Lý tưởng cách mạng, đạo đức, lối sống"
+      },
+      {
+        "tiet": 54,
+        "ten_bai": "Đọc mở rộng",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS",
+        "ghi_chu_goc": "Lý tưởng cách mạng, đạo đức, lối sống"
+      },
+      {
+        "tiet": 55,
+        "ten_bai": "Luyện tập: Mở rộng vốn từ về thư viện. Câu cảm",
+        "ghi_chu": "Tích hợp KNS",
+        "ghi_chu_goc": "Tích hợp KNS"
+      },
+      {
+        "tiet": 56,
+        "ten_bai": "Luyện tập: Viết thông báo",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS 2.2.CB1a"
+      },
+      {
+        "tiet": 57,
+        "ten_bai": "Ôn Tập Giữa Học Kì I",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 58,
+        "ten_bai": "Ôn tập giữa học kì I (tiết 1)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS 1.1.CB1a, 3.1.CB1a"
+      },
+      {
+        "tiet": 59,
+        "ten_bai": "Ôn tập giữa học kì I (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 60,
+        "ten_bai": "Ôn tập giữa học kì I (tiết 3)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI (Khung 3439) - 3.A3."
+      },
+      {
+        "tiet": 61,
+        "ten_bai": "Ôn tập giữa học kì I (tiết 4)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 62,
+        "ten_bai": "Ôn tập giữa học kì I (tiết 5)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 63,
+        "ten_bai": "Ôn tập giữa học kì I (tiết 6)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 64,
+        "ten_bai": "Đọc: Ngưỡng cửa",
+        "ghi_chu": "Tích hợp QCN,LTCM,ĐĐLS",
+        "ghi_chu_goc": "Tích hợp QCN,LTCM,ĐĐLS"
+      },
+      {
+        "tiet": 65,
+        "ten_bai": "Nói và nghe: Kể chuyện Sự tích nhà sàn",
+        "ghi_chu": "Tích hợp QCN,LTCM,ĐĐLS",
+        "ghi_chu_goc": "Tích hợp QCN,LTCM,ĐĐLS"
+      },
+      {
+        "tiet": 66,
+        "ten_bai": "Viết: Nghe – viết: Đồ đạc trong nhà",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS,NLS",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS,NLS"
+      },
+      {
+        "tiet": 67,
+        "ten_bai": "Đọc: Món quà đặc biệt",
+        "ghi_chu": "Tích hợp QCN,LTCM,ĐĐLS,AI",
+        "ghi_chu_goc": "Tích hợp QCN,LTCM,ĐĐLS,AI"
+      },
+      {
+        "tiet": 68,
+        "ten_bai": "Viết: Ôn chữ hoa G, H",
+        "ghi_chu": "Tích hợp QCN,LTCM,ĐĐLS,AI",
+        "ghi_chu_goc": "Tích hợp QCN,LTCM,ĐĐLS,AI"
+      },
+      {
+        "tiet": 69,
+        "ten_bai": "Luyện tập: Từ chỉ đặc điểm. Câu khiến.",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS,NLS,KNS",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS,NLS,KNS"
+      },
+      {
+        "tiet": 70,
+        "ten_bai": "Luyện tập: Viết đoạn văn tả một đồ vật.",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 71,
+        "ten_bai": "Đọc: Khi cả nhà bé tí",
+        "ghi_chu": "Tích hợp QCN,LTCM,ĐĐLS,AI",
+        "ghi_chu_goc": "Tích hợp QCN,LTCM,ĐĐLS,AI"
+      },
+      {
+        "tiet": 72,
+        "ten_bai": "Nói và nghe: Những người yêu thương",
+        "ghi_chu": "Tích hợp QCN,LTCM,ĐĐLS,AI",
+        "ghi_chu_goc": "Tích hợp QCN,LTCM,ĐĐLS,AI"
+      },
+      {
+        "tiet": 73,
+        "ten_bai": "Viết: Nghe – viết: Khi cả nhà bé tí",
+        "ghi_chu": "Tích hợp QCN,LTCM,ĐĐLS",
+        "ghi_chu_goc": "Tích hợp QCN,LTCM,ĐĐLS"
+      },
+      {
+        "tiet": 74,
+        "ten_bai": "Đọc: Trò chuyện cùng mẹ",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS,NLS",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS,NLS"
+      },
+      {
+        "tiet": 75,
+        "ten_bai": "Đọc mở rộng",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS,NLS",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS,NLS"
+      },
+      {
+        "tiet": 76,
+        "ten_bai": "Luyện tập: Mở rộng vốn từ về người thân. Dấu hai chấm",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS"
+      },
+      {
+        "tiet": 77,
+        "ten_bai": "Luyện tập: Viết đoạn văn tả ngôi nhà của mình",
+        "ghi_chu": "Tích hợp QCN,AI",
+        "ghi_chu_goc": "Tích hợp QCN,AI"
+      },
+      {
+        "tiet": 78,
+        "ten_bai": "Đọc: Tia nắng bé nhỏ",
+        "ghi_chu": "Tích hợp AI,KNS",
+        "ghi_chu_goc": "Tích hợp AI,KNS"
+      },
+      {
+        "tiet": 79,
+        "ten_bai": "Nói và nghe: Kể chuyện Tia nắng bé nhỏ",
+        "ghi_chu": "Tích hợp AI,KNS",
+        "ghi_chu_goc": "Tích hợp AI,KNS"
+      },
+      {
+        "tiet": 80,
+        "ten_bai": "Viết: Nghe – viết: Kho sách của ông bà.",
+        "ghi_chu": "Tích hợp QCN",
+        "ghi_chu_goc": "Tích hợp QCN"
+      },
+      {
+        "tiet": 81,
+        "ten_bai": "Đọc: Để cháu nắm tay ông",
+        "ghi_chu": "Tích hợp GDĐP,GDBVMT",
+        "ghi_chu_goc": "Giáo dục địa phương: Tình cảm yêu quý quê hương, yêu cảnh đẹp thiên nhiên trên đất nước ta, từ đó thêm yêu quý môi trường xung quanh, có ý thức BVMT. (Tháp bà Pô – na – ga, cảnh quan của tỉnh Khánh Hòa)."
+      },
+      {
+        "tiet": 82,
+        "ten_bai": "Viết: Ôn chữ hoa I, K",
+        "ghi_chu": "Tích hợp GDĐP,GDBVMT",
+        "ghi_chu_goc": "Giáo dục địa phương: Tình cảm yêu quý quê hương, yêu cảnh đẹp thiên nhiên trên đất nước ta, từ đó thêm yêu quý môi trường xung quanh, có ý thức BVMT. (Tháp bà Pô – na – ga, cảnh quan của tỉnh Khánh Hòa)."
+      },
+      {
+        "tiet": 83,
+        "ten_bai": "Luyện tập: Từ ngữ chỉ hoạt động, đặc điểm. Câu kể",
+        "ghi_chu": "Tích hợp NLS,KNS",
+        "ghi_chu_goc": "Tích hợp NLS,KNS"
+      },
+      {
+        "tiet": 84,
+        "ten_bai": "Luyện tập: Viết đoạn văn nêu tình cảm, cảm xúc đối với người thân",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 85,
+        "ten_bai": "Đọc: Tôi yêu em tôi",
+        "ghi_chu": "Tích hợp QCN",
+        "ghi_chu_goc": "Tích hợp QCN"
+      },
+      {
+        "tiet": 86,
+        "ten_bai": "Nói và nghe: Tình cảm anh chị em",
+        "ghi_chu": "Tích hợp QCN",
+        "ghi_chu_goc": "Tích hợp QCN"
+      },
+      {
+        "tiet": 87,
+        "ten_bai": "Viết: Nghe – viết: Tôi yêu em tôi",
+        "ghi_chu": "Tích hợp QCN",
+        "ghi_chu_goc": "Tích hợp QCN"
+      },
+      {
+        "tiet": 88,
+        "ten_bai": "Đọc: Bạn nhỏ trong nhà.",
+        "ghi_chu": "Tích hợp QCN,AI,KNS",
+        "ghi_chu_goc": "Tích hợp QCN,AI,KNS"
+      },
+      {
+        "tiet": 89,
+        "ten_bai": "Đọc mở rộng",
+        "ghi_chu": "Tích hợp QCN,AI,KNS",
+        "ghi_chu_goc": "Tích hợp QCN,AI,KNS"
+      },
+      {
+        "tiet": 90,
+        "ten_bai": "Luyện tập: Mở rộng vốn từ về bạn trong nhà. So sánh",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 91,
+        "ten_bai": "Luyện tập: Viết đoạn văn tả đồ vật.",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 92,
+        "ten_bai": "Đọc: Những bậc đá chạm mây.",
+        "ghi_chu": "Tích hợp AI,KNS",
+        "ghi_chu_goc": "Tích hợp AI,KNS"
+      },
+      {
+        "tiet": 93,
+        "ten_bai": "Nói và nghe: Kể chuyện những bậc đá chạm mây.",
+        "ghi_chu": "Tích hợp AI,KNS",
+        "ghi_chu_goc": "Tích hợp AI,KNS"
+      },
+      {
+        "tiet": 94,
+        "ten_bai": "Viết: Nghe – viết: Những bậc đá chạm mây",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS"
+      },
+      {
+        "tiet": 95,
+        "ten_bai": "Đọc: Đi tìm mặt trời.",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS"
+      },
+      {
+        "tiet": 96,
+        "ten_bai": "Viết: Ôn chữ hoa L",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS"
+      },
+      {
+        "tiet": 97,
+        "ten_bai": "Luyện tập: Từ trái nghĩa. Câu khiến",
+        "ghi_chu": "Tích hợp NLS,KNS",
+        "ghi_chu_goc": "Tích hợp NLS,KNS"
+      },
+      {
+        "tiet": 98,
+        "ten_bai": "Luyện tập: Viết đoạn văn nêu lí do thích hoặc không thích một nhân vật trong câu chuyện em đã đọc hoặc đã nghe.",
+        "ghi_chu": "Tích hợp QCN",
+        "ghi_chu_goc": "Tích hợp QCN"
+      },
+      {
+        "tiet": 99,
+        "ten_bai": "Đọc: Những chiếc áo ấm",
+        "ghi_chu": "Tích hợp AI,KNS",
+        "ghi_chu_goc": "Tích hợp AI,KNS"
+      },
+      {
+        "tiet": 100,
+        "ten_bai": "Nói và nghe: Thêm sức thêm tài",
+        "ghi_chu": "Tích hợp AI,KNS",
+        "ghi_chu_goc": "Tích hợp AI,KNS"
+      },
+      {
+        "tiet": 101,
+        "ten_bai": "Viết: Nghe – viết: Trong vườn",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS"
+      },
+      {
+        "tiet": 102,
+        "ten_bai": "Đọc: Con đường của bé.",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 103,
+        "ten_bai": "Đọc mở rộng",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 104,
+        "ten_bai": "Luyện tập: Mở rộng vốn từ về nghề nghiệp. Câu hỏi",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS,KNS",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS,KNS"
+      },
+      {
+        "tiet": 105,
+        "ten_bai": "Luyện tập: Viết đoạn văn nêu lí do thích hoặc không thích một nhân vật trong câu chuyện em đã đọc.",
+        "ghi_chu": "Tích hợp QCN",
+        "ghi_chu_goc": "Tích hợp QCN"
+      },
+      {
+        "tiet": 106,
+        "ten_bai": "Đọc: Ngôi nhà trong cỏ",
+        "ghi_chu": "Tích hợp AI,GDBVMT",
+        "ghi_chu_goc": "Tích hợp AI,GDBVMT"
+      },
+      {
+        "tiet": 107,
+        "ten_bai": "Nói và nghe: Kể chuyện Hàng xóm của tắc kè",
+        "ghi_chu": "Tích hợp AI,GDBVMT",
+        "ghi_chu_goc": "Tích hợp AI,GDBVMT"
+      },
+      {
+        "tiet": 108,
+        "ten_bai": "Viết: Nghe – viết: Gió",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS"
+      },
+      {
+        "tiet": 109,
+        "ten_bai": "Đọc: Những ngọn hải đăng",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 110,
+        "ten_bai": "Viết: Ôn chữ hoa M, N",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 111,
+        "ten_bai": "Luyện tập: Từ chỉ sự vật, hoạt động. Hỏi – đáp về sự vật, hoạt động",
+        "ghi_chu": "Tích hợp KNS",
+        "ghi_chu_goc": "Tích hợp KNS"
+      },
+      {
+        "tiet": 112,
+        "ten_bai": "Luyện tập: Viết thư",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 113,
+        "ten_bai": "Đọc: Người làm đồ chơi",
+        "ghi_chu": "Tích hợp KNS",
+        "ghi_chu_goc": "Tích hợp KNS"
+      },
+      {
+        "tiet": 114,
+        "ten_bai": "Nói và nghe: Kể chuyện Người làm đồ chơi",
+        "ghi_chu": "Tích hợp KNS",
+        "ghi_chu_goc": "Tích hợp KNS"
+      },
+      {
+        "tiet": 115,
+        "ten_bai": "Viết: Nghe – viết: Người làm đồ chơi",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS",
+        "ghi_chu_goc": "Tích hợp LTCM,ĐĐLS"
+      },
+      {
+        "tiet": 116,
+        "ten_bai": "Đọc: Cây bút thần",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 117,
+        "ten_bai": "Đọc mở rộng",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 118,
+        "ten_bai": "Luyện tập: Mở rộng vốn từ về thành thị và nông thôn. So sánh.",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 119,
+        "ten_bai": "Luyện tập: Viết thư và phong bì thư.",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 120,
+        "ten_bai": "Ôn Tập Và Đánh Giá Cuối Học Kì I",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 121,
+        "ten_bai": "Ôn tập và đánh giá cuối học kì I (tiết 1)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 122,
+        "ten_bai": "Ôn tập và đánh giá cuối học kì I (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 123,
+        "ten_bai": "Ôn tập và đánh giá cuối học kì I (tiết 3)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 124,
+        "ten_bai": "Ôn tập và đánh giá cuối học kì I (tiết 4)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 125,
+        "ten_bai": "Ôn tập và đánh giá cuối học kì I (tiết 5)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 126,
+        "ten_bai": "Ôn tập và đánh giá cuối học kì I (tiết 6)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 127,
+        "ten_bai": "Đọc: Bầu trời",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 128,
+        "ten_bai": "Nói và nghe: Bầu trời trong mắt em",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 129,
+        "ten_bai": "Viết: Nghe – viết: Buổi sáng",
+        "ghi_chu": "Tích hợp ĐĐLS",
+        "ghi_chu_goc": "Tích hợp ĐĐLS"
+      },
+      {
+        "tiet": 130,
+        "ten_bai": "Đọc: Mưa",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 131,
+        "ten_bai": "Viết: Ôn chữ hoa O, Ô, Ơ",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 132,
+        "ten_bai": "Luyện tập: Mở rộng vốn từ hiện tượng thiên nhiên. Câu cảm, câu khiến.",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 133,
+        "ten_bai": "Luyện tập: Viết đoạn văn kể lại diễn biến một hoạt động ngoài trời",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 134,
+        "ten_bai": "Đọc: Cóc kiện trời",
+        "ghi_chu": "Tích hợp AI,GDBVMT",
+        "ghi_chu_goc": "Tích hợp AI,GDBVMT"
+      },
+      {
+        "tiet": 135,
+        "ten_bai": "Nói và nghe: Kể chuyện Cóc kiện trời",
+        "ghi_chu": "Tích hợp AI,GDBVMT",
+        "ghi_chu_goc": "Tích hợp AI,GDBVMT"
+      },
+      {
+        "tiet": 136,
+        "ten_bai": "Viết: Nghe – viết: Trăng trên biển",
+        "ghi_chu": "Tích hợp ĐĐLS",
+        "ghi_chu_goc": "Tích hợp ĐĐLS"
+      },
+      {
+        "tiet": 137,
+        "ten_bai": "Đọc: Những cái tên đáng yêu",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 138,
+        "ten_bai": "Đọc mở rộng",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 139,
+        "ten_bai": "Luyện tập: Từ ngữ có nghĩa giống nhau. Đặt và trả lời câu hỏi: Khi nào?",
+        "ghi_chu": "Tích hợp KNS",
+        "ghi_chu_goc": "Tích hợp KNS"
+      },
+      {
+        "tiet": 140,
+        "ten_bai": "Luyện tập: Viết đoạn văn kể lại hoạt động quan sát được trong tranh",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 141,
+        "ten_bai": "Đọc: Ngày hội rừng xanh",
+        "ghi_chu": "Tích hợp AI,GDBVMT",
+        "ghi_chu_goc": "Tích hợp AI,GDBVMT"
+      },
+      {
+        "tiet": 142,
+        "ten_bai": "Nói và nghe: Rừng",
+        "ghi_chu": "Tích hợp AI,GDBVMT",
+        "ghi_chu_goc": "Tích hợp AI,GDBVMT"
+      },
+      {
+        "tiet": 143,
+        "ten_bai": "Viết: Nghe – viết: Chim chích bông",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 144,
+        "ten_bai": "Đọc: Cây gạo",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 145,
+        "ten_bai": "Viết: Ôn chữ hoa P, Q",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 146,
+        "ten_bai": "Luyện tập: So sánh. Đặt và TLCH: Ở đâu?",
+        "ghi_chu": "Tích hợp NLS,KNS",
+        "ghi_chu_goc": "Tích hợp NLS,KNS"
+      },
+      {
+        "tiet": 147,
+        "ten_bai": "Luyện tập: Viết đoạn văn nêu tình cảm, cảm xúc về cảnh vật trong tranh.",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 148,
+        "ten_bai": "Đọc: Mặt trời xanh của tôi",
+        "ghi_chu": "Tích hợp ĐĐLS,AI",
+        "ghi_chu_goc": "Tích hợp ĐĐLS,AI"
+      },
+      {
+        "tiet": 149,
+        "ten_bai": "Nói và nghe: Kể chuyện Sự tích hoa mào gà",
+        "ghi_chu": "Tích hợp ĐĐLS,AI",
+        "ghi_chu_goc": "Tích hợp ĐĐLS,AI"
+      },
+      {
+        "tiet": 150,
+        "ten_bai": "Viết: Nhớ - viết: Mặt trời xanh của tôi",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 151,
+        "ten_bai": "Đọc: Bầy voi rừng Trường Sơn",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 152,
+        "ten_bai": "Đọc mở rộng",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 153,
+        "ten_bai": "Luyện tập: Mở rộng vốn từ về núi rừng. Đặt và TLCH: Khi nào?, Ở đâu?",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 154,
+        "ten_bai": "Luyện tập: Viết đoạn văn nêu tình cảm, cảm xúc về cảnh vật em yêu thích",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 155,
+        "ten_bai": "Đọc: Lời kêu gọi toàn dân tập thể dục",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 156,
+        "ten_bai": "Nói và nghe: Học từ bạn",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 157,
+        "ten_bai": "Viết: Nghe- viết: Lời kêu gọi toàn dân tập thể dục.",
+        "ghi_chu": "Tích hợp KNS",
+        "ghi_chu_goc": "Tích hợp KNS"
+      },
+      {
+        "tiet": 158,
+        "ten_bai": "Đọc: Quả hồng của thỏ con",
+        "ghi_chu": "Tích hợp ĐĐLS,AI",
+        "ghi_chu_goc": "Tích hợp ĐĐLS,AI"
+      },
+      {
+        "tiet": 159,
+        "ten_bai": "Viết: Ôn chữ hoa R, S",
+        "ghi_chu": "Tích hợp ĐĐLS,AI",
+        "ghi_chu_goc": "Tích hợp ĐĐLS,AI"
+      },
+      {
+        "tiet": 160,
+        "ten_bai": "Luyện tập: Từ ngữ có nghĩa giống nhau. Dấu gạch ngang",
+        "ghi_chu": "Tích hợp NLS,KNS",
+        "ghi_chu_goc": "Tích hợp NLS,KNS"
+      },
+      {
+        "tiet": 161,
+        "ten_bai": "Luyện tập: Viết đoạn văn nêu lí do thích hoặc không thích một nhân vật trong chuyện đã học.",
+        "ghi_chu": "Tích hợp QCN",
+        "ghi_chu_goc": "Tích hợp QCN"
+      },
+      {
+        "tiet": 162,
+        "ten_bai": "Đọc: Chuyện bên cửa sổ",
+        "ghi_chu": "Tích hợp KNS",
+        "ghi_chu_goc": "Tích hợp KNS"
+      },
+      {
+        "tiet": 163,
+        "ten_bai": "Nói và nghe: Kể chuyện Cậu bé đánh giày.",
+        "ghi_chu": "Tích hợp KNS",
+        "ghi_chu_goc": "Tích hợp KNS"
+      },
+      {
+        "tiet": 164,
+        "ten_bai": "Viết: Nghe – viết: Chuyện bên cửa sổ.",
+        "ghi_chu": "Tích hợp ĐĐLS",
+        "ghi_chu_goc": "Tích hợp ĐĐLS"
+      },
+      {
+        "tiet": 165,
+        "ten_bai": "Đọc: Tay trái và tay phải",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 166,
+        "ten_bai": "Đọc mở rộng",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 167,
+        "ten_bai": "Luyện tập: Dấu ngoặc kép. Đặt và trả lời câu hỏi: Bằng gì?",
+        "ghi_chu": "Tích hợp KNS",
+        "ghi_chu_goc": "Tích hợp KNS"
+      },
+      {
+        "tiet": 168,
+        "ten_bai": "Luyện tập: Viết đoạn văn nêu lí do thích hoặc không thích một nhân vật trong chuyện đã đọc, đã nghe.",
+        "ghi_chu": "Tích hợp QCN",
+        "ghi_chu_goc": "Tích hợp QCN"
+      },
+      {
+        "tiet": 169,
+        "ten_bai": "Đọc: Mèo đi câu cá",
+        "ghi_chu": "Tích hợp AI,KNS",
+        "ghi_chu_goc": "Tích hợp AI,KNS"
+      },
+      {
+        "tiet": 170,
+        "ten_bai": "Nói và nghe: Cùng vui làm việc",
+        "ghi_chu": "Tích hợp AI,KNS",
+        "ghi_chu_goc": "Tích hợp AI,KNS"
+      },
+      {
+        "tiet": 171,
+        "ten_bai": "Viết: Nghe – viết: Bài học của gấu",
+        "ghi_chu": "Tích hợp ĐĐLS",
+        "ghi_chu_goc": "Tích hợp ĐĐLS"
+      },
+      {
+        "tiet": 172,
+        "ten_bai": "Đọc: Học nghề",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 173,
+        "ten_bai": "Viết: Ôn chữ hoa T, U, Ư",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 174,
+        "ten_bai": "Luyện tập: Dấu gạch ngang. Dấu ngoặc kép",
+        "ghi_chu": "Tích hợp NLS,KNS",
+        "ghi_chu_goc": "Tích hợp NLS,KNS"
+      },
+      {
+        "tiet": 175,
+        "ten_bai": "Luyện tập: Viết đoạn văn về ước mơ của em",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 176,
+        "ten_bai": "Đọc: Ngày như thế nào là đẹp?",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 177,
+        "ten_bai": "Nói và nghe: Kể chuyện Ngày như thế nào là đẹp?",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 178,
+        "ten_bai": "Viết: Nghe – viết: Ngày như thế nào là đẹp?",
+        "ghi_chu": "Tích hợp ĐĐLS",
+        "ghi_chu_goc": "Tích hợp ĐĐLS"
+      },
+      {
+        "tiet": 179,
+        "ten_bai": "Đọc: A lô, tớ đây.",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 180,
+        "ten_bai": "Đọc mở rộng",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 181,
+        "ten_bai": "Luyện tập: Mở rộng vốn từ về giao tiếp. Câu kể, câu hỏi",
+        "ghi_chu": "Tích hợp KNS",
+        "ghi_chu_goc": "Tích hợp KNS"
+      },
+      {
+        "tiet": 182,
+        "ten_bai": "Luyện tập: Viết thư điện tử",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 183,
+        "ten_bai": "Ôn Tập Giữa Học Kì II",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 184,
+        "ten_bai": "Ôn tập giữa học kì II (tiết 1)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 185,
+        "ten_bai": "Ôn tập giữa học kì II (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 186,
+        "ten_bai": "Ôn tập giữa học kì II (tiết 3)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 187,
+        "ten_bai": "Ôn tập giữa học kì II (tiết 4)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 188,
+        "ten_bai": "Ôn tập giữa học kì II (tiết 5)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 189,
+        "ten_bai": "Ôn tập giữa học kì II (tiết 6)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 190,
+        "ten_bai": "Đọc: Đất nước là gì?",
+        "ghi_chu": "Tích hợp QPAN,AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS,QPAN"
+      },
+      {
+        "tiet": 191,
+        "ten_bai": "Nói và nghe: Cảnh đẹp đất nước.",
+        "ghi_chu": "Tích hợp QPAN,AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS,QPAN"
+      },
+      {
+        "tiet": 192,
+        "ten_bai": "Viết: Nghe – viết: Bản em",
+        "ghi_chu": "Tích hợp ĐĐLS",
+        "ghi_chu_goc": "Tích hợp ĐĐLS"
+      },
+      {
+        "tiet": 193,
+        "ten_bai": "Đọc: Núi quê tôi",
+        "ghi_chu": "Tích hợp QPAN,GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT,QPAN"
+      },
+      {
+        "tiet": 194,
+        "ten_bai": "Viết: Ôn viết chữ hoa V, X",
+        "ghi_chu": "Tích hợp QPAN,GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT,QPAN"
+      },
+      {
+        "tiet": 195,
+        "ten_bai": "Luyện tập: Từ ngữ có nghĩa giống nhau. So sánh.",
+        "ghi_chu": "Tích hợp KNS",
+        "ghi_chu_goc": "Tích hợp KNS"
+      },
+      {
+        "tiet": 196,
+        "ten_bai": "Luyện tập: Viết đoạn văn nêu tình cảm, cảm xúc về một cảnh đẹp của đất nước.",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 197,
+        "ten_bai": "Đọc: Sông Hương",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 198,
+        "ten_bai": "Nói và nghe: Kể chuyện Sơn Tinh, Thủy Tinh.",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 199,
+        "ten_bai": "Viết: Nghe – viết: Chợ Hòn Gai.",
+        "ghi_chu": "Tích hợp ĐĐLS",
+        "ghi_chu_goc": "Tích hợp ĐĐLS"
+      },
+      {
+        "tiet": 200,
+        "ten_bai": "Đọc: Tiếng nước mình.",
+        "ghi_chu": "Tích hợp QPAN,NLS",
+        "ghi_chu_goc": "Tích hợp NLS,QPAN"
+      },
+      {
+        "tiet": 201,
+        "ten_bai": "Đọc mở rộng",
+        "ghi_chu": "Tích hợp QPAN,NLS",
+        "ghi_chu_goc": "Tích hợp NLS,QPAN"
+      },
+      {
+        "tiet": 202,
+        "ten_bai": "Luyện tập: Mở rộng vốn từ về đất nước. Câu cảm, câu khiến",
+        "ghi_chu": "Tích hợp ĐĐLS",
+        "ghi_chu_goc": "Tích hợp ĐĐLS"
+      },
+      {
+        "tiet": 203,
+        "ten_bai": "Luyện tập: Viết đoạn văn nêu tình cảm, cảm xúc về một cảnh đẹp của đất nước.",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 204,
+        "ten_bai": "Đọc: Nhà rông",
+        "ghi_chu": "Tích hợp ĐĐLS,QPAN,AI",
+        "ghi_chu_goc": "Tích hợp ĐĐLS,AI,QPAN"
+      },
+      {
+        "tiet": 205,
+        "ten_bai": "Nói và nghe: Quê hương em.",
+        "ghi_chu": "Tích hợp ĐĐLS,QPAN,AI",
+        "ghi_chu_goc": "Tích hợp ĐĐLS,AI,QPAN"
+      },
+      {
+        "tiet": 206,
+        "ten_bai": "Viết: Nghe – viết: Nhà rông",
+        "ghi_chu": "Tích hợp QCN",
+        "ghi_chu_goc": "Tích hợp QCN"
+      },
+      {
+        "tiet": 207,
+        "ten_bai": "Đọc: Sự tích ông Đùng, bà Đùng.",
+        "ghi_chu": "Tích hợp ĐĐLS",
+        "ghi_chu_goc": "Tích hợp ĐĐLS"
+      },
+      {
+        "tiet": 208,
+        "ten_bai": "Viết: Ôn chữ hoa Y",
+        "ghi_chu": "Tích hợp ĐĐLS",
+        "ghi_chu_goc": "Tích hợp ĐĐLS"
+      },
+      {
+        "tiet": 209,
+        "ten_bai": "Luyện tập: Dấu ngoặc kép, dấu gạch ngang",
+        "ghi_chu": "Tích hợp ĐĐLS,NLS",
+        "ghi_chu_goc": "Tích hợp ĐĐLS,NLS"
+      },
+      {
+        "tiet": 210,
+        "ten_bai": "Luyện tập: Viết đoạn nêu lí do yêu thích một nhân vật trong câu chuyện đã đọc, đã nghe.",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 211,
+        "ten_bai": "Đọc: Hai Bà Trưng.",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 212,
+        "ten_bai": "Nói và nghe: Kể chuyện Hai Bà Trưng.",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 213,
+        "ten_bai": "Viết: Nghe – viết: Hai Bà Trưng",
+        "ghi_chu": "Tích hợp ĐĐLS",
+        "ghi_chu_goc": "Tích hợp ĐĐLS"
+      },
+      {
+        "tiet": 214,
+        "ten_bai": "Đọc: Cùng Bác qua suối.",
+        "ghi_chu": "Tích hợp QPAN,NLS",
+        "ghi_chu_goc": "Tích hợp NLS,QPAN"
+      },
+      {
+        "tiet": 215,
+        "ten_bai": "Đọc mở rộng",
+        "ghi_chu": "Tích hợp QPAN,NLS",
+        "ghi_chu_goc": "Tích hợp NLS,QPAN"
+      },
+      {
+        "tiet": 216,
+        "ten_bai": "Luyện tập: Mở rộng vốn từ về lễ hội. Dấu ngoặc kép, dấu gạch ngang.",
+        "ghi_chu": "Tích hợp ĐĐLS",
+        "ghi_chu_goc": "Tích hợp ĐĐLS"
+      },
+      {
+        "tiet": 217,
+        "ten_bai": "Luyện tập: Viết đoạn văn về nhân vật yêu thích trong câu chuyện em đã đọc, đã nghe.",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 218,
+        "ten_bai": "Đọc: Ngọn lửa Ô – lim – pích",
+        "ghi_chu": "Tích hợp ĐĐLS,QPAN",
+        "ghi_chu_goc": "Tích hợp ĐĐLS,QPAN"
+      },
+      {
+        "tiet": 219,
+        "ten_bai": "Nói và nghe: Kể chuyện: Đất quý, đất yêu.",
+        "ghi_chu": "Tích hợp ĐĐLS,QPAN",
+        "ghi_chu_goc": "Tích hợp ĐĐLS,QPAN"
+      },
+      {
+        "tiet": 220,
+        "ten_bai": "Viết: Nghe – viết: Ngọn lửa Ô – lim - pích",
+        "ghi_chu": "Tích hợp QPAN",
+        "ghi_chu_goc": "Tích hợp QPAN"
+      },
+      {
+        "tiet": 221,
+        "ten_bai": "Đọc: Rô – bốt ở quanh ta.",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 222,
+        "ten_bai": "Viết: Ôn chữ hoa A, Ă, Â, Q ( kiểu 2)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 223,
+        "ten_bai": "Luyện tập: Dấu hai chấm, dấu phẩy. Đặt và trả lời câu hỏi: Để làm gì?",
+        "ghi_chu": "Tích hợp KNS",
+        "ghi_chu_goc": "Tích hợp KNS"
+      },
+      {
+        "tiet": 224,
+        "ten_bai": "Luyện tập: Viết bản tin.",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 225,
+        "ten_bai": "Đọc: Thư của ông Trái Đất gửi các bạn nhỏ.",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 226,
+        "ten_bai": "Nói và nghe: Môi trường của chúng ta.",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 227,
+        "ten_bai": "Viết: Nghe – viết: Em nghĩ về Trái Đất.",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 228,
+        "ten_bai": "Đọc: Những điều nhỏ tớ làm cho Trái Đất.",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 229,
+        "ten_bai": "Đọc mở rộng.",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 230,
+        "ten_bai": "Luyện tập: Ôn tập các dấu câu, các kiểu câu đã học.",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 231,
+        "ten_bai": "Luyện tập: Viết đoạn văn kể lại một việc làm góp phần bảo vệ môi trường.",
+        "ghi_chu": "Tích hợp NLS,GDBVMT",
+        "ghi_chu_goc": "Tích hợp NLS,GDBVMT"
+      },
+      {
+        "tiet": 232,
+        "ten_bai": "Đọc: Bác sĩ Y – éc – xanh.",
+        "ghi_chu": "Tích hợp QCN",
+        "ghi_chu_goc": "Tích hợp QCN"
+      },
+      {
+        "tiet": 233,
+        "ten_bai": "Nói và nghe: Người nổi tiếng.",
+        "ghi_chu": "Tích hợp QCN",
+        "ghi_chu_goc": "Tích hợp QCN"
+      },
+      {
+        "tiet": 234,
+        "ten_bai": "Viết: Nghe – viết: Bác sĩ Y – éc – xanh.",
+        "ghi_chu": "Tích hợp ĐĐLS",
+        "ghi_chu_goc": "Tích hợp ĐĐLS"
+      },
+      {
+        "tiet": 235,
+        "ten_bai": "Đọc: Một mái nhà chung",
+        "ghi_chu": "Tích hợp QCN,AI,GDBVMT",
+        "ghi_chu_goc": "Tích hợp QCN,AI,GDBVMT"
+      },
+      {
+        "tiet": 236,
+        "ten_bai": "Viết: Ôn chữ hoa M, N, V ( kiểu 2)",
+        "ghi_chu": "Tích hợp QCN,AI,GDBVMT",
+        "ghi_chu_goc": "Tích hợp QCN,AI,GDBVMT"
+      },
+      {
+        "tiet": 237,
+        "ten_bai": "Luyện tập: Mở rộng vốn từ Trái Đất. Ôn tập các kiểu câu đã học.",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 238,
+        "ten_bai": "Luyện tập: Viết đoạn văn tả bức tranh về Trái Đất.",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 239,
+        "ten_bai": "Ôn Tập Và Đánh Giá Cuối Học Kì II",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 240,
+        "ten_bai": "Ôn tập và đánh giá cuối học kì II (tiết 1)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 241,
+        "ten_bai": "Ôn tập và đánh giá cuối học kì II (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 242,
+        "ten_bai": "Ôn tập và đánh giá cuối học kì II (tiết 3)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 243,
+        "ten_bai": "Ôn tập và đánh giá cuối học kì II (tiết 4)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 244,
+        "ten_bai": "Ôn tập và đánh giá cuối học kì II (tiết 5)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 245,
+        "ten_bai": "Ôn tập và đánh giá cuối học kì II (tiết 6)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      }
+    ],
+    "Toán": [
+      {
+        "tiet": 1,
+        "ten_bai": "Bài 1: Ôn tập các số đến 1 000 (tiết 1)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 2,
+        "ten_bai": "Bài 1: Ôn tập các số đến 1 000 (tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 3,
+        "ten_bai": "Bài 2: Ôn tập phép cộng, phép trừ trong phạm vi 1000 (tiết 1)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 4,
+        "ten_bai": "Bài 2: Ôn tập phép cộng, phép trừ trong phạm vi 1000 (tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 5,
+        "ten_bai": "Bài 3. Tìm thành phần trong phép cộng, phép trừ (tiết 1)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 6,
+        "ten_bai": "Bài 3. Tìm thành phần trong phép cộng, phép trừ (tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS 5.2.CB1a"
+      },
+      {
+        "tiet": 7,
+        "ten_bai": "Bài 4. Ôn tập bảng nhân 2,5; bảng chia 2,5 (tiết 1)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 8,
+        "ten_bai": "Bài 4. Ôn tập bảng nhân 2,5; bảng chia 2,5 (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 9,
+        "ten_bai": "Bài 5. Bảng nhân 3, bảng chia 3 (tiết 1)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI (Khung 3439) - 3.A1."
+      },
+      {
+        "tiet": 10,
+        "ten_bai": "Bài 5. Bảng nhân 3, bảng chia 3 (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 11,
+        "ten_bai": "Bài 6. Bảng nhân 4, bảng chia 4 (tiết 1)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 12,
+        "ten_bai": "Bài 6. Bảng nhân 4, bảng chia 4 (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 13,
+        "ten_bai": "Bài 7. Ôn tập hình học và đo lường (tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp NLS 5.1.CB1a Tích hợp AI (Khung 3439) - 3.A3."
+      },
+      {
+        "tiet": 14,
+        "ten_bai": "Bài 7. Ôn tập hình học và đo lường (tiết 2)",
+        "ghi_chu": "Tích hợp NLS,GDBVMT",
+        "ghi_chu_goc": "Tích hợp NLS 5.2.CB1a Tích hợp GDBVMT hoặc tiết kiệm nước"
+      },
+      {
+        "tiet": 15,
+        "ten_bai": "Bài 8. Luyện tập chung (tiết 1)",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 16,
+        "ten_bai": "Bài 8. Luyện tập chung (tiết 2)",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS",
+        "ghi_chu_goc": "Tích hợp lý tưởng cách mạng, đạo đức, lối sống"
+      },
+      {
+        "tiet": 17,
+        "ten_bai": "Bài 8. Luyện tập chung (tiết 3)",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS",
+        "ghi_chu_goc": "Tích hợp lý tưởng cách mạng, đạo đức, lối sống"
+      },
+      {
+        "tiet": 18,
+        "ten_bai": "Bài 9. Bảng nhân 6, bảng chia 6 (tiết 1)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI (Khung 3439) - 3.A1."
+      },
+      {
+        "tiet": 19,
+        "ten_bai": "Bài 9. Bảng nhân 6, bảng chia 6 (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 20,
+        "ten_bai": "Bài 10. Bảng nhân 7, bảng chia 7 (tiết 1)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 21,
+        "ten_bai": "Bài 10. Bảng nhân 7, bảng chia 7 (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 22,
+        "ten_bai": "Bài 11. Bảng nhân 8, bảng chia 8 (tiết 1)",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 23,
+        "ten_bai": "Bài 11. Bảng nhân 8, bảng chia 8 (tiết 2)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI (Khung 3439) - 3.C5."
+      },
+      {
+        "tiet": 24,
+        "ten_bai": "Bài 12. Bảng nhân 9, bảng chia 9 (tiết 1)",
+        "ghi_chu": "Tích hợp KNS",
+        "ghi_chu_goc": "Tích hợp KNS"
+      },
+      {
+        "tiet": 25,
+        "ten_bai": "Bài 12. Bảng nhân 9, bảng chia 9 (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 26,
+        "ten_bai": "Bài 12. Bảng nhân 9, bảng chia 9 (tiết 3)",
+        "ghi_chu": "Tích hợp STEM",
+        "ghi_chu_goc": "Bài học STEM"
+      },
+      {
+        "tiet": 27,
+        "ten_bai": "Bài 13. Tìm thành phần trong phép nhân, phép chia (tiết 1)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI (Khung 3439) - 3.C5."
+      },
+      {
+        "tiet": 28,
+        "ten_bai": "Bài 13. Tìm thành phần trong phép nhân, phép chia (tiết 2)",
+        "ghi_chu": "Tích hợp ATGT",
+        "ghi_chu_goc": "Tích hợp ATGT"
+      },
+      {
+        "tiet": 29,
+        "ten_bai": "Bài 14. Một phần mấy (tiết 1)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 30,
+        "ten_bai": "Bài 14. Một phần mấy (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 31,
+        "ten_bai": "Bài 15. Luyện tập chung (tiết 1)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 32,
+        "ten_bai": "Bài 15. Luyện tập chung(tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 33,
+        "ten_bai": "Bài 16. Điểm ở giữa, trung điểm của đoạn thẳng (tiết 1)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI (Khung 3439) - 3.A3."
+      },
+      {
+        "tiet": 34,
+        "ten_bai": "Bài 16. Điểm ở giữa, trung điểm của đoạn thẳng (tiết 2)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI (Khung 3439) - 3.A3."
+      },
+      {
+        "tiet": 35,
+        "ten_bai": "Bài 17. Hình tròn. Tâm, bán kính, đường kính của hình tròn",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS 5.1.CB1a"
+      },
+      {
+        "tiet": 36,
+        "ten_bai": "Bài 18. Góc, góc vuông, góc không vuông",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS 5.1.CB1a"
+      },
+      {
+        "tiet": 37,
+        "ten_bai": "Bài 19. Hình tam giác, hình tứ giác. Hình vuông, hình chữ nhật (tiết 1)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI (Khung 3439) - 3.A3."
+      },
+      {
+        "tiet": 38,
+        "ten_bai": "Bài 19. Hình tam giác, hình tứ giác. Hình vuông, hình chữ nhật (tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS 5.1.CB1a"
+      },
+      {
+        "tiet": 39,
+        "ten_bai": "Bài 19. Hình tam giác, hình tứ giác. Hình vuông, hình chữ nhật (tiết 3)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS 5.1.CB1a"
+      },
+      {
+        "tiet": 40,
+        "ten_bai": "Bài 20. Thực hành vẽ góc vuông, vẽ đường tròn, hình vuông, hình chữ nhật và vẽ trang trí (tiết 1)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS 5.1.CB1a"
+      },
+      {
+        "tiet": 41,
+        "ten_bai": "Bài 20. Thực hành vẽ góc vuông, vẽ đường tròn, hình vuông, hình chữ nhật và vẽ trang trí (tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS 5.1.CB1a"
+      },
+      {
+        "tiet": 42,
+        "ten_bai": "Bài 21. Khối lập phương, khối hộp chữ nhật",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS 5.1.CB1a"
+      },
+      {
+        "tiet": 43,
+        "ten_bai": "Bài 22. Luyện tập chung (tiết 1)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI (Khung 3439) - 3.A1."
+      },
+      {
+        "tiet": 44,
+        "ten_bai": "Bài 22. Luyện tập chung (tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS 5.1.CB1a"
+      },
+      {
+        "tiet": 45,
+        "ten_bai": "Bài 23. Nhân số có 2 chữ số với số có một chữ số (tiết 1)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 46,
+        "ten_bai": "Bài 23. Nhân số có 2 chữ số với số có một chữ số (tiết 2)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 47,
+        "ten_bai": "Bài 24. Gấp một số lên một số lần (tiết 1)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 48,
+        "ten_bai": "Bài 24. Gấp một số lên một số lần (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 49,
+        "ten_bai": "Bài 25. Phép chia hết, phép chia có dư (tiết 1)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 50,
+        "ten_bai": "Bài 25. Phép chia hết, phép chia có dư (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 51,
+        "ten_bai": "Bài 26. Chia số có hai chữ số cho số có một chữ số (tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 52,
+        "ten_bai": "Bài 26. Chia số có hai chữ số cho số có một chữ số (tiết 2)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 53,
+        "ten_bai": "Bài 26. Chia số có hai chữ số cho số có một chữ số (tiết 3)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 54,
+        "ten_bai": "Bài 27. Giảm một số đi một số lần (tiết 1)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 55,
+        "ten_bai": "Bài 27. Giảm một số đi một số lần (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 56,
+        "ten_bai": "Bài 28. Bài toán giải bằng hai phép tính (tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 57,
+        "ten_bai": "Bài 28. Bài toán giải bằng hai phép tính (tiết 2)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 58,
+        "ten_bai": "Bài 29. Luyện tập chung (tiết 1)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 59,
+        "ten_bai": "Bài 29. Luyện tập chung (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 60,
+        "ten_bai": "Bài 30. Mi-li-mét (tiết 1)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 61,
+        "ten_bai": "Bài 30. Mi-li-mét (tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 62,
+        "ten_bai": "Bài 31. Gam",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 63,
+        "ten_bai": "Bài 32. Mi-li-lít",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 64,
+        "ten_bai": "Bài 33. Nhiệt độ. Đơn vị đo nhiệt độ",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 65,
+        "ten_bai": "Bài 34. Thực hành và trải nghiệm với các đơn vị mi-li-mét, gam, mi-li-lít, độ C (tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 66,
+        "ten_bai": "Bài 34. Thực hành và trải nghiệm với các đơn vị mi-li-mét, gam, mi-li-lít, độ C (tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 67,
+        "ten_bai": "Bài 35. Luyện tập chung (tiết 1)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 68,
+        "ten_bai": "Bài 35. Luyện tập chung (tiết 2)",
+        "ghi_chu": "Tích hợp KNS",
+        "ghi_chu_goc": "Tích hợp KNS"
+      },
+      {
+        "tiet": 69,
+        "ten_bai": "Bài 36. Nhân số có ba chữ số với số có một chữ số.(tiết 1)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 70,
+        "ten_bai": "Bài 36. Nhân số có ba chữ số với số có một chữ số.(tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 71,
+        "ten_bai": "Bài 37. Chia số có ba chữ số cho số có một chữ số. (tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 72,
+        "ten_bai": "Bài 37. Chia số có ba chữ số cho số có một chữ số (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 73,
+        "ten_bai": "Bài 37. Chia số có ba chữ số cho số có một chữ số (tiết 3)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 74,
+        "ten_bai": "Bài 38. Biểu thức số. Tính giá trị của biểu thức số (tiết 1)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 75,
+        "ten_bai": "Bài 38. Biểu thức số. Tính giá trị của biểu thức số (tiết 2)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 76,
+        "ten_bai": "Bài 38. Biểu thức số. Tính giá trị của biểu thức số (tiết 3)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 77,
+        "ten_bai": "Bài 38. Biểu thức số. Tính giá trị của biểu thức số (tiết 4)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 78,
+        "ten_bai": "Bài 39. So sánh số lớn gấp mấy lần số bé (tiết 1)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 79,
+        "ten_bai": "Bài 39. So sánh số lớn gấp mấy lần số bé (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 80,
+        "ten_bai": "Bài 40. Luyện tập chung (tiết 1)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 81,
+        "ten_bai": "Bài 40. Luyện tập chung (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 82,
+        "ten_bai": "Bài 41. Ôn tập phép nhân, phép chia trong phạm vi 100, 1 000 (tiết 1)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 83,
+        "ten_bai": "Bài 41. Ôn tập phép nhân, phép chia trong phạm vi 100, 1 000 (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 84,
+        "ten_bai": "Bài 41. Ôn tập phép nhân, phép chia trong phạm vi 100, 1 000 (tiết 3)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 85,
+        "ten_bai": "Bài 42. Ôn tập biểu thức số (tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 86,
+        "ten_bai": "Bài 42. Ôn tập biểu thức số (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 87,
+        "ten_bai": "Bài 43. Ôn tập hình học và đo lường (tiết 1)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 88,
+        "ten_bai": "Bài 43. Ôn tập hình học và đo lường (tiết 2)",
+        "ghi_chu": "Tích hợp AI,NLS,STEM",
+        "ghi_chu_goc": "Tích hợp AI,NLS,STEM"
+      },
+      {
+        "tiet": 89,
+        "ten_bai": "Bài 44. Ôn tập chung (tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 90,
+        "ten_bai": "Ôn tập và kiểm tra cuối HKI",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 91,
+        "ten_bai": "Bài 45. Các số có bốn chữ số. Số 10 000 (tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 92,
+        "ten_bai": "Bài 45. Các số có bốn chữ số. Số 10 000 (tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 93,
+        "ten_bai": "Bài 45. Các số có bốn chữ số. Số 10 000 (tiết 3)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 94,
+        "ten_bai": "Bài 46. So sánh các số trong phạm vi 10 000 (tiết 1)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 95,
+        "ten_bai": "Bài 46. So sánh các số trong phạm vi 10 000 (tiết 2)",
+        "ghi_chu": "Tích hợp GDĐP,NLS",
+        "ghi_chu_goc": "Tích hợp NLS,giáo dục địa phương hoặc yêu"
+      },
+      {
+        "tiet": 96,
+        "ten_bai": "Bài 47. Làm quen với chữ số La Mã (tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS,STEM",
+        "ghi_chu_goc": "Tích hợp AI,NLS,STEM"
+      },
+      {
+        "tiet": 97,
+        "ten_bai": "Bài 47. Làm quen với chữ số La Mã (tiết 2)",
+        "ghi_chu": "Tích hợp AI,NLS,STEM",
+        "ghi_chu_goc": "Tích hợp AI,NLS,STEM"
+      },
+      {
+        "tiet": 98,
+        "ten_bai": "Bài 48. Làm tròn số đến hàng chục, hàng trăm",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 99,
+        "ten_bai": "Bài 49. Luyện tập chung (tiết 1)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 100,
+        "ten_bai": "Bài 49. Luyện tập chung (tiết 2)",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 101,
+        "ten_bai": "Bài 49. Luyện tập chung (tiết 3)",
+        "ghi_chu": "Tích hợp ĐĐLS",
+        "ghi_chu_goc": "Tích hợp ĐĐLS"
+      },
+      {
+        "tiet": 102,
+        "ten_bai": "Bài 50. Chu vi hình tam giác, hình tứ giác, hình chữ nhật, hình vuông (tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 103,
+        "ten_bai": "Bài 50. Chu vi hình tam giác, hình tứ giác, hình chữ nhật, hình vuông (tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 104,
+        "ten_bai": "Bài 50. Chu vi hình tam giác, hình tứ giác, hình chữ nhật, hình vuông (tiết 3)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 105,
+        "ten_bai": "Bài 51. Diện tích của một hình. Xăng-ti-mét vuông (tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 106,
+        "ten_bai": "Bài 51. Diện tích của một hình. Xăng-ti-mét vuông (tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 107,
+        "ten_bai": "Bài 52. Diện tích hình chữ nhật, diện tích hình vuông (tiết 1)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 108,
+        "ten_bai": "Bài 52. Diện tích hình chữ nhật, diện tích hình vuông (tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 109,
+        "ten_bai": "Bài 52. Diện tích hình chữ nhật, diện tích hình vuông (tiết 3)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 110,
+        "ten_bai": "Bài 53. Luyện tập chung (tiết 1)",
+        "ghi_chu": "Tích hợp STEM",
+        "ghi_chu_goc": "Tích hợp STEM"
+      },
+      {
+        "tiet": 111,
+        "ten_bai": "Bài 53. Luyện tập chung (tiết 2)",
+        "ghi_chu": "Tích hợp STEM,GDBVMT",
+        "ghi_chu_goc": "Tích hợp STEM,GDBVMT"
+      },
+      {
+        "tiet": 112,
+        "ten_bai": "Bài 53. Luyện tập chung (tiết 3)",
+        "ghi_chu": "Tích hợp STEM",
+        "ghi_chu_goc": "Tích hợp STEM"
+      },
+      {
+        "tiet": 113,
+        "ten_bai": "Bài 54. Phép cộng trong phạm vi 10 000 (tiết 1)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 114,
+        "ten_bai": "Bài 54. Phép cộng trong phạm vi 10 000 (tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 115,
+        "ten_bai": "Bài 55. Phép trừ trong phạm vi 10 000 (tiết 1)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 116,
+        "ten_bai": "Bài 55. Phép trừ trong phạm vi 10 000 (tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 117,
+        "ten_bai": "Bài 56. Nhân số có bốn chữ số với số có một chữ số (tiết 1)",
+        "ghi_chu": "Tích hợp ATGT",
+        "ghi_chu_goc": "Tích hợp ATGT"
+      },
+      {
+        "tiet": 118,
+        "ten_bai": "Bài 56. Nhân số có bốn chữ số với số có một chữ số (tiết 2)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 119,
+        "ten_bai": "Bài 56. Nhân số có bốn chữ số với số có một chữ số (tiết 3)",
+        "ghi_chu": "Tích hợp QPAN",
+        "ghi_chu_goc": "Tích hợp QPAN"
+      },
+      {
+        "tiet": 120,
+        "ten_bai": "Bài 57. Chia số có bốn chữ số cho số có một chữ số (tiết 1)",
+        "ghi_chu": "Tích hợp QPAN",
+        "ghi_chu_goc": "Tích hợp QPAN"
+      },
+      {
+        "tiet": 121,
+        "ten_bai": "Bài 57. Chia số có bốn chữ số cho số có một chữ số (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 122,
+        "ten_bai": "Bài 57. Chia số có bốn chữ số cho số có một chữ số (tiết 3)",
+        "ghi_chu": "Tích hợp QPAN",
+        "ghi_chu_goc": "Tích hợp QPAN"
+      },
+      {
+        "tiet": 123,
+        "ten_bai": "Bài 58. Luyện tập chung (tiết 1)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 124,
+        "ten_bai": "Bài 58. Luyện tập chung (tiết 2)",
+        "ghi_chu": "Tích hợp QPAN",
+        "ghi_chu_goc": "Tích hợp QPAN"
+      },
+      {
+        "tiet": 125,
+        "ten_bai": "Bài 58. Luyện tập chung (tiết 3)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 126,
+        "ten_bai": "Bài 59. Các số có năm chữ số. Số 100 000 (tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 127,
+        "ten_bai": "Bài 59. Các số có năm chữ số. Số 100 000 (tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 128,
+        "ten_bai": "Bài 59. Các số có năm chữ số. Số 100 000 (tiết 3)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 129,
+        "ten_bai": "Bài 59. Các số có năm chữ số. Số 100 000 (tiết 4)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 130,
+        "ten_bai": "Bài 60. So sánh các số trong phạm vi 100 000 (tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 131,
+        "ten_bai": "Bài 60. So sánh các số trong phạm vi 100 000 (tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 132,
+        "ten_bai": "Bài 61. Làm tròn các số đến hàng nghìn, hàng chục nghìn",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 133,
+        "ten_bai": "Bài 62. Luyện tập chung (tiết 1)",
+        "ghi_chu": "Tích hợp GDĐP",
+        "ghi_chu_goc": "Tích hợp giáo dục địa phương"
+      },
+      {
+        "tiet": 134,
+        "ten_bai": "Bài 62. Luyện tập chung (tiết 2)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 135,
+        "ten_bai": "Bài 62. Luyện tập chung (tiết 3)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 136,
+        "ten_bai": "Bài 63. Phép cộng trong phạm vi 100 000 (tiết 1)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 137,
+        "ten_bai": "Bài 63. Phép cộng trong phạm vi 100 000 (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 138,
+        "ten_bai": "Bài 64. Phép trừ trong phạm vi 100 000 (tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 139,
+        "ten_bai": "Bài 64. Phép trừ trong phạm vi 100 000 (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 140,
+        "ten_bai": "Bài 65. Luyện tập chung",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 141,
+        "ten_bai": "Bài 66. Xem đồng hồ. Tháng – năm (tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 142,
+        "ten_bai": "Bài 66. Xem đồng hồ. Tháng – năm (tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 143,
+        "ten_bai": "Bài 67. Thực hành xem đồng hồ, xem lịch (tiết 1)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 144,
+        "ten_bai": "Bài 67. Thực hành xem đồng hồ, xem lịch (tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 145,
+        "ten_bai": "Bài 68. Tiền Việt Nam (tiết 1)",
+        "ghi_chu": "Tích hợp ĐĐLS,AI",
+        "ghi_chu_goc": "Tích hợp ĐĐLS,AI"
+      },
+      {
+        "tiet": 146,
+        "ten_bai": "Bài 68. Tiền Việt Nam (tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 147,
+        "ten_bai": "Bài 69. Luyện tập chung (tiết 1)",
+        "ghi_chu": "Tích hợp KNS",
+        "ghi_chu_goc": "Tích hợp KNS"
+      },
+      {
+        "tiet": 148,
+        "ten_bai": "Bài 69. Luyện tập chung (tiết 2)",
+        "ghi_chu": "Tích hợp ATGT,NLS",
+        "ghi_chu_goc": "Tích hợp NLS,ATGT"
+      },
+      {
+        "tiet": 149,
+        "ten_bai": "Bài 69. Luyện tập chung (tiết 3)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 150,
+        "ten_bai": "Bài 70. Nhân số có năm chữ số với số có một chữ số (tiết 1)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 151,
+        "ten_bai": "Bài 70. Nhân số có năm chữ số với số có một chữ số (tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 152,
+        "ten_bai": "Bài 70. Nhân số có năm chữ số với số có một chữ số (tiết 3)",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 153,
+        "ten_bai": "Bài 71. Chia số có năm chữ số cho số có một chữ số (tiết 1)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 154,
+        "ten_bai": "Bài 71. Chia số có năm chữ số cho số có một chữ số (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 155,
+        "ten_bai": "Bài 71. Chia số có năm chữ số cho số có một chữ số (tiết 3)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 156,
+        "ten_bai": "Bài 72. Luyện tập chung (tiết 1)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 157,
+        "ten_bai": "Bài 72. Luyện tập chung (tiết 2)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 158,
+        "ten_bai": "Bài 73. Thu thập, phân loại, ghi chép số liệu. Bảng số liệu (tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 159,
+        "ten_bai": "Bài 73. Thu thập, phân loại, ghi chép số liệu. Bảng số liệu (tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 160,
+        "ten_bai": "Bài 73. Thu thập, phân loại, ghi chép số liệu. Bảng số liệu (tiết 3)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 161,
+        "ten_bai": "Bài 74. Khả năng xảy ra của một sự kiện",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 162,
+        "ten_bai": "Bài 75. Thực hành và trải nghiệm thu thập, phân loại, ghi chép số liệu, đọc bảng số liệu. (tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 163,
+        "ten_bai": "Bài 75. Thực hành và trải nghiệm thu thập, phân loại, ghi chép số liệu, đọc bảng số liệu. (tiết 2)",
+        "ghi_chu": "Tích hợp NLS,KNS",
+        "ghi_chu_goc": "Tích hợp NLS,KNS"
+      },
+      {
+        "tiet": 164,
+        "ten_bai": "Bài 76. Ôn tập các số trong phạm vi 10 000, 100 000 (tiết 1)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 165,
+        "ten_bai": "Bài 76. Ôn tập các số trong phạm vi 10 000, 100 000 (tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 166,
+        "ten_bai": "Bài 77. Ôn tập phép cộng, phép trừ trong phạm vi 100 000 (tiết 1)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 167,
+        "ten_bai": "Bài 77. Ôn tập phép cộng, phép trừ trong phạm vi 100 000 (tiết 2)",
+        "ghi_chu": "Tích hợp ĐĐLS,NLS",
+        "ghi_chu_goc": "Tích hợp ĐĐLS,NLS"
+      },
+      {
+        "tiet": 168,
+        "ten_bai": "Bài 78. Ôn tập phép nhân, phép chia trong phạm vi 100 000 (tiết 1)",
+        "ghi_chu": "Tích hợp GDBVMT",
+        "ghi_chu_goc": "Tích hợp GDBVMT"
+      },
+      {
+        "tiet": 169,
+        "ten_bai": "Bài 78. Ôn tập phép nhân, phép chia trong phạm vi 100 000 (tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 170,
+        "ten_bai": "Bài 78. Ôn tập phép nhân, phép chia trong phạm vi 100 000 (tiết 3)",
+        "ghi_chu": "Tích hợp AI",
+        "ghi_chu_goc": "Tích hợp AI"
+      },
+      {
+        "tiet": 171,
+        "ten_bai": "Bài 79. Ôn tập hình học và đo lường (tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 172,
+        "ten_bai": "Bài 79. Ôn tập hình học và đo lường (tiết 2)",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 173,
+        "ten_bai": "Bài 80. Ôn tập bảng số liệu, khả năng xảy ra của một sự kiện",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 174,
+        "ten_bai": "Bài 81. Ôn tập chung",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      },
+      {
+        "tiet": 175,
+        "ten_bai": "Kiểm tra cuối năm học",
+        "ghi_chu": "Tích hợp NLS",
+        "ghi_chu_goc": "Tích hợp NLS"
+      }
+    ],
+    "Âm nhạc": [
+      {
+        "tiet": 1,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 2,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 3,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 4,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 5,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 6,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 7,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 8,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 9,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 10,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 11,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 12,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 13,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 14,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 15,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 16,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 17,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 18,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 19,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 20,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 21,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 22,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 23,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 24,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 25,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 26,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 27,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 28,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 29,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 30,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 31,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 32,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 33,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 34,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 35,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      }
+    ],
+    "Đạo đức": [
+      {
+        "tiet": 1,
+        "ten_bai": "Chào cờ và hát Quốc ca (Tiết 1)",
+        "ghi_chu": "",
+        "ghi_chu_goc": ""
+      },
+      {
+        "tiet": 2,
+        "ten_bai": "Chào cờ và hát Quốc ca (Tiết 2)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp NLS 1.1.CB1a, 4.2.CB1a Tích hợp AI (Khung 3439) - 3.A2."
+      },
+      {
+        "tiet": 3,
+        "ten_bai": "Tự hào Tổ quốc Việt Nam (Tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp NLS 1.1.CB1a, 1.2.CB1a Tích hợp AI (Khung 3439) - 3.C5."
+      },
+      {
+        "tiet": 4,
+        "ten_bai": "Tự hào Tổ quốc Việt Nam (Tiết 2)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp NLS 3.1.CB1a, 4.2.CB1a Tích hợp AI (Khung 3439) - 3.C5."
+      },
+      {
+        "tiet": 5,
+        "ten_bai": "Tự hào Tổ quốc Việt Nam (Tiết 3)",
+        "ghi_chu": "Tích hợp QPAN,AI",
+        "ghi_chu_goc": "Tích hợp QPAN Tích hợp AI (Khung 3439) - 3.C5."
+      },
+      {
+        "tiet": 6,
+        "ten_bai": "Quan tâm hàng xóm láng giềng (Tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp NLS 2.3.CB1a, 4.1.CB1b Tích hợp AI (Khung 3439) - 3.A2."
+      },
+      {
+        "tiet": 7,
+        "ten_bai": "Quan tâm hàng xóm láng giềng (Tiết 2)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp NLS 2.1.CB1a, 4.1.CB1b Tích hợp AI (Khung 3439) - 3.A2."
+      },
+      {
+        "tiet": 8,
+        "ten_bai": "Quan tâm hàng xóm láng giềng (Tiết 3)",
+        "ghi_chu": "Tích hợp QCN,AI",
+        "ghi_chu_goc": "Tích hợp QCN Tích hợp AI (Khung 3439) - 3.A2."
+      },
+      {
+        "tiet": 9,
+        "ten_bai": "Quan tâm hàng xóm láng giềng (Tiết 4)",
+        "ghi_chu": "Tích hợp LTCM,ĐĐLS,AI",
+        "ghi_chu_goc": "Tích hợp lý tưởng cách mạng, đạo đức, lối sống Tích hợp AI (Khung 3439) - 3.A2."
+      },
+      {
+        "tiet": 10,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 11,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 12,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 13,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 14,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 15,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 16,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "Tích hợp QCN,AI",
+        "ghi_chu_goc": "Tích hợp QCN,AI"
+      },
+      {
+        "tiet": 17,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "Tích hợp QCN,AI",
+        "ghi_chu_goc": "Tích hợp QCN,AI"
+      },
+      {
+        "tiet": 18,
+        "ten_bai": "GV bộ môn dạy",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 19,
+        "ten_bai": "Tích cực hoàn thành nhiệm vụ (Tiết 2)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 20,
+        "ten_bai": "Tích cực hoàn thành nhiệm vụ (Tiết 3)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 21,
+        "ten_bai": "Khám phá bản thân (Tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 22,
+        "ten_bai": "Khám phá bản thân (Tiết 2)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 23,
+        "ten_bai": "Khám phá bản thân (Tiết 3)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 24,
+        "ten_bai": "Khám phá bản thân (Tiết 4)",
+        "ghi_chu": "Tích hợp QCN,AI",
+        "ghi_chu_goc": "Tích hợp QCN,AI"
+      },
+      {
+        "tiet": 25,
+        "ten_bai": "Khám phá bản thân (Tiết 5)",
+        "ghi_chu": "Tích hợp ĐĐLS,AI",
+        "ghi_chu_goc": "Tích hợp ĐĐLS,AI"
+      },
+      {
+        "tiet": 26,
+        "ten_bai": "Thực hành rèn kĩ năng",
+        "ghi_chu": "Tích hợp QCN,AI",
+        "ghi_chu_goc": "Tích hợp QCN,AI"
+      },
+      {
+        "tiet": 27,
+        "ten_bai": "Xử lí bất hòa với bạn bè (Tiết 1)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 28,
+        "ten_bai": "Xử lí bất hòa với bạn bè (Tiết 2)",
+        "ghi_chu": "Tích hợp AI,NLS",
+        "ghi_chu_goc": "Tích hợp AI,NLS"
+      },
+      {
+        "tiet": 29,
+        "ten_bai": "Xử lí bất hòa với bạn bè (Tiết 3)",
+        "ghi_chu": "Tích hợp ĐĐLS,AI,NLS",
+        "ghi_chu_goc": "Tích hợp ĐĐLS,AI,NLS"
+      },
+      {
+        "tiet": 30,
+        "ten_bai": "Xử lí bất hòa với bạn bè (Tiết 4)",
+        "ghi_chu": "Tích hợp QCN,AI,NLS",
+        "ghi_chu_goc": "Tích hợp QCN,AI,NLS"
+      },
+      {
+        "tiet": 31,
+        "ten_bai": "Đi bộ an toàn (Tiết 1)",
+        "ghi_chu": "Tích hợp QPAN,AI",
+        "ghi_chu_goc": "Tích hợp AI,QPAN"
+      },
+      {
+        "tiet": 32,
+        "ten_bai": "Đi bộ an toàn (Tiết 2)",
+        "ghi_chu": "Tích hợp QCN,AI",
+        "ghi_chu_goc": "Tích hợp QCN,AI"
+      },
+      {
+        "tiet": 33,
+        "ten_bai": "An toàn khi tham gia các phương tiện giao thông (Tiết 1)",
+        "ghi_chu": "Tích hợp QPAN,AI",
+        "ghi_chu_goc": "Tích hợp AI,QPAN"
+      },
+      {
+        "tiet": 34,
+        "ten_bai": "An toàn khi tham gia các phương tiện giao thông (Tiết 2)",
+        "ghi_chu": "Tích hợp QPAN,AI",
+        "ghi_chu_goc": "Tích hợp AI,QPAN"
+      },
+      {
+        "tiet": 35,
+        "ten_bai": "Thực hành rèn kĩ năng",
+        "ghi_chu": "Tích hợp QCN,QPAN",
+        "ghi_chu_goc": "Tích hợp QCN,QPAN"
+      }
+    ]
+  }
+}
